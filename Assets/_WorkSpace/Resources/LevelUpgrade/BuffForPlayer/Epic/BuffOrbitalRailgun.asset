@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8216ec2a2772d7b45980136b17867a72, type: 3}
+  m_Name: BuffOrbitalRailgun
+  m_EditorClassIdentifier: Assembly-CSharp::BuffOrbitalRailgun
+  id: buffOrbitalRailgun
+  Name: Buff Orbital Railgun
+  target: 0
+  characterName: 1
+  rarity: 2
+  buffMaxLevel: 5
+  canUpgrade: 1
+  charIcon: {fileID: 0}
+  skillIcon: {fileID: 3620288585778596124, guid: b7880583d87f9d14b9cac5b7648970d8, type: 3}
+  LevelConfig:
+    _serializedList:
+    - Key: 1
+      Value:
+        buffValue: 0
+        buffDescription: Unlock Ability Orbital Railgun
+    - Key: 2
+      Value:
+        buffValue: 0
+        buffDescription: Increase laser length and dmg by 10%
+    - Key: 3
+      Value:
+        buffValue: 0
+        buffDescription: Increase duration by 2s
+    - Key: 4
+      Value:
+        buffValue: 0
+        buffDescription: Reduce cd by 1s
+    - Key: 5
+      Value:
+        buffValue: 0
+        buffDescription: Increase laser length and dmg by 20%

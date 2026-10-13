@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc13de541cce05d4e93965790fb3ed8f, type: 3}
+  m_Name: EnemiDeployer
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterInfo
+  id: 80
+  characterType: 80
+  generalityType: 2
+  namePlanet: 
+  requiredMass: 0
+  characterPrefab: {fileID: 2840457129638170026, guid: 3ac250a65e29bef4e8adfd344fd0444b, type: 3}
+  scale: {x: 0, y: 0, z: 0}
+  statLevels:
+  - {fileID: 11400000, guid: c68d51165ac56e0458dfded70f17381c, type: 2}

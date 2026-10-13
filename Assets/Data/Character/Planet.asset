@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc13de541cce05d4e93965790fb3ed8f, type: 3}
+  m_Name: Planet
+  m_EditorClassIdentifier: 
+  id: 2
+  characterType: 2
+  generalityType: 1
+  namePlanet: Planet
+  requiredMass: 60
+  characterPrefab: {fileID: 754605562043885666, guid: 3c5953b6583c8fb40b20374849b3b50e, type: 3}
+  scale: {x: 1, y: 1, z: 1}
+  statLevels:
+  - {fileID: 11400000, guid: f2a4f3d7f59ceee4e9828e610d277560, type: 2}
+  - {fileID: 11400000, guid: e5c5b9e37f80f3645a34bba11a838708, type: 2}
+  - {fileID: 11400000, guid: 125039555727ece459ab221d6ef01af6, type: 2}
+  - {fileID: 11400000, guid: 7cd1dca418c28f6449a12fec492fabe4, type: 2}
+  - {fileID: 11400000, guid: aafc00e8a002385478dfe7c043565a77, type: 2}

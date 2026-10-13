@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2e6088b04204896b14b79bba663bc05, type: 3}
+  m_Name: QuestConfigData
+  m_EditorClassIdentifier: 
+  listQuests:
+  - questId: AbsorbStartdust
+    questDescription: Absorb X Stardust
+    requirements:
+    - counterId: 0
+      requirementAmount: 100
+    questType: 1
+    rewardAmount: 1000
+  - questId: Evolvetostar
+    questDescription: Evolve star X time in 1 game
+    requirements:
+    - counterId: 1
+      requirementAmount: 3
+    questType: 2
+    rewardAmount: 1000
+  - questId: Survive
+    questDescription: Survive at least X minutes in a match
+    requirements:
+    - counterId: 2
+      requirementAmount: 3
+    questType: 2
+    rewardAmount: 1000
+  - questId: DestroySpaceship
+    questDescription: Destroy X Spaceship
+    requirements:
+    - counterId: 3
+      requirementAmount: 20
+    questType: 1
+    rewardAmount: 1000
+  - questId: Destroyenemy Star
+    questDescription: Destroy X enemy Star
+    requirements:
+    - counterId: 4
+      requirementAmount: 5
+    questType: 1
+    rewardAmount: 1000
+  - questId: LinkPlanet
+    questDescription: Link with at least X planets in one game
+    requirements:
+    - counterId: 5
+      requirementAmount: 3
+    questType: 1
+    rewardAmount: 1000
+  - questId: QuestAll
+    questDescription: Complete all quest
+    requirements:
+    - counterId: 6
+      requirementAmount: 6
+    questType: 1
+    rewardAmount: 6000

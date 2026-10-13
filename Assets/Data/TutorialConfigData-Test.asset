@@ -1,0 +1,180 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0a51f4d765c45f08dd9251cf0b163d8, type: 3}
+  m_Name: TutorialConfigData-Test
+  m_EditorClassIdentifier: 
+  textCharacterDelay: 0.005
+  steps:
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 0
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 0
+    helpText: "Hey! Hey! That\u2019s you! You\u2019re a tiny little star, just born
+      in this vast, endless universe. Try your best to survive and grow!"
+    logicSteps: 0800
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 0
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 0
+    helpText: "Now, let\u2019s see if you can wiggle that tiny body of yours."
+    logicSteps: 0001
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 1
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 1
+    helpText: "Look over there\u2014Stardust! It\u2019s the magical stuff that helps
+      you grow. Go ahead, try absorbing it."
+    logicSteps: 080002
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 10
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 2
+    helpText: Nice! Keep collecting as much Stardust as you can!
+    logicSteps: 080002
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 3
+    helpText: "Whoa, a wandering planet! You can link with it to create your very
+      own star system. Give it a try\u2014go connect with it!"
+    logicSteps: 080003
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 10
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 3
+    helpText: Once linked, planets will start developing technology and supporting
+      you.
+    logicSteps: 080006
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 1
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 4
+    helpText: Breaking meteors releases Stardust! Try smashing some to gather even
+      more.
+    logicSteps: 080004
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 10
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 5
+    helpText: 
+    logicSteps: 0804
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 1
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 6
+    helpText: "Wow! You\u2019ve collected enough Stardust and evolved into a bigger,
+      more beautiful star! Now you can connect with even more planets!"
+    logicSteps: 080009
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 6
+    helpText: You can also absorb your linked planets to instantly grow in size.
+    logicSteps: 0005
+  - activePlayer: 1
+    canConsume: 1
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 3
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 7
+    helpText: "Uh-oh, spaceships! Annoying little bugs buzzing around\u2014take them
+      down before they bring bigger threats!"
+    logicSteps: 08000a
+  - activePlayer: 1
+    canConsume: 1
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 10
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 8
+    helpText: 
+    logicSteps: 080a
+  - activePlayer: 1
+    canConsume: 1
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 9
+    helpText: "A battle you can\u2019t avoid\u2026 Use everything you've got to destroy
+      that powerful enemy!"
+    logicSteps: 08000b

@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: LocalizationTable_en-US
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en-US
+  m_SharedData: {fileID: 11400000, guid: 8ac7dee58a81f494abd0bb4becf4625f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 72259899392
+    m_Localized: COSMIC BATTLE EVOLUTION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72285065216
+    m_Localized: Game Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259520
+    m_Localized: Normal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259521
+    m_Localized: Survival
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259522
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259523
+    m_Localized: New Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259524
+    m_Localized: Load System
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259525
+    m_Localized: Meteoroid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259526
+    m_Localized: Asteroid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259527
+    m_Localized: Planet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259528
+    m_Localized: Life Planet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259529
+    m_Localized: Gas Giant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259530
+    m_Localized: Star
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259531
+    m_Localized: Neutron Star
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259532
+    m_Localized: Black Hole
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259533
+    m_Localized: Start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259534
+    m_Localized: Reach this stage first to unlock it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259535
+    m_Localized: Setting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259536
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259537
+    m_Localized: Sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259538
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259539
+    m_Localized: On
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259540
+    m_Localized: Off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259541
+    m_Localized: English
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259542
+    m_Localized: Chinese
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259543
+    m_Localized: Spanish
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259544
+    m_Localized: Save & Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259545
+    m_Localized: Meteoroid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259546
+    m_Localized: Asteroid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259547
+    m_Localized: Planet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259548
+    m_Localized: Life Planet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259549
+    m_Localized: Gas Giant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259550
+    m_Localized: Star
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259551
+    m_Localized: Neutron Star
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259552
+    m_Localized: Black Hole
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259553
+    m_Localized: Big Bang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259554
+    m_Localized: Kill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259555
+    m_Localized: Next Level
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259556
+    m_Localized: Evolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259557
+    m_Localized: Shield
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259558
+    m_Localized: Time Remaining
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259559
+    m_Localized: Consume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259560
+    m_Localized: COSMOS CONQUERED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259561
+    m_Localized: YOU WERE DESTROYED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259562
+    m_Localized: Main Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259563
+    m_Localized: Revive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72293453824
+    m_Localized: No, thanks!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40899084481081344
+    m_Localized: Achivement
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

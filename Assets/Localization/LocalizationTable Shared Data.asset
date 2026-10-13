@@ -1,0 +1,220 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: LocalizationTable Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: LocalizationTable
+  m_TableCollectionNameGuidString: 8ac7dee58a81f494abd0bb4becf4625f
+  m_Entries:
+  - m_Id: 72259899392
+    m_Key: localization_menu_title_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72285065216
+    m_Key: localization_menu_button_gamemode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259520
+    m_Key: localization_menu_button_normal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259521
+    m_Key: localization_menu_button_survival
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259522
+    m_Key: localization_menu_button_continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259523
+    m_Key: localization_menu_button_newgame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259524
+    m_Key: localization_menu_button_loadsystem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259525
+    m_Key: localization_menu_button_loadsystem_meteoroid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259526
+    m_Key: localization_menu_button_loadsystem_asteroid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259527
+    m_Key: localization_menu_button_loadsystem_planet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259528
+    m_Key: localization_menu_button_loadsystem_lifeplanet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259529
+    m_Key: localization_menu_button_loadsystem_gasgiant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259530
+    m_Key: localization_menu_button_loadsystem_star
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259531
+    m_Key: localization_menu_button_loadsystem_neutronstar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259532
+    m_Key: localization_menu_button_loadsystem_blackhole
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259533
+    m_Key: localization_menu_button_loadsystem_start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259534
+    m_Key: localization_menu_button_loadsystem_title_unlock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259535
+    m_Key: localization_setting_title_setting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259536
+    m_Key: localization_setting_title_language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259537
+    m_Key: localization_setting_button_sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259538
+    m_Key: localization_setting_button_music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259539
+    m_Key: localization_setting_button_on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259540
+    m_Key: localization_setting_button_off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259541
+    m_Key: localization_setting_button_english
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259542
+    m_Key: localization_setting_button_chinese
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259543
+    m_Key: localization_setting_button_spanish
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259544
+    m_Key: localization_setting_button_exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259545
+    m_Key: localization_gameplay_character_meteoroid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259546
+    m_Key: localization_gameplay_character_asteroid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259547
+    m_Key: localization_gameplay_character_planet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259548
+    m_Key: localization_gameplay_character_lifeplanet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259549
+    m_Key: localization_gameplay_character_gasgiant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259550
+    m_Key: localization_gameplay_character_star
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259551
+    m_Key: localization_gameplay_character_neutronstar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259552
+    m_Key: localization_gameplay_character_blackhole
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259553
+    m_Key: localization_gameplay_character_bigbang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259554
+    m_Key: localization_gameplay_title_kill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259555
+    m_Key: localization_gameplay_title_nextlevel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259556
+    m_Key: localization_gameplay_title_evolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259557
+    m_Key: localization_gameplay_title_shield
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259558
+    m_Key: localization_gameplay_title_time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259559
+    m_Key: localization_gameplay_button_consume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259560
+    m_Key: localization_gameplay_title_victory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259561
+    m_Key: localization_gameplay_title_lost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259562
+    m_Key: localization_gameplay_button_menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72289259563
+    m_Key: localization_gameplay_button_revive
+    m_Metadata:
+      m_Items: []
+  - m_Id: 72293453824
+    m_Key: localization_gameplay_button_nothanks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 40899084481081344
+    m_Key: localization_gameplay_button_achivement
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 4172555670977249365
+  references:
+    version: 2
+    RefIds:
+    - rid: 4172555670977249365
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1723545558656

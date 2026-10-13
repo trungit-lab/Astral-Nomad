@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a53510391ab3c24791a07b5a2863e00, type: 3}
+  m_Name: ChapterDataConfig
+  m_EditorClassIdentifier: Assembly-CSharp::ChapterDataConfig
+  chapterDataList:
+  - chapterID: 0
+    chapterName: galaxy-1
+    maxLv: 10
+    background: {fileID: 21300000, guid: 7330c90b51ac8ed47bcc1ea204e46632, type: 3}
+    cloudMat: {fileID: 2100000, guid: b9ea770826c89c0408f0100b558ed89f, type: 2}
+    fxStar: {fileID: 4603402908891724633, guid: 54df9d66329537940abb0feed50b8d9f, type: 3}
+    lineColor: {r: 0.5764706, g: 0.1764706, b: 0.18431373, a: 1}
+    bossName: The Solar Eater
+    skeletonAnimation: {fileID: 11400000, guid: 782c1a789db6df1419530ecf2a3f4b12, type: 2}
+    finalBossData: {fileID: 11400000, guid: 3c1cac6f1acbe824b835aef09e02dc3a, type: 2}
+    chapterphase:
+    - startLv: 0
+      endLv: 3
+      bossData: {fileID: 11400000, guid: 1e51f19a110935647acdb084688d6680, type: 2}
+    - startLv: 4
+      endLv: 8
+      bossData: {fileID: 11400000, guid: 28ee2c1fbc0f04d48abd3de42dc4b630, type: 2}
+  - chapterID: 1
+    chapterName: galaxy-2
+    maxLv: 10
+    background: {fileID: 21300000, guid: 4b40a665a218eea4fb8f9865d1e218e6, type: 3}
+    cloudMat: {fileID: 2100000, guid: aaee8296cd42af04284c0740c69ee833, type: 2}
+    fxStar: {fileID: 6213259321114609586, guid: 55b86c30f415f33448a4761ba83c5e39, type: 3}
+    lineColor: {r: 0.1764706, g: 0.18431373, b: 0.5764706, a: 1}
+    bossName: The Rogue Pulsar
+    skeletonAnimation: {fileID: 11400000, guid: d11b8584c49527d4a884d05ff41df6cd, type: 2}
+    finalBossData: {fileID: 11400000, guid: 9be5d831b81a42c4799947f1fb3cdac1, type: 2}
+    chapterphase:
+    - startLv: 0
+      endLv: 3
+      bossData: {fileID: 11400000, guid: 28ee2c1fbc0f04d48abd3de42dc4b630, type: 2}
+    - startLv: 4
+      endLv: 8
+      bossData: {fileID: 11400000, guid: b0ae36c5ef9bd424793e27ed71252b33, type: 2}
+  - chapterID: 2
+    chapterName: galaxy-3
+    maxLv: 10
+    background: {fileID: 21300000, guid: 4b40a665a218eea4fb8f9865d1e218e6, type: 3}
+    cloudMat: {fileID: 2100000, guid: fa181268b7e3b644da01dadc0135e106, type: 2}
+    fxStar: {fileID: 6213259321114609586, guid: 55b86c30f415f33448a4761ba83c5e39, type: 3}
+    lineColor: {r: 0.4, g: 0.827451, b: 1, a: 1}
+    bossName: The Void Leviathan
+    skeletonAnimation: {fileID: 11400000, guid: 6b973bcd0cfab1f4aa615a6a6c5644af, type: 2}
+    finalBossData: {fileID: 11400000, guid: cb49b048e41bde745b3bda87cdf5a958, type: 2}
+    chapterphase:
+    - startLv: 0
+      endLv: 3
+      bossData: {fileID: 11400000, guid: 28ee2c1fbc0f04d48abd3de42dc4b630, type: 2}
+    - startLv: 4
+      endLv: 8
+      bossData: {fileID: 11400000, guid: b0ae36c5ef9bd424793e27ed71252b33, type: 2}
+  bossDefault: {fileID: 11400000, guid: e58344062c4202a4b80b8def8a4a9d27, type: 2}

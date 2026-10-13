@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1921652686",
+    "project_id": "space-hole-2",
+    "storage_bucket": "space-hole-2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1921652686:android:430a5b3037252b1a433d9f",
+        "android_client_info": {
+          "package_name": "com.Skybull.BlackHole2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrM3uON3dS1llb4suFxgUV39ZPaq5uAsQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e24eb9b19554434898b1e448e9dd954, type: 3}
+  m_Name: BuffMaxHP
+  m_EditorClassIdentifier: Assembly-CSharp::BuffMaxHP
+  id: buffMaxHP
+  Name: Buff Max HP
+  target: 0
+  characterName: 1
+  rarity: 0
+  buffMaxLevel: 5
+  canUpgrade: 1
+  charIcon: {fileID: 0}
+  skillIcon: {fileID: -4543545260372238338, guid: 94b3be3e99548264aab7bf13dd86fa5a, type: 3}
+  LevelConfig:
+    _serializedList:
+    - Key: 1
+      Value:
+        buffValue: 5
+        buffDescription: Add 5% Max HP
+    - Key: 2
+      Value:
+        buffValue: 5
+        buffDescription: Add 5% Max HP
+    - Key: 3
+      Value:
+        buffValue: 5
+        buffDescription: Add 5% Max HP
+    - Key: 4
+      Value:
+        buffValue: 5
+        buffDescription: Add 5% Max HP
+    - Key: 5
+      Value:
+        buffValue: 5
+        buffDescription: Add 5% Max HP

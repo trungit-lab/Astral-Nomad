@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0a51f4d765c45f08dd9251cf0b163d8, type: 3}
+  m_Name: TutorialConfigData
+  m_EditorClassIdentifier: 
+  textCharacterDelay: 0.05
+  steps:
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 0
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 0
+    helpText: Hello, i'm a star
+    logicSteps: 0800
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 0
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 0
+    helpText: Now, Move Your Star With Control
+    logicSteps: 0001
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 10
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 0
+    helpText: Now, Eat Stardust Step
+    logicSteps: 0002
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 1
+    minStarLevelIndex: 0
+    stageIndex: 1
+    helpText: Link Planet
+    logicSteps: 000803
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 3
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 2
+    helpText: Destroy meteorite
+    logicSteps: 000804
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 5
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 1
+    minStarLevelIndex: 0
+    stageIndex: 3
+    helpText: Level up & link more planet
+    logicSteps: 000806
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 2
+    minStarLevelIndex: 1
+    stageIndex: 3
+    helpText: Link More Planet
+    logicSteps: 000809
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 2
+    minStarLevelIndex: 1
+    stageIndex: 3
+    helpText: Consume Planet
+    logicSteps: 000805
+  - activePlayer: 1
+    canConsume: 1
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 3
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 5
+    helpText: Attack Enemy
+    logicSteps: 00080a
+  - activePlayer: 1
+    canConsume: 1
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 6
+    helpText: Boss Fighting
+    logicSteps: 00080b

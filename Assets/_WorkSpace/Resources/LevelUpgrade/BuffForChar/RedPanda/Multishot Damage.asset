@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c209b4b4c7cbbe84ea5e4ffab3d38da3, type: 3}
+  m_Name: Multishot Damage
+  m_EditorClassIdentifier: 
+  Name: Multishot Damage
+  target: 0
+  characterName: 0
+  rarity: 0
+  buffMaxLevel: 5
+  canUpgrade: 1
+  charIcon: {fileID: 0}
+  skillIcon: {fileID: 21300000, guid: 1bf4daadf7646104593651f3b640d614, type: 3}
+  LevelConfig:
+    m_keys: 0100000002000000030000000400000005000000060000000700000008000000090000000a000000
+    m_values:
+    - buffValue: 20
+      buffDescription: Increase 20% damage
+    - buffValue: 20
+      buffDescription: Increase 20% damage
+    - buffValue: 20
+      buffDescription: Increase 20% damage
+    - buffValue: 20
+      buffDescription: Increase 20% damage
+    - buffValue: 20
+      buffDescription: Increase 20% damage
+    - buffValue: 20
+      buffDescription: Increase 20% damage
+    - buffValue: 20
+      buffDescription: Increase 20% damage
+    - buffValue: 20
+      buffDescription: Increase 20% damage
+    - buffValue: 20
+      buffDescription: Increase 20% damage
+    - buffValue: 20
+      buffDescription: Increase 20% damage

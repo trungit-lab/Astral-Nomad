@@ -1,0 +1,23 @@
+Boss_VoidLeviathan.png
+size:520,616
+filter:Linear,Linear
+pma:true
+Layer 7
+bounds:100,1,280,280
+offsets:2,2,284,284
+armor
+bounds:382,171,110,110
+offsets:0,0,110,111
+eye
+bounds:1,9,73,72
+eyeball
+bounds:382,65,39,38
+large_void
+bounds:1,83,97,532
+offsets:3,7,102,541
+mid_void
+bounds:382,32,136,137
+shield
+bounds:100,283,332,332
+small_void
+bounds:484,268,32,124

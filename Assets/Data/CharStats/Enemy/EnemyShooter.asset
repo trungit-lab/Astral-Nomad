@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4342042440595b49b0941250cc6eece, type: 3}
+  m_Name: EnemyShooter
+  m_EditorClassIdentifier: Assembly-CSharp::CharStats
+  objectName: Chaser
+  baseHp: 200
+  baseCollisionDamage: 5
+  hardness: 3
+  massRequired: 720
+  exposionMass: 5000
+  beginSize: 2.5
+  maxSize: 1.5
+  moveSpeed: 6
+  sprite: {fileID: 2936103147707108780, guid: 2895a9be953cc5247ad2307b1373025a, type: 3}
+  rotationSpeed: 360
+  collisionRadius: 0.4
+  bulletDamage: 5
+  bulletRate: 3
+  bulletRange: 0
+  bulletSpeed: 15
+  bulletTime: 3
+  specialEffect: 
+  canBeAbsorbed: 0
+  canAbsorbOthers: 0
+  absorbRadius: 0
+  orbitConfigs: []
+  darkMatterGiveAmount: 10
+  spaceCount: 0
+  spaceRespawnTime: 5
+  gainExpPerSecond: 0
+  maxExp: 50

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc13de541cce05d4e93965790fb3ed8f, type: 3}
+  m_Name: MiniBoss_2
+  m_EditorClassIdentifier: 
+  id: 8
+  characterType: 20
+  generalityType: 2
+  namePlanet: MiniBoss2
+  requiredMass: 1000000
+  characterPrefab: {fileID: 4944052658569072251, guid: 78d37c62deb6a50429acf7aa3c90ba00, type: 3}
+  scale: {x: 2, y: 2, z: 2}
+  statLevels:
+  - {fileID: 11400000, guid: 6594af8deeafa384baf23e890c7d1570, type: 2}

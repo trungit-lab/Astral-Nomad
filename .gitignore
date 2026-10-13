@@ -1,0 +1,11 @@
+/*
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+!/OfflinePackages/
+!/.gitignore
+!/.gitattributes
+!/RECOVERY_README.md
+!/source-ui-resolved.json
+**/.DS_Store
+**/Thumbs.db

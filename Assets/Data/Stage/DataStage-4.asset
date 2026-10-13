@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c058affafafaa384cb5d5ad1a74cb28c, type: 3}
+  m_Name: DataStage-4
+  m_EditorClassIdentifier: 
+  TimePlay: 600
+  isManualNextStage: 0
+  startPlayerCharacterType: 5
+  states:
+  - timeToTrigger: 0
+    stageWinCondition:
+      _serializedList: []
+    units:
+    - characterType: 0
+      preSpawnCount: 5
+      spawnRate: 2
+      maxNumber: 40
+    - characterType: 2
+      preSpawnCount: 0
+      spawnRate: 50
+      maxNumber: 1
+    damageMultiplier: 1
+  - timeToTrigger: 60
+    stageWinCondition:
+      _serializedList: []
+    units:
+    - characterType: 0
+      preSpawnCount: 5
+      spawnRate: 2
+      maxNumber: 40
+    - characterType: 2
+      preSpawnCount: 1
+      spawnRate: 0.5
+      maxNumber: 20
+    - characterType: 11
+      preSpawnCount: 3
+      spawnRate: 0.5
+      maxNumber: 10
+    - characterType: 60
+      preSpawnCount: 1
+      spawnRate: 8
+      maxNumber: 6
+    - characterType: 70
+      preSpawnCount: 1
+      spawnRate: 15
+      maxNumber: 2
+    damageMultiplier: 1
+  - timeToTrigger: 120
+    stageWinCondition:
+      _serializedList: []
+    units:
+    - characterType: 0
+      preSpawnCount: 5
+      spawnRate: 2
+      maxNumber: 40
+    - characterType: 2
+      preSpawnCount: 1
+      spawnRate: 0.5
+      maxNumber: 20
+    - characterType: 11
+      preSpawnCount: 3
+      spawnRate: 0.5
+      maxNumber: 10
+    - characterType: 60
+      preSpawnCount: 1
+      spawnRate: 7
+      maxNumber: 6
+    - characterType: 70
+      preSpawnCount: 1
+      spawnRate: 10
+      maxNumber: 2
+    damageMultiplier: 1
+  - timeToTrigger: 180
+    stageWinCondition:
+      _serializedList: []
+    units:
+    - characterType: 0
+      preSpawnCount: 5
+      spawnRate: 2
+      maxNumber: 40
+    - characterType: 2
+      preSpawnCount: 1
+      spawnRate: 0.5
+      maxNumber: 20
+    - characterType: 11
+      preSpawnCount: 3
+      spawnRate: 0.5
+      maxNumber: 10
+    - characterType: 60
+      preSpawnCount: 0
+      spawnRate: 7
+      maxNumber: 8
+    - characterType: 70
+      preSpawnCount: 0
+      spawnRate: 15
+      maxNumber: 3
+    - characterType: 80
+      preSpawnCount: 0
+      spawnRate: 20
+      maxNumber: 1
+    damageMultiplier: 1
+  - timeToTrigger: 240
+    stageWinCondition:
+      _serializedList: []
+    units:
+    - characterType: 0
+      preSpawnCount: 5
+      spawnRate: 2
+      maxNumber: 40
+    - characterType: 11
+      preSpawnCount: 3
+      spawnRate: 0.5
+      maxNumber: 10
+    - characterType: 9
+      preSpawnCount: 2
+      spawnRate: 0.5
+      maxNumber: 5
+    - characterType: 60
+      preSpawnCount: 1
+      spawnRate: 5
+      maxNumber: 8
+    - characterType: 70
+      preSpawnCount: 1
+      spawnRate: 12
+      maxNumber: 3
+    - characterType: 80
+      preSpawnCount: 1
+      spawnRate: 20
+      maxNumber: 1
+    damageMultiplier: 1
+  - timeToTrigger: 300
+    stageWinCondition:
+      _serializedList:
+      - Key: 2
+        Value: 0
+    units:
+    - characterType: 20
+      preSpawnCount: 1
+      spawnRate: 1
+      maxNumber: 1
+    damageMultiplier: 1

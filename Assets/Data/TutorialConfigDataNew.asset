@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0a51f4d765c45f08dd9251cf0b163d8, type: 3}
+  m_Name: TutorialConfigDataNew
+  m_EditorClassIdentifier: 
+  textCharacterDelay: 0.02
+  steps:
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 0
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 0
+    helpText: This is your character, try moving around
+    logicSteps: 080001
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 1
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 0
+    helpText: This is a star dust, collect them to increase your mass and size
+    logicSteps: 0002
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 15
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 0
+    helpText: Increasing your mass will level up your planet, so try gathering more
+      star dusts.
+    logicSteps: 0002
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 1
+    minStarLevelIndex: 0
+    stageIndex: 1
+    helpText: This is a planet, get close to it to get it orbit around you.
+    logicSteps: 000803
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 3
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 2
+    helpText: Destroy meteorite
+    logicSteps: 000804
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 5
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 1
+    minStarLevelIndex: 0
+    stageIndex: 3
+    helpText: Continue gathering star dust to level up
+    logicSteps: 0008060e
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 2
+    minStarLevelIndex: 1
+    stageIndex: 3
+    helpText: Continue gathering star dust
+    logicSteps: 000809
+  - activePlayer: 1
+    canConsume: 0
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 1
+    minStarLevelIndex: 1
+    stageIndex: 3
+    helpText: Consume Planet to earn even more mass
+    logicSteps: 000805
+  - activePlayer: 1
+    canConsume: 1
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 3
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 5
+    helpText: Fight off enemies
+    logicSteps: 00080a
+  - activePlayer: 1
+    canConsume: 1
+    canMove: 1
+    satellitesExpPerSecond: 0
+    starDustEatenRequired: 0
+    destroyMeteoriteRequired: 0
+    killSpaceship: 0
+    minSatelliteRequired: 0
+    minStarLevelIndex: 0
+    stageIndex: 6
+    helpText: Defeat Boss to complete the level
+    logicSteps: 00080b

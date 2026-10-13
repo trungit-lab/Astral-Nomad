@@ -1,0 +1,49 @@
+{
+  "Stats": [
+    {
+      "Stat": "speed",
+      "StatValues": [100, 105, 110, 115, 120, 125],
+      "UpgradePrices": [50, 150, 350, 900, 2500, -1]
+    },
+    {
+      "Stat": "controllability",
+      "StatValues": [100, 105, 110, 115, 120, 125],
+      "UpgradePrices": [50, 150, 350, 900, 2500, -1]
+    },
+    {
+      "Stat": "massGained",
+      "StatValues": [100, 105, 110, 115, 120, 125],
+      "UpgradePrices": [50, 150, 350, 900, 2500, -1]
+    },
+    {
+      "Stat": "dmgResistance",
+      "StatValues": [0, 5, 10, 15, 20, 25],
+      "UpgradePrices": [50, 150, 350, 900, 2500, -1]
+    },
+    {
+      "Stat": "shieldPower",
+      "StatValues": [100, 105, 110, 115, 120, 125],
+      "UpgradePrices": [100, 250, 750, 2000, 5000, -1]
+    },
+    {
+      "Stat": "shieldRecoverRate",
+      "StatValues": [100, 105, 110, 115, 120, 125],
+      "UpgradePrices": [100, 250, 750, 2000, 5000, -1]
+    },
+    {
+      "Stat": "technologyBoost",
+      "StatValues": [100, 105, 110, 115, 120, 125],
+      "UpgradePrices": [100, 250, 750, 2000, 5000, -1]
+    },
+    {
+      "Stat": "moreUnit",
+      "StatValues": [0, 1, 2, 2, 2, 2],
+      "UpgradePrices": [5000, -1, -1, -1, -1, -1]
+    },
+    {
+      "Stat": "pointRate",
+      "StatValues": [100, 105, 110, 115, 120, 125],
+      "UpgradePrices": [100, 250, 750, 2000, 5000, -1]
+    }
+  ]
+}

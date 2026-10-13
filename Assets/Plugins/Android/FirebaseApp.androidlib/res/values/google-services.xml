@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id">
+  <string name="gcm_defaultSenderId" translatable="false">1921652686</string>
+  <string name="google_storage_bucket" translatable="false">space-hole-2.firebasestorage.app</string>
+  <string name="project_id" translatable="false">space-hole-2</string>
+  <string name="google_api_key" translatable="false">AIzaSyCrM3uON3dS1llb4suFxgUV39ZPaq5uAsQ</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCrM3uON3dS1llb4suFxgUV39ZPaq5uAsQ</string>
+  <string name="google_app_id" translatable="false">1:1921652686:android:430a5b3037252b1a433d9f</string>
+</resources>

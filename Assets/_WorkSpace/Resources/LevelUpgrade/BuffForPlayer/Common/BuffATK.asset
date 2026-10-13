@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a492290dcc8efb4fa5d91bb627616c2, type: 3}
+  m_Name: BuffATK
+  m_EditorClassIdentifier: Assembly-CSharp::BuffATK
+  id: buffATK
+  Name: Buff ATK
+  target: 0
+  characterName: 1
+  rarity: 0
+  buffMaxLevel: 5
+  canUpgrade: 1
+  charIcon: {fileID: 0}
+  skillIcon: {fileID: -6772340460971116466, guid: 59702514f2b173c4e8e496580462c054, type: 3}
+  LevelConfig:
+    _serializedList:
+    - Key: 1
+      Value:
+        buffValue: 5
+        buffDescription: Add 5% ATK
+    - Key: 2
+      Value:
+        buffValue: 5
+        buffDescription: Add 5% ATK
+    - Key: 3
+      Value:
+        buffValue: 5
+        buffDescription: Add 5% ATK
+    - Key: 4
+      Value:
+        buffValue: 5
+        buffDescription: Add 5% ATK
+    - Key: 5
+      Value:
+        buffValue: 5
+        buffDescription: Add 5% ATK

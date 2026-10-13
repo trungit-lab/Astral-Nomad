@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4342042440595b49b0941250cc6eece, type: 3}
+  m_Name: Life Planet Lv5
+  m_EditorClassIdentifier: 
+  objectName: Life Planet Lv5
+  baseHp: 300
+  baseCollisionDamage: 125
+  hardness: 100
+  massRequired: 0
+  exposionMass: 100
+  beginSize: 1
+  maxSize: 1.5
+  moveSpeed: 1
+  sprite: {fileID: 21300000, guid: bc4a07d1606cf8943b16d8848c1fd4af, type: 3}
+  rotationSpeed: 90
+  collisionRadius: 0.75
+  bulletDamage: 50
+  bulletRate: 0.5
+  bulletRange: 10
+  bulletSpeed: 10
+  bulletTime: 2
+  specialEffect: 
+  canBeAbsorbed: 1
+  canAbsorbOthers: 0
+  absorbRadius: 0
+  orbitConfigs: []
+  darkMatterGiveAmount: 50
+  spaceCount: 5
+  spaceRespawnTime: 5
+  gainExpPerSecond: 10
+  maxExp: 50

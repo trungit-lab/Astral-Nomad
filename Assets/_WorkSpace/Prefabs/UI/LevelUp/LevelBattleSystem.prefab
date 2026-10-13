@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3424448671283800879
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3935245960100390964}
+  - component: {fileID: 5522942426000773367}
+  - component: {fileID: 4040642276220433155}
+  m_Layer: 0
+  m_Name: LevelBattleSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3935245960100390964
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3424448671283800879}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5522942426000773367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3424448671283800879}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35e518c726eb1ab4eb1c91db02126ada, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  levelBattleData: {fileID: 11400000, guid: 7ff94375b011cbe4596fd2704dd041b6, type: 2}
+  _upgradeData: {fileID: 11400000, guid: 3f4028f0a57ab1d4bb18678aeec4b53d, type: 2}
+  buffData: {fileID: 0}
+  buffContext: {fileID: 4040642276220433155}
+  fillBar: {fileID: 0}
+  levelText: {fileID: 0}
+--- !u!114 &4040642276220433155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3424448671283800879}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b341a23ae2179664082d5f6022af548a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  buffForAll:
+  - {fileID: 11400000, guid: bcfd752186462a248a29e3317a5bfd27, type: 2}
+  - {fileID: 11400000, guid: caed9ce18bee66a48a7270cf78442cdc, type: 2}
+  - {fileID: 11400000, guid: f257537c5c60d914ba8f8e59dc27d6fe, type: 2}
+  - {fileID: 11400000, guid: 01a1979f6602c6a499237cbea12db2e7, type: 2}
+  - {fileID: 11400000, guid: 27619e29a7894d94f8f095ed29c081f9, type: 2}
+  - {fileID: 11400000, guid: fadc59c487f496b4c8ae3db1f5543201, type: 2}
+  - {fileID: 11400000, guid: 9523fc2e739420040a276f0adcdb2dfb, type: 2}
+  - {fileID: 11400000, guid: 8c3aae4e3178ac743a881ac78df2325d, type: 2}

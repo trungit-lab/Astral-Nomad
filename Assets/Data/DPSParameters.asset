@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c325c726039bad24a8a2550d472f85a8, type: 3}
+  m_Name: DPSParameters
+  m_EditorClassIdentifier: 
+  cooldownAOT: 0.06
+  damageAOT: 1
+  timeActiveAOT: 5
+  distanceTraveledAOT: 3
+  cooldownAOM: 3
+  damageAOM: 5
+  timeActiveAOM: 6
+  cooldownAOC: 5
+  damageAOC: 10
+  timeActiveAOC: 20

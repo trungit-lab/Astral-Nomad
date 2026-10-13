@@ -1,0 +1,17 @@
+Boss_RoguePulsar.png
+size:412,528
+filter:Linear,Linear
+pma:true
+big_thorn
+bounds:114,53,59,118
+rotate:90
+body
+bounds:1,114,410,410
+core
+bounds:1,1,111,111
+offsets:1,1,113,113
+middle_thorn
+bounds:287,49,45,63
+offsets:0,0,45,64
+small_thorn
+bounds:234,42,51,70

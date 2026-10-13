@@ -1,0 +1,48 @@
+Key,English (United States)(en-US),Chinese (China)(cn-CN),Spanish (Spain)(esp-ESP)
+localization_menu_title_name,COSMIC BATTLE EVOLUTION,宇宙战斗进化,EVOLUCIÓN DE BATALLA CÓSMICA
+localization_menu_button_gamemode,Game Mode,游戏模式,Modo de Juego
+localization_menu_button_normal,Normal,普通,Normal
+localization_menu_button_survival,Survival,生存,Supervivencia
+localization_menu_button_continue,Continue,继续,Continuar
+localization_menu_button_newgame,New Game,新游戏,Nuevo Juego
+localization_menu_button_loadsystem,Load System,加载系统,Cargar Sistema
+localization_menu_button_loadsystem_meteoroid,Meteoroid,流星体,Meteoroide
+localization_menu_button_loadsystem_asteroid,Asteroid,小行星,Asteroide
+localization_menu_button_loadsystem_planet,Planet,行星,Planeta
+localization_menu_button_loadsystem_lifeplanet,Life Planet,生命星球,Planeta con Vida
+localization_menu_button_loadsystem_gasgiant,Gas Giant,气体巨星,Gigante Gaseoso
+localization_menu_button_loadsystem_star,Star,恒星,Estrella
+localization_menu_button_loadsystem_neutronstar,Neutron Star,中子星,Estrella de Neutrones
+localization_menu_button_loadsystem_blackhole,Black Hole,黑洞,Agujero Negro
+localization_menu_button_loadsystem_start,Start,开始,Iniciar
+localization_menu_button_loadsystem_title_unlock,Reach this stage first to unlock it,先达到此阶段以解锁,Alcanzar esta etapa primero para desbloquearla
+localization_setting_title_setting,Setting,设置,Configuración
+localization_setting_title_language,Language,语言,Idioma
+localization_setting_button_sound,Sound,声音,Sonido
+localization_setting_button_music,Music,音乐,Música
+localization_setting_button_on,On,开,Activado
+localization_setting_button_off,Off,关,Desactivado
+localization_setting_button_english,English,英文,Inglés
+localization_setting_button_chinese,Chinese,中文,Chino
+localization_setting_button_spanish,Spanish,西班牙文,Español
+localization_setting_button_exit,Save & Exit,保存并退出,Guardar y Salir
+localization_gameplay_character_meteoroid,Meteoroid,流星体,Meteoroide
+localization_gameplay_character_asteroid,Asteroid,小行星,Asteroide
+localization_gameplay_character_planet,Planet,行星,Planeta
+localization_gameplay_character_lifeplanet,Life Planet,生命星球,Planeta con Vida
+localization_gameplay_character_gasgiant,Gas Giant,气体巨星,Gigante Gaseoso
+localization_gameplay_character_star,Star,恒星,Estrella
+localization_gameplay_character_neutronstar,Neutron Star,中子星,Estrella de Neutrones
+localization_gameplay_character_blackhole,Black Hole,黑洞,Agujero Negro
+localization_gameplay_character_bigbang,Big Bang,大爆炸,Big Bang
+localization_gameplay_title_kill,Kill,消灭,Matar
+localization_gameplay_title_nextlevel,Next Level,下一关,Siguiente Nivel
+localization_gameplay_title_evolution,Evolution,进化,Evolución
+localization_gameplay_title_shield,Shield,盾牌,Escudo
+localization_gameplay_title_time,Time Remaining,剩余时间,Tiempo Restante
+localization_gameplay_button_consume,Consume,吞噬,Consumir
+localization_gameplay_title_victory,COSMOS CONQUERED,宇宙征服完成,COSMOS CONQUISTADO
+localization_gameplay_title_lost,YOU WERE DESTROYED,你被摧毁了,FUISTE DESTRUIDO
+localization_gameplay_button_menu,Main Menu,主菜单,Menú Principal
+localization_gameplay_button_revive,Revive,复活,Revivir
+localization_gameplay_button_nothanks,"No, thanks!",不，谢谢!,"No, gracias!"

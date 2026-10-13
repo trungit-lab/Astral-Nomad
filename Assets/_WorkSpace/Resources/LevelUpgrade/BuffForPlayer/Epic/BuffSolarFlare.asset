@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5dd6f5a35f23c244fbe2787a174221bc, type: 3}
+  m_Name: BuffSolarFlare
+  m_EditorClassIdentifier: Assembly-CSharp::BuffSolarFlare
+  id: buffSolarFlare
+  Name: Buff Solar Flare
+  target: 0
+  characterName: 1
+  rarity: 2
+  buffMaxLevel: 5
+  canUpgrade: 1
+  charIcon: {fileID: 0}
+  skillIcon: {fileID: 8283039088493701039, guid: 574b0962181b42440a4b6bbd16d14c32, type: 3}
+  LevelConfig:
+    _serializedList:
+    - Key: 1
+      Value:
+        buffValue: 0
+        buffDescription: 'Unlock Ability Solar Flare '
+    - Key: 2
+      Value:
+        buffValue: 0
+        buffDescription: Increases range by 10%
+    - Key: 3
+      Value:
+        buffValue: 0
+        buffDescription: Reduce cd by 0.5s
+    - Key: 4
+      Value:
+        buffValue: 0
+        buffDescription: Increase range and dmg by 10%
+    - Key: 5
+      Value:
+        buffValue: 0
+        buffDescription: Reduce cd by 1s and increase dmg by 10%

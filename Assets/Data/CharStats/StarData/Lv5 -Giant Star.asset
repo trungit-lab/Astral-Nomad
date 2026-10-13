@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4342042440595b49b0941250cc6eece, type: 3}
+  m_Name: Lv5 -Giant Star
+  m_EditorClassIdentifier: 
+  objectName: Giant Star
+  baseHp: 5000
+  baseCollisionDamage: 2500
+  hardness: 60
+  massRequired: 5000
+  exposionMass: 5000
+  satelliteCount: 5
+  size: 3
+  moveSpeed: 8
+  sprite: {fileID: 21300000, guid: 57b9355640df63a4893a8ca44e3c5fcb, type: 3}
+  rotationSpeed: 90
+  collisionRadius: 1.09
+  bulletDamage: 10
+  bulletRate: 1
+  bulletRange: 5
+  bulletSpeed: 10
+  bulletTime: 20
+  specialEffect: 
+  canBeAbsorbed: 0
+  canAbsorbOthers: 1
+  absorbRadius: 8
+  orbitConfigs:
+  - radiusLink: 3
+    rotationSpeed: 1.5
+  - radiusLink: 5
+    rotationSpeed: 1.3
+  - radiusLink: 7
+    rotationSpeed: 1.1
+  - radiusLink: 9
+    rotationSpeed: 0.9
+  - radiusLink: 12
+    rotationSpeed: 0.6
+  darkMatterGiveAmount: 0
+  towerCount: 0
+  spaceCount: 0
+  PlanetEnergyShield: 0
+  StarEnergyShield: 0
+  spaceRespawnTime: 5
+  gainExpPerSecond: 0
+  maxExp: 0

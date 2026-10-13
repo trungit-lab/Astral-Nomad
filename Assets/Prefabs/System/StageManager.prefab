@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2246566569859741917
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1142687448634515440}
+  - component: {fileID: 6715567403960524946}
+  m_Layer: 0
+  m_Name: SpaceShipmanager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1142687448634515440
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2246566569859741917}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7934792732440765498}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6715567403960524946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2246566569859741917}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e98283301aae2e43a656f11c94cc0a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  alienPrefab: {fileID: 2601171080036808395, guid: e6ffe51d317c1b042aea203608d4f4d3, type: 3}
+  playerTransform: {fileID: 0}
+  spawnRadius: 15
+  maxAliens: 20
+--- !u!1 &4160706790776691489
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7934792732440765498}
+  - component: {fileID: 8104218259573845869}
+  m_Layer: 0
+  m_Name: StageManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7934792732440765498
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4160706790776691489}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1142687448634515440}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8104218259573845869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4160706790776691489}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b52087d4a848ca64396f99b5f1f5bc89, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tutorialMap: {fileID: 11400000, guid: 2084ae0ebe90f46449281a6276a23b18, type: 2}
+  listMaps:
+  - {fileID: 11400000, guid: 5fd3ccae7ee8b8e479d65e727fccc9c0, type: 2}
+  - {fileID: 11400000, guid: e2cf0c025ae44ee48a6e36efa95773d5, type: 2}
+  - {fileID: 11400000, guid: 073c82d0f009cac4daf5a7e9ebb07070, type: 2}
+  - {fileID: 11400000, guid: 9aaac34d80fb5844cb8f5fe689570784, type: 2}
+  - {fileID: 11400000, guid: f2c4e23ca47e81947bdfb60ea110a48b, type: 2}
+  mapIndex: 0
+  currentGameStageType: 1
+  isIgnoreTutorial: 0
+  spawnRadius: 20
+  player: {fileID: 0}
+  arenaPrefab: {fileID: 8864633968291127567, guid: 9fb7bf6b1ce92974db9b43b768e34411, type: 3}
+  tutorialStageData:
+    configData: {fileID: 11400000, guid: 4e4624373283daa4e970d0b96d3c3006, type: 2}
+  finalSessionDarkMatter: 0
+  gameTimer: 0
+  playTimer: 0
+  currentStageIndex: 0
