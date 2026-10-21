@@ -1,6 +1,6 @@
-﻿using System;
+using System;
 using System.Collections;
-using Skybull;
+using NQTrung;
 using UnityEngine;
 using Random = UnityEngine.Random;
 public class RandomShootAbility : MonoBehaviour, IBossAbility

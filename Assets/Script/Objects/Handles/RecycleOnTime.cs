@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Skybull
+namespace NQTrung
 {
     class RecycleOnTime : MonoBehaviour, IRecycleHandle
     {

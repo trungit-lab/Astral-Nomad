@@ -3,7 +3,7 @@ using System.Threading.Tasks;
 using UnityEngine;
 using Debug = UnityEngine.Debug;
 
-namespace Skybull
+namespace NQTrung
 {
     /// <summary>
     /// Logger. Log on Editor or In Development build

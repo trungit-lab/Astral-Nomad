@@ -14,7 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_GroupName: Default Local Group
   m_GUID: 2b186d808ad2768478b209355a3a546c
-  m_SerializeEntries: []
+  m_SerializeEntries:
+  - m_GUID: 51a0bf3d21b9cd346aa1d26799708b58
+    m_Address: Assets/Sprites/Remake/Ingame/NewEnemy/EnemyChaser2.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 1c1070557501da0419f0a9ecf45a3288, type: 2}
   m_SchemaSet:

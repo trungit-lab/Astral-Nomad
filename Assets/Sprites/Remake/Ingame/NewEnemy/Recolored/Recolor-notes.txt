@@ -1,0 +1,3 @@
+Mode: built-in image_gen, one edit per source PNG.
+Prompt set: preserve dominant red/purple/blue identity, major color region distribution, centered composition, silhouette, rings, protrusions and core symbol. Repaint secondary shading and bevels with dark plum/indigo/navy, restrained amber/cyan/lavender highlights. Preserve white cores. Match clean painted 2D game sprite style; transparent background; no text or extra objects.
+These are AI repainted variants at 1254x1254. Small geometry/details differ from the originals. Source images and Unity references were not replaced.

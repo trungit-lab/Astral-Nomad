@@ -1,8 +1,8 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 using UnityEngine;
 
-namespace Skybull
+namespace NQTrung
 {
     /// <summary>
     /// Object pool extension

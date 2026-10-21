@@ -1,7 +1,7 @@
-﻿using System;
+using System;
 using UnityEngine;
 
-namespace Skybull
+namespace NQTrung
 {
     /// <summary>
     /// Object In Pool

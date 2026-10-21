@@ -1,7 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using Skybull;
+using NQTrung;
 using DG.Tweening;
 
 public class RogueShockwaveAbility : MonoBehaviour, IBossAbility

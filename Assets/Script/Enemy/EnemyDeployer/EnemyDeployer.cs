@@ -1,7 +1,7 @@
-﻿using UnityEngine;
+using UnityEngine;
 using System.Collections;
 using System.Collections.Generic; // Cần thư viện này để dùng List
-using Skybull;
+using NQTrung;
 
 public class EnemyDeployer : BaseEnemy
 {

@@ -1,6 +1,6 @@
 using System;
 using System.Collections;
-using Skybull;
+using NQTrung;
 using UnityEngine;
 
 public class PlayerMapLoop : MonoBehaviour

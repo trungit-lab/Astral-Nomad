@@ -1,7 +1,7 @@
-﻿using System.Collections;
+using System.Collections;
 using UnityEngine;
 
-namespace Skybull
+namespace NQTrung
 {
 	[DisallowMultipleComponent]
 	[RequireComponent(typeof(ParticleSystem))]

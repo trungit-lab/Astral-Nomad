@@ -1,6 +1,6 @@
 using System.Collections;
 using UnityEngine;
-using Skybull;
+using NQTrung;
 using Random = UnityEngine.Random;
 using UnityEngine.UI;
 using TMPro;

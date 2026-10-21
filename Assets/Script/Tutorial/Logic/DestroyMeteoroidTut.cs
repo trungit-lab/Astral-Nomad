@@ -1,6 +1,6 @@
-﻿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
-using Skybull;
+using NQTrung;
 using UnityEngine;
 
 public class DestroyMeteoroidTut : BaseLogicTut

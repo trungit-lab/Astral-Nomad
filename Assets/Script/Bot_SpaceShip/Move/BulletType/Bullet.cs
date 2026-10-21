@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using Skybull;
+using NQTrung;
 using UnityEngine;
 
 public class Bullet : MonoBehaviour

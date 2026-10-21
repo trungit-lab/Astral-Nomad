@@ -1,6 +1,6 @@
-﻿using UnityEngine;
+using UnityEngine;
 using System.Collections;
-using Skybull;
+using NQTrung;
 
 [RequireComponent(typeof(ShootTarget))] 
 public class EnemyShooter : BaseEnemy

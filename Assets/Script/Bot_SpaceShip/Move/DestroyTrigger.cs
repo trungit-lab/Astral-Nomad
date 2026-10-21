@@ -1,4 +1,4 @@
-using Skybull;
+using NQTrung;
 using UnityEngine;
 
 public class DestroyTrigger : MonoBehaviour

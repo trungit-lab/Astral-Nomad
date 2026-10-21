@@ -1,4 +1,4 @@
-﻿namespace Skybull
+namespace NQTrung
 {
     interface IOnRecycle
     {

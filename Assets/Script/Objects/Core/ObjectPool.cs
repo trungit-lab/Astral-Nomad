@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-namespace Skybull
+namespace NQTrung
 {
 	class ObjectPool : MonoBehaviour, IObjectPool
 	{

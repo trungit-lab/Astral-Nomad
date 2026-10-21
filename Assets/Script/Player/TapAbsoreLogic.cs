@@ -1,6 +1,6 @@
 using DG.Tweening;
 using System.Collections.Generic;
-using Skybull;
+using NQTrung;
 using UnityEngine;
 
 public class TapAbsoreLogic : MonoBehaviour

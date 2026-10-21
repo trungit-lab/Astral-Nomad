@@ -1,6 +1,6 @@
 using System.Collections;
 using UnityEngine;
-using Skybull;
+using NQTrung;
 using DG.Tweening;
 
 public class RogueGravityAbility : MonoBehaviour, IBossAbility

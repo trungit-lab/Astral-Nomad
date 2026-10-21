@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Skybull
+namespace NQTrung
 {
     public interface IObjectPool
     {

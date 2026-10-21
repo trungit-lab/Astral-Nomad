@@ -1,5 +1,5 @@
-﻿using System.Collections;
-using Skybull;
+using System.Collections;
+using NQTrung;
 public class ConsumePlanetTut : BaseLogicTut
 {
     private bool _onConsume = false;

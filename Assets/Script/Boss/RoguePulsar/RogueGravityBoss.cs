@@ -1,5 +1,5 @@
 using UnityEngine;
-using Skybull;
+using NQTrung;
 using Random = UnityEngine.Random;
 using Spine.Unity;
 using System;
