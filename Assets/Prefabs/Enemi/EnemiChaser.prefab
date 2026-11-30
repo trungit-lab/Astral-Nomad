@@ -247,6 +247,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyChaser
   _attackRange: 6
   _attackCooldown: 1
+  _participateInSeparation: 1
   _state: 0
   _damagePerSecond: 20
   _spinSpeed: 360

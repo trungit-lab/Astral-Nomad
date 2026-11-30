@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using NQTrung;
 
@@ -14,6 +15,19 @@ public abstract class BaseEnemy : MonoBehaviour
     [Header("Base Settings")]
     [SerializeField] protected float _attackRange = 60f;
     [SerializeField] protected float _attackCooldown = 1f;
+
+    [Header("Separation")]
+    [SerializeField] private bool _participateInSeparation;
+
+    private const float NeighborRefreshInterval = 0.1f;
+    private const float SeparationPadding = 0.5f;
+    private const float NeighborSearchPadding = 0.75f;
+    private const float SeparationStrength = 1.5f;
+    private const float DirectionEpsilonSquared = 0.000001f;
+
+    private static readonly List<BaseEnemy> ActiveEnemies = new();
+    private readonly List<BaseEnemy> _separationNeighbors = new();
+    private float _nextNeighborRefresh;
 
     [Header("Debug")]
     [SerializeField] protected EnemyState _state = EnemyState.Moving;
@@ -33,12 +47,16 @@ public abstract class BaseEnemy : MonoBehaviour
 
     private void OnEnable()
     {
+        ActiveEnemies.Add(this);
+        _nextNeighborRefresh = Time.time + (GetInstanceID() & 15) * (NeighborRefreshInterval / 16f);
         if (_initCoroutine == null) _initCoroutine = StartCoroutine(Init());
         Debug.Log(_character.currentHp);
     }
 
     private void OnDisable()
     {
+        ActiveEnemies.Remove(this);
+        _separationNeighbors.Clear();
         if (_initCoroutine != null) StopCoroutine(_initCoroutine);
         _initCoroutine = null;
     }
@@ -103,8 +121,91 @@ public abstract class BaseEnemy : MonoBehaviour
         if (!_player) return;
 
         Vector2 dir = (_player.tf.position - _character.tf.position).normalized;
-        _character.velocity = dir * _character.stats.moveSpeed;
+        _character.velocity = ApplySeparation(dir * _character.stats.moveSpeed);
 
+    }
+
+    protected Vector2 ApplySeparation(Vector2 desiredVelocity)
+    {
+        if (!TryGetSeparationBody(out var center, out var radius))
+            return desiredVelocity;
+
+        if (Time.time >= _nextNeighborRefresh)
+        {
+            _nextNeighborRefresh = Time.time + NeighborRefreshInterval;
+            RefreshSeparationNeighbors(center, radius);
+        }
+
+        Vector2 separation = Vector2.zero;
+        Vector2 deepestOverlap = Vector2.zero;
+        float maxOverlap = 0f;
+        foreach (var neighbor in _separationNeighbors)
+        {
+            if (!neighbor.TryGetSeparationBody(out var neighborCenter, out var neighborRadius))
+                continue;
+
+            Vector2 offset = center - neighborCenter;
+            float safeDistance = radius + neighborRadius + SeparationPadding;
+            float distanceSquared = offset.sqrMagnitude;
+            if (distanceSquared >= safeDistance * safeDistance)
+                continue;
+
+            float distance = Mathf.Sqrt(distanceSquared);
+            // Coincident bodies must choose opposite directions.
+            Vector2 direction = distanceSquared > DirectionEpsilonSquared
+                ? offset / distance
+                : (GetInstanceID() < neighbor.GetInstanceID() ? Vector2.left : Vector2.right);
+            Vector2 push = direction * (1f - distance / safeDistance);
+            separation += push;
+
+            float overlap = radius + neighborRadius - distance;
+            if (overlap > maxOverlap)
+            {
+                maxOverlap = overlap;
+                deepestOverlap = push;
+            }
+        }
+
+        if (separation.sqrMagnitude <= DirectionEpsilonSquared)
+            separation = deepestOverlap;
+
+        if (separation == Vector2.zero)
+            return desiredVelocity;
+
+        float maxSpeed = Mathf.Max(desiredVelocity.magnitude, 1f);
+        Vector2 correction = Vector2.ClampMagnitude(separation, 1f) * (maxSpeed * SeparationStrength);
+        return Vector2.ClampMagnitude(desiredVelocity + correction, maxSpeed);
+    }
+
+    private void RefreshSeparationNeighbors(Vector2 center, float radius)
+    {
+        _separationNeighbors.Clear();
+        foreach (var enemy in ActiveEnemies)
+        {
+            if (enemy == this || !enemy.TryGetSeparationBody(out var neighborCenter, out var neighborRadius))
+                continue;
+
+            float searchDistance = radius + neighborRadius + SeparationPadding + NeighborSearchPadding;
+            if ((center - neighborCenter).sqrMagnitude <= searchDistance * searchDistance)
+                _separationNeighbors.Add(enemy);
+        }
+    }
+
+    private bool TryGetSeparationBody(out Vector2 center, out float radius)
+    {
+        center = Vector2.zero;
+        radius = 0f;
+        if (!_participateInSeparation || !isActiveAndEnabled || _character.isDead)
+            return false;
+
+        var collider = _character.circleCollider2D;
+        if (!collider || !collider.isActiveAndEnabled)
+            return false;
+
+        Bounds bounds = collider.bounds;
+        center = bounds.center;
+        radius = Mathf.Max(bounds.extents.x, bounds.extents.y);
+        return radius > 0f;
     }
 
     protected abstract IEnumerator BehaviorAttacking();

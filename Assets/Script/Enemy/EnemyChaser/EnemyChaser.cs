@@ -25,7 +25,7 @@ public class EnemyChaser : BaseEnemy
         
         Vector2 dir = (_player.tf.position - _character.tf.position).normalized;
         float speed = _character.stats ? _character.stats.moveSpeed : 3f;
-        _character.velocity = dir * speed;
+        _character.velocity = ApplySeparation(dir * speed);
     }
 
     protected override IEnumerator BehaviorAttacking()
@@ -41,7 +41,7 @@ public class EnemyChaser : BaseEnemy
             float baseSpeed = _character.stats ? _character.stats.moveSpeed : 3f;
 
            
-            _character.velocity = dir * (baseSpeed * _rushMultiplier);
+            _character.velocity = ApplySeparation(dir * (baseSpeed * _rushMultiplier));
         }
 
         yield return null;

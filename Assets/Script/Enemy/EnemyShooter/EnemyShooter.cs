@@ -42,7 +42,7 @@ public class EnemyShooter : BaseEnemy
         Vector2 dir = (_player.tf.position - transform.position).normalized;
         float speed = _character.stats ? _character.stats.moveSpeed : 3f;
 
-        _character.velocity = Vector2.Lerp(_character.velocity, dir * speed, Time.deltaTime * 5f);
+        _character.velocity = Vector2.Lerp(_character.velocity, ApplySeparation(dir * speed), Time.deltaTime * 5f);
 
         RotateTowards(_player.tf.position);
     }
@@ -87,7 +87,7 @@ public class EnemyShooter : BaseEnemy
         else if (distance > _keepDistance + 1f)
             targetVelocity += dirToPlayer * _adjustSpeed;
 
-        _character.velocity = Vector2.Lerp(_character.velocity, targetVelocity, Time.deltaTime * 5f);
+        _character.velocity = Vector2.Lerp(_character.velocity, ApplySeparation(targetVelocity), Time.deltaTime * 5f);
     }
 
     private void RotateTowards(Vector3 targetPos)

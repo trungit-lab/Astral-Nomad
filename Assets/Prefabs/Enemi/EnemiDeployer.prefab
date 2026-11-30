@@ -330,6 +330,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDeployer
   _attackRange: 12
   _attackCooldown: 3
+  _participateInSeparation: 1
   _state: 0
   _visualSpinSpeed: 50
   _orbitSpeed: 1.5

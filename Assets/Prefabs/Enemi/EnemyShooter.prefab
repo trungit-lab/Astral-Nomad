@@ -327,6 +327,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShooter
   _attackRange: 9
   _attackCooldown: 1
+  _participateInSeparation: 1
   _state: 0
   _gun: {fileID: 3028307514644682297}
   _orbitSpeed: 4

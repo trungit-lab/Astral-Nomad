@@ -66,7 +66,7 @@ public class EnemyDeployer : BaseEnemy
             }
 
             // Dùng Lerp để tàu di chuyển đầm hơn (Heavy weight feel)
-            _character.velocity = Vector2.Lerp(_character.velocity, targetVelocity, Time.deltaTime * 3f);
+            _character.velocity = Vector2.Lerp(_character.velocity, ApplySeparation(targetVelocity), Time.deltaTime * 3f);
 
 
         
