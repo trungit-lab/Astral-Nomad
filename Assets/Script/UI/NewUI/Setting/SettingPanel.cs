@@ -20,10 +20,6 @@ public class SettingPanel : Panel
     [SerializeField] Button musicButton;
     [SerializeField] Button sfxButton;
 
-    private bool isMusicOn;
-    private bool isSfxOn;
-    private bool isInitialized;
-
     //[Header("---- Other")]
     //[SerializeField] Camera _cam;
     //[SerializeField] Character Player;
@@ -41,25 +37,15 @@ public class SettingPanel : Panel
         SaveExitBtn.onClick.AddListener(OnSaveClick);
         continuesBtn.onClick.AddListener(OnContinuesClick);
 
-        if (PlayerPrefs.HasKey("musicOn"))
-            LoadSettings();
-        else
-        {
-            isMusicOn = true;
-            isSfxOn = true;
-            UpdateMusic(false);
-            UpdateSfx(false);
-        }
-
-        musicButton.onClick.AddListener(() => ToggleMusic(true));
-        sfxButton.onClick.AddListener(() => ToggleSfx(true));
-
-        isInitialized = true;
+        RefreshAudioButtons();
+        musicButton.onClick.AddListener(ToggleMusic);
+        sfxButton.onClick.AddListener(ToggleSfx);
     }
 
     private void OnEnable()
     {
         UpdateTimeExt.PauseGame(true);
+        RefreshAudioButtons();
     }
 
     private void OnDisable()
@@ -79,6 +65,7 @@ public class SettingPanel : Panel
 
     public void OnContinuesClick()
     {
+        AudioManager.instance?.PlaySoundBt(gameObject);
         UpdateTimeExt.PauseGame(false);
         HUDSystem.Instance.Hide<SettingPanel>();
     }
@@ -121,65 +108,27 @@ public class SettingPanel : Panel
     #endregion
 
     #region ----------------------------------------- sound & music
-    private void ToggleMusic(bool playSound)
+    private void ToggleMusic()
     {
-        isMusicOn = !isMusicOn;
-        UpdateMusic(playSound);
+        var audio = AudioManager.instance;
+        audio.SetMusicEnabled(!audio.MusicEnabled);
+        RefreshAudioButtons();
     }
 
-    private void ToggleSfx(bool playSound)
+    private void ToggleSfx()
     {
-        isSfxOn = !isSfxOn;
-        UpdateSfx(playSound);
+        var audio = AudioManager.instance;
+        audio.SetSfxEnabled(!audio.SfxEnabled);
+        RefreshAudioButtons();
     }
 
-    private void UpdateMusic(bool playSound)
+    private void RefreshAudioButtons()
     {
-        var a = musicButton.GetComponent<SoundMusicUI>();
-        a.Setup(isMusicOn);
-
-        if (isMusicOn)
-        {
-            if (playSound && isInitialized)
-                AudioManager.instance.PlaySFX(Tags.SettingOn, this.gameObject);
-            AudioManager.instance.myMixer.SetFloat("Music", Mathf.Log10(0.7f) * 20);
-        }
-        else
-        {
-            if (playSound && isInitialized)
-                AudioManager.instance.PlaySFX(Tags.SettingOff, this.gameObject);
-            AudioManager.instance.myMixer.SetFloat("Music", -80);
-        }
-        PlayerPrefs.SetInt("musicOn", isMusicOn ? 1 : 0);
-    }
-
-    private void UpdateSfx(bool playSound)
-    {
-        var b = sfxButton.GetComponent<SoundMusicUI>();
-        b.Setup(isSfxOn);
-
-        if (isSfxOn)
-        {
-            if (playSound && isInitialized)
-                AudioManager.instance.PlaySFX(Tags.SettingOn, this.gameObject);
-            AudioManager.instance.myMixer.SetFloat("Sfx", Mathf.Log10(.7f) * 20);
-        }
-        else
-        {
-            if (playSound && isInitialized)
-                AudioManager.instance.PlaySFX(Tags.SettingOff, this.gameObject);
-            AudioManager.instance.myMixer.SetFloat("Sfx", -80);
-        }
-        PlayerPrefs.SetInt("sfxOn", isSfxOn ? 1 : 0);
-    }
-
-    private void LoadSettings()
-    {
-        isMusicOn = PlayerPrefs.GetInt("musicOn") == 1;
-        isSfxOn = PlayerPrefs.GetInt("sfxOn") == 1;
-
-        UpdateMusic(false);
-        UpdateSfx(false);
+        var audio = AudioManager.instance;
+        if (audio == null)
+            return;
+        musicButton.GetComponent<SoundMusicUI>().Setup(audio.MusicEnabled);
+        sfxButton.GetComponent<SoundMusicUI>().Setup(audio.SfxEnabled);
     }
     #endregion
 }

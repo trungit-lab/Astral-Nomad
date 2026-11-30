@@ -27,6 +27,7 @@ public abstract class BaseBoss : MonoBehaviour
     protected Player _player;
     protected IBossAbility[] _abilities;
     protected float _delayNextAbility;
+    private Coroutine bossAudioStartup;
 
     protected virtual void Awake()
     {
@@ -44,6 +45,18 @@ public abstract class BaseBoss : MonoBehaviour
     {
         if(_character != null)
             _character.onHpChanged += UpdateHealthBar;
+
+        bossAudioStartup = StartCoroutine(StartBossAudio());
+    }
+
+    private IEnumerator StartBossAudio()
+    {
+        // Pool prewarming activates and deactivates the prefab in the same frame.
+        yield return null;
+        bossAudioStartup = null;
+        var audio = AudioManager.instance;
+        audio?.PlayMusic(Tags.EntityBattle, gameObject);
+        audio?.PlayLoopingSFX(Tags.EntitySound, gameObject);
     }
 
     public Character Character => _character;
@@ -155,6 +168,14 @@ public abstract class BaseBoss : MonoBehaviour
 
     protected virtual void OnDisable()
     {
+        if (bossAudioStartup != null)
+        {
+            StopCoroutine(bossAudioStartup);
+            bossAudioStartup = null;
+        }
+        var audio = AudioManager.instance;
+        audio?.StopLoopingSFX(gameObject);
+        audio?.StopMusic(Tags.EntityBattle, gameObject);
         UbhObjectPool.instance?.RemoveAllPool();
         if(_character != null)
             _character.onHpChanged -= UpdateHealthBar;

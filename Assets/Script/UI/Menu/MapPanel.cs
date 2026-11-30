@@ -39,7 +39,11 @@ public class MapPanel : Panel
     protected override void Awake()
     {
         base.Awake();
-        settingBtn.onClick.AddListener(() => HUDSystem.Instance.Show<SettingPanel>());
+        settingBtn.onClick.AddListener(() =>
+        {
+            AudioManager.instance?.PlaySoundBt(gameObject);
+            HUDSystem.Instance.Show<SettingPanel>();
+        });
         backBtn.onClick.AddListener(OnBackBtn);
         InitializeMapButtonListeners();
         nextMapBtn.onClick.AddListener(OnNextMap);
@@ -68,12 +72,14 @@ public class MapPanel : Panel
     }
     private void OnBackBtn()
     {
+        AudioManager.instance?.PlaySoundBt(gameObject);
         //vfxBG.SetActive(true);
         HUDSystem.Instance.Show<OpenPanel>();
         HUDSystem.Instance.Hide<MapPanel>();
     }
     public void StartGame()
     {
+        AudioManager.instance?.PlaySoundBt(gameObject);
         gameObject.SetActive(false);
         //vfxBG.SetActive(false);
         //BG[selectedMapIndex].SetActive(true);
@@ -101,6 +107,7 @@ public class MapPanel : Panel
         if (index > currentMapIndex || index < 0 || index >= chapterDataConfig.chapterDataList.Count)
             return;
 
+        AudioManager.instance?.PlaySFX(Tags.SelectSystem, gameObject);
         selectedMapIndex = index;
         currentLevelIndex = GetLevelIndexForMap(selectedMapIndex);
         SaveManager.Instance.save.mapIndex = Mathf.Max(SaveManager.Instance.save.mapIndex, selectedMapIndex);

@@ -93,7 +93,7 @@ public class LogicSpawnEntity : MonoBehaviour
         entityInstance = Instantiate(entityPrefab, spawnPosition, Quaternion.identity);
         alienEntity = entityInstance.GetComponent<AlienEntity>();
         alienEntity.SetPlayer(player.transform);
-        AudioManager.instance.PlayMusic(Tags.EntityBattle);
+        AudioManager.instance.PlayMusic(Tags.EntityBattle, entityInstance);
     }
 
     private Vector3 GetRandomOffset()
@@ -112,7 +112,7 @@ public class LogicSpawnEntity : MonoBehaviour
             Destroy(entityInstance);
             Destroy(alienEntity.hpbarInstance);
             Destroy(alienEntity.WorldClone);
-            AudioManager.instance.StopMusic(Tags.EntityBattle);
+            AudioManager.instance.StopMusic(Tags.EntityBattle, entityInstance);
             AudioManager.instance.StopLoopingSFX(entityInstance);
             AudioManager.instance.PlaySFX(Tags.EntityDestroy, this.gameObject);
             GameManager.instance.ChangeGameState(GameState.InGame);

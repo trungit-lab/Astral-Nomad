@@ -59,6 +59,8 @@ public class Player : Character
 
     private int _lineCount = 0;
     private int controllabilityFactor = 100;
+    private float satelliteHealthLossTimer;
+    private const float SatelliteHealthLossInterval = 2f;
 
     public readonly Dictionary<CharacterType, int> killCounter = new Dictionary<CharacterType, int>(2);
 
@@ -133,6 +135,8 @@ public class Player : Character
 
     private void LateUpdate()
     {
+        UpdateSatelliteHealthLoss();
+
         var satellitesCount = listSatellites.Count;
         var lineCount = _lstRenderLines.Count;
 
@@ -169,8 +173,33 @@ public class Player : Character
 
     }
 
+    private void UpdateSatelliteHealthLoss()
+    {
+        int healthLoss = 0;
+        foreach (var satellite in listSatellites)
+        {
+            if (satellite != null && satellite.isActiveAndEnabled && !satellite.isDead)
+                healthLoss += Mathf.Max(1, satellite.LevelStatIndex + 1);
+        }
+
+        if (isDead || !StageSystem.isGameRunning || healthLoss == 0)
+        {
+            satelliteHealthLossTimer = 0f;
+            return;
+        }
+
+        satelliteHealthLossTimer += Time.deltaTime;
+        while (satelliteHealthLossTimer >= SatelliteHealthLossInterval)
+        {
+            satelliteHealthLossTimer -= SatelliteHealthLossInterval;
+            if (ApplyHealthLoss(healthLoss, false))
+                return;
+        }
+    }
+
     private void OnDisable()
     {
+        satelliteHealthLossTimer = 0f;
         for(int i = 0;i < _lstRenderLines.Count; i++)
         {
             if(_lstRenderLines[i] != null)
@@ -255,7 +284,6 @@ public class Player : Character
 
     public void AbsorbCharacterMin()
     {
-        AudioManager.instance.PlaySFX(Tags.Eat, this.gameObject);
         // _tapLogic.AbsorbMin();
         _tapLogic.AbsorbMinSatellites();
     }

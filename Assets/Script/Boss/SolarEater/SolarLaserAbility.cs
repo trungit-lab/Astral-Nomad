@@ -73,6 +73,7 @@ public class SolarLaserAbility : MonoBehaviour, IBossAbility
     private void LoopLaser()
     {
         _solarEaterBoss.ChangeState(AnimationState.SolarEater_LoopAtk, true);
+        AudioManager.instance?.PlaySFX(Tags.EntityLaser, _owner.gameObject);
 
         foreach (var laser in solarLaserPrefab)
         {

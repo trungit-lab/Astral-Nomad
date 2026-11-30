@@ -21,6 +21,9 @@ public class TapAbsoreLogic : MonoBehaviour
         }
 
         var character = player.listSatellites[index];
+        float healAmount = 2f * character.CurrentHp;
+        if (player.isPlayer)
+            AudioManager.instance?.PlaySFX(Tags.Eat, player.gameObject);
 
         Logs.Info($"Absorbing min satellites. target Index: {index}/ {character.name}/ host: {character.host.name}");
 
@@ -38,7 +41,11 @@ public class TapAbsoreLogic : MonoBehaviour
                 //    MassGainUI.Instance.StartTween(host.transform);
                 SpawnPlanets.instance.DeActiveCharacter(character);
                 player.CanTaptoAbsore = true;
-                if(!player.isDead) LogicPointAbsore.instance.AddPoint(player, character);
+                if (!player.isDead)
+                {
+                    LogicPointAbsore.instance.AddPoint(player, character);
+                    player.Heal(healAmount);
+                }
                 character.tf.DOScale(new Vector3(1f, 1f, 1f), 0);
                 //character.circleCollider2D.enabled = true;
 

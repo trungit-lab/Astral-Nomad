@@ -98,7 +98,10 @@ public class UpdateStatusCharacter : MonoBehaviour
         }
 
         if (owner.characterType == CharacterType.Boss)
+        {
+            AudioManager.instance?.PlaySFX(Tags.EntityDestroy, owner.gameObject);
             StageDataTypes.KillBoss.AddStageData(1);
+        }
         else if (owner.characterType == CharacterType.Meteoroid)
             StageDataTypes.DestroyMeteorite.AddStageData(1);
 

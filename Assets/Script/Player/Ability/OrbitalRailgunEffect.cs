@@ -138,6 +138,7 @@ public class OrbitalRailgunEffect : MonoBehaviour
     {
         damageCollider.enabled = true;
         laserVisual.SetActive(true);
+        AudioManager.instance?.PlaySFX(Tags.Laser, player.gameObject);
 
         laserVisual.transform.localScale = new Vector3(currentLength, laserVisual.transform.localScale.y, laserVisual.transform.localScale.z);
         laserVisual.transform.localPosition = new Vector3(currentLength / 1.9f, laserVisual.transform.localPosition.y, laserVisual.transform.localPosition.z);

@@ -68,6 +68,7 @@ public class OpenPanel : Panel
 
     private void OnQuestBtn()
     {
+        AudioManager.instance?.PlaySoundBt(gameObject);
         gameObject.SetActive(false);
         HUDSystem.Instance.Hide<OpenPanel>();
         HUDSystem.Instance.Show<QuestPanel>();
@@ -75,6 +76,7 @@ public class OpenPanel : Panel
 
     public void OnPlayBtn()
     {
+        AudioManager.instance?.PlaySoundBt(gameObject);
         gameObject.SetActive(false);
         HUDSystem.Instance.Hide<OpenPanel>();
         if(StageSystem.instance.currentGameStageType != GameStageTypes.Tutorial)
@@ -90,6 +92,7 @@ public class OpenPanel : Panel
 
     private void OnAchieBtn()
     {
+        AudioManager.instance?.PlaySoundBt(gameObject);
         gameObject.SetActive(false);
         HUDSystem.Instance.Hide<OpenPanel>();
         HUDSystem.Instance.Show<AchivementPanel>();
@@ -108,6 +111,7 @@ public class OpenPanel : Panel
 
     private void OnUpBtn()
     {
+        AudioManager.instance?.PlaySoundBt(gameObject);
         int levelIndex = GetLevelIndexForMap(0);
         if(levelIndex < 3)
         {

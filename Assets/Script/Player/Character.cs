@@ -209,16 +209,27 @@ public class Character : MonoBehaviour
         {
             damage = MathF.Max(0, 5);
         }
+        return ApplyHealthLoss(damage, true);
+    }
+
+    protected bool ApplyHealthLoss(float damage, bool playHitSound)
+    {
+        if (isDead)
+            return false;
+
         currentHp -= damage;
         currentHp = Mathf.Max(0, currentHp);
         onHpChanged?.Invoke(currentHp, maxHp);//Kích hoạt sự kiện để UI cập nhật
-        UpdatePlanetsUI();
+        if (playHitSound)
+            UpdatePlanetsUI();
         if (currentHp <= 0 && !isDead)
         {
             isDead = true;
             updateStatusCharacter?.HandleDeath();
             return true;
         }
+        if (isPlayer && playHitSound && damage > 0f)
+            AudioManager.instance?.RandomPlayHit(gameObject);
         return false;
     }
 
@@ -226,11 +237,13 @@ public class Character : MonoBehaviour
     {
         currentHp = maxHp;
     }
-    // public void Heal(float amount)
-    // {
-    //     currentHp = Mathf.Min(maxHp, currentHp + amount);
-    //     onHpChanged?.Invoke(currentHp, maxHp);
-    // }
+    public void Heal(float amount)
+    {
+        if (isDead || amount <= 0f) return;
+
+        currentHp = Mathf.Min(maxHp, currentHp + amount);
+        onHpChanged?.Invoke(currentHp, maxHp);
+    }
     // public void SetMaxHp(float newMaxHp)
     // {
     //     float hpRatio = maxHp > 0 ? currentHp / maxHp : 1f;

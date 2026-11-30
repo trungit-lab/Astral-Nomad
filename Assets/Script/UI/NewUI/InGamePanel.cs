@@ -131,6 +131,7 @@ public class InGamePanel : Panel
 
     private void OnSettingBtn()
     {
+        AudioManager.instance?.PlaySoundBt(gameObject);
         HUDSystem.Instance.Show<SettingPanel>();
         GameManager.instance.ChangeGameState(GameState.Pause);
     }
