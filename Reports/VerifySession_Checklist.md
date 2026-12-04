@@ -8,7 +8,7 @@ Thư mục: `D:\Unity\UIOracleIsolation\2026-10-10-A01-claude`, nhánh `claude/w
 - [ ] Chạy `git log --oneline 8b1eb07b..HEAD`: các bước A–F mỗi bước một commit, message rõ ràng.
 - [ ] Chạy `git diff --stat 8b1eb07b..HEAD`: chỉ được thay đổi các file sau.
   - `Assets/Data/Stage/*`
-  - `Assets/Data/Character/**`
+  - `Assets/Data/CharStats/**` (chỉ số Star và boss thực tế nằm ở đây; `Assets/Data/Character/**` chỉ trỏ tới chúng và không cần đổi)
   - `Assets/Prefabs/System/StageManager.prefab`
   - `StageSystem.cs`, `BaseBoss.cs`
   - Các file nêu trong mục F của plan
@@ -28,7 +28,7 @@ Thư mục: `D:\Unity\UIOracleIsolation\2026-10-10-A01-claude`, nhánh `claude/w
 - [ ] `DataStage-1..10`: phase boss có `timeToTrigger` từ 150 đến 180. Các phase trước tăng dần theo thời gian.
 - [ ] Chỉ số Star cấp 1–5:
   - `bulletDamage` là 10 / 14 / 20 / 28 / 40.
-  - `bulletRate` là 1 / 1,1 / 1,25 / 1,4 / 1,6.
+  - `bulletRate` là 1 / 0,909 / 0,8 / 0,714 / 0,625. Đây là khoảng nghỉ (giây) giữa hai phát bắn, tức nghịch đảo của 1 / 1,1 / 1,25 / 1,4 / 1,6 phát/giây (xem `Tower.cs`, `ShootTarget.cs`). `bulletRate` của boss và enemy không đổi.
   - `massRequired` cấp 5 là 3000.
 - [ ] HP boss: MiniBoss 1, 2, 3 là 600 / 800 / 1000. Boss cuối là 1500. DeathStar là 600.
 - [ ] `StageManager.prefab` có `listMaps` đủ 10 phần tử, đúng thứ tự `DataStage-1..10`.

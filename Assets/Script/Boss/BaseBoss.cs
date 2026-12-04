@@ -137,7 +137,7 @@ public abstract class BaseBoss : MonoBehaviour
     protected void RandomDelayToNext()
     {
         // If HP < 50% base, reduce delay between abilities
-        var scale = (_character.rb.mass <= 0.5f * _character.stats.baseHp) ? 0.5f : 1f;
+        var scale = (_character.CurrentHp <= 0.5f * _character.stats.baseHp) ? 0.5f : 1f;
         _delayNextAbility += Random.Range(_minDelayAbility, _maxDelayAbility) * scale;
     }
 

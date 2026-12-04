@@ -16,7 +16,7 @@ MonoBehaviour:
   baseHp: 5000
   baseCollisionDamage: 2500
   hardness: 60
-  massRequired: 5000
+  massRequired: 3000
   exposionMass: 5000
   satelliteCount: 5
   size: 3
@@ -24,8 +24,8 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 57b9355640df63a4893a8ca44e3c5fcb, type: 3}
   rotationSpeed: 90
   collisionRadius: 1.09
-  bulletDamage: 10
-  bulletRate: 1
+  bulletDamage: 40
+  bulletRate: 0.625
   bulletRange: 5
   bulletSpeed: 10
   bulletTime: 20

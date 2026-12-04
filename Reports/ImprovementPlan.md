@@ -74,8 +74,9 @@ Mỗi bước là một commit riêng. Bước nào lỗi thì chỉ cần rever
 **D. Cân bằng chỉ số (chỉ sửa data, trừ một dòng code)**
 - **Sát thương người chơi theo cấp:**
   - `bulletDamage`: 10 / 14 / 20 / 28 / 40.
-  - `bulletRate`: 1 / 1,1 / 1,25 / 1,4 / 1,6.
+  - `bulletRate`: 1 / 0,909 / 0,8 / 0,714 / 0,625. Trong code, `bulletRate` là **khoảng nghỉ (giây) giữa hai phát bắn** (`Tower.cs`: `WaitForSeconds(fireRate)`; `ShootTarget.cs`: `bulletFireInterval`), không phải số phát mỗi giây. Vì vậy ghi nghịch đảo của 1 / 1,1 / 1,25 / 1,4 / 1,6 phát/giây. Chỉ áp cho 5 cấp của Star; không đổi `bulletRate` của boss và enemy.
   - DPS tăng từ 10 lên 64.
+  - Các file chỉ số nằm ở `Assets/Data/CharStats/StarData/*` và `Assets/Data/CharStats/Bosses/*` (các asset trong `Assets/Data/Character/**` chỉ trỏ tới chúng).
 - **Ngưỡng khối lượng:** 0 / 250 / 750 / 1500 / **3000** (thay cho 5000).
 - **HP boss:**
   - MiniBoss 1, 2, 3: 600 / 800 / 1000.
