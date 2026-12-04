@@ -1,0 +1,6 @@
+{
+    "id": "TC-STATE-06",
+    "status": "Đạt",
+    "actual": "Về Menu, timeScale=1,2 | thời gian thực 6s",
+    "evidence": "Reports/ClientTest/TC-STATE-06/menu_after_win.png; Reports/ClientTest/logs/unity-playmode.log"
+}

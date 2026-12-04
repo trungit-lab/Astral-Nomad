@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 20:40:50Z" end-time="2026-12-04 20:42:04Z" duration="73,9698342">
+  <test-suite type="TestSuite" id="1104" name="CB-A01-20261010" fullname="CB-A01-20261010" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:40:50Z" end-time="2026-12-04 20:42:04Z" duration="73.969834" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1101" name="ClientTest.Tests.dll" fullname="D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Library/ScriptAssemblies/ClientTest.Tests.dll" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:40:50Z" end-time="2026-12-04 20:42:04Z" duration="73.953445" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="19084" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ClientTestGateway" fullname="ClientTestGateway" classname="ClientTestGateway" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:40:50Z" end-time="2026-12-04 20:42:04Z" duration="73.942486" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1099" name="PlayRun" fullname="ClientTestGateway.PlayRun" methodname="PlayRun" classname="ClientTestGateway" runstate="Runnable" seed="1814306558" result="Passed" start-time="2026-12-04 20:40:50Z" end-time="2026-12-04 20:42:04Z" duration="73.919183" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="1800000" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[
+IgnoreFailingMessages:true
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+[CT PLAY-L03-a1] trước khi chơi: mapLevelIndices[0]=2
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+[UBH] UbhShotManager Create instance.
+[UBH] UbhTimer Create instance.
+[UBH] UbhObjectPool Create instance.
+[UBH] UbhBulletManager Create instance.
+Start To Orbit Planet(Clone)
+0
+0
+0
+Absorbing min satellites. target Index: 0/ Planet(Clone)/ host: Player(Clone)
+0
+0
+0
+Start To Orbit Planet(Clone)
+100
+100
+0
+100
+100
+100
+Start To Orbit Planet(Clone)
+100
+0
+100
+100
+100
+100
+100
+Failed to load 'D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Assets/_LuckyCowboy/Fonts/FontLocalize/Baloo2-Bold SDF.asset'. File may be corrupted or was serialized with a newer version of Unity.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Final displayed skill: Mass gain increase
+Final displayed skill: Speed Increase
+Final displayed skill: HP Increase_0
+100
+Start To Orbit Planet(Clone)
+100
+100
+0
+0
+0
+0
+0
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+Absorbing min satellites. target Index: 1/ Planet(Clone)/ host: Player(Clone)
+100
+Start To Orbit Planet(Clone)
+100
+Start To Orbit Planet(Clone)
+100
+100
+100
+100
+100
+Start To Orbit Planet(Clone)
+100
+100
+100
+100
+100
+Absorbing min satellites. target Index: 1/ Planet(Clone)/ host: Player(Clone)
+100
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Final displayed skill: Solar Flare_0
+Final displayed skill: Asteroid Belt
+Final displayed skill: Orbital Railgun_0
+100
+Start To Orbit Planet(Clone)
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+Absorbing min satellites. target Index: 1/ Planet(Clone)/ host: Player(Clone)
+100
+100
+100
+100
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+100
+100
+0
+0
+0
+0
+0
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+Shooting with Starting Spiral
+192,4042<color=red>time in win panel!</color>
+[FIXED REWARD] Gốc: 0 | Hệ số: 1 | Kết quả: 126
+126
+[CT] PLAY RESULT {"level":3,"attempt":1,"speed":"x3","outcome":"Thắng","gameSeconds":192.36355590820313,"realSeconds":68.59767150878906,"bossAt":180.09324645996095,"bossFightSeconds":12.270309448242188,"maxStarLevel":3,"minHpPct":54.0,"kills":17,"stardust":544,"levelUps":2,"maxSatellites":2,"avgFrameMs":16.805683135986329,"worstFrameMs":36.34230422973633,"framesOver100ms":0,"exceptions":0,"bossName":"MiniBoss_1(Clone)","notes":"","sfxSeen":["Click Button","Bullet Shooting","Hit Sound 3","Hit Sound 2","Hit Sound 1","Consume Sound","Destroyed Sound","Big Bang","Entity Destroyed Sound"],"bossMusic":"","dangerZoneFrames":3562,"laserFrames":0,"bossAbilityStarts":1,"cutsceneMaxOrtho":22.0,"bossWarningSeen":true,"arenaSeen":false,"consumePresses":4,"damageBy":"bullet-of:Planet=444, drain:satellites=106, unattributed:scene-zone=32, contact:EnemyChaser=20, near:BulletPlanet3/Default=1","aliveSnaps":"t10: | t20: | t30: | t40:EnemyShooter=1,EnemyChaser=5 | t50:EnemyShooter=1,EnemyChaser=5 | t60:EnemyShooter=1,EnemyChaser=5 | t70:EnemyChaser=5 | t80:EnemyChaser=6 | t90:EnemyChaser=6 | t100:EnemyChaser=6 | t110:EnemyChaser=6 | t120:EnemyChaser=6 | t130:EnemyChaser=6 | t140:EnemyChaser=6 | t150:EnemyChaser=6 | t160:EnemyChaser=6 | t170:EnemyChaser=7 | t180:EnemyChaser=7 | t190:Boss=1"}
+Saving results to: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

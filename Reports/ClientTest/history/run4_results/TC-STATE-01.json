@@ -1,0 +1,6 @@
+{
+    "id": "TC-STATE-01",
+    "status": "Đạt",
+    "actual": "InGame, Player active, isGameRunning, InGamePanel hiện | thời gian thực 2s",
+    "evidence": "Reports/ClientTest/TC-STATE-01/ingame.png; Reports/ClientTest/logs/unity-playmode.log"
+}

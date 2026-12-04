@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="5" result="Passed" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 19:57:27Z" end-time="2026-12-04 19:58:04Z" duration="36,9363607">
+  <test-suite type="TestSuite" id="1012" name="CB-A01-20261010" fullname="CB-A01-20261010" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-04 19:57:27Z" end-time="2026-12-04 19:58:04Z" duration="36.936361" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1009" name="ClientTest.Tests.dll" fullname="D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Library/ScriptAssemblies/ClientTest.Tests.dll" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-04 19:57:27Z" end-time="2026-12-04 19:58:04Z" duration="36.921865" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="20672" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ClientTestGateway" fullname="ClientTestGateway" classname="ClientTestGateway" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-04 19:57:27Z" end-time="2026-12-04 19:58:04Z" duration="36.914844" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="ParameterizedMethod" id="1007" name="Case" fullname="ClientTestGateway.Case" classname="ClientTestGateway" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-04 19:57:27Z" end-time="2026-12-04 19:58:04Z" duration="36.904145" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="1800000" />
+          </properties>
+          <test-case id="1002" name="Case(&quot;TC_DISP_01&quot;)" fullname="ClientTestGateway.Case(&quot;TC_DISP_01&quot;)" methodname="Case" classname="ClientTestGateway" runstate="Runnable" seed="2065842652" result="Passed" start-time="2026-12-04 19:57:27Z" end-time="2026-12-04 19:57:30Z" duration="3.225022" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-DISP-01
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+Save file not found, let's create a new one!
+IsNew Day: True
+[CT TC-DISP-01] TMP=242 fontNull=0 theo font: LiberationSans SDF=91, bahnschrift-Regular SDF=67, bahnschrift-Condensed SDF=74, FiraSans-BlackItalic SDF=10
+[CT] ===== END TC-DISP-01 => Không đạt | fontNull=0 dùngLiberation=91 | TMP=242 fontNull=0 theo font: LiberationSans SDF=91, bahnschrift-Regular SDF=67, bahnschrift-Condensed SDF=74, FiraSans-BlackItalic SDF=10 ; thời gian thực 3s
+]]></output>
+          </test-case>
+          <test-case id="1003" name="Case(&quot;TC_DISP_02&quot;)" fullname="ClientTestGateway.Case(&quot;TC_DISP_02&quot;)" methodname="Case" classname="ClientTestGateway" runstate="Runnable" seed="813397901" result="Passed" start-time="2026-12-04 19:57:30Z" end-time="2026-12-04 19:57:54Z" duration="24.020711" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-DISP-02
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+[CT TC-DISP-02] Map blank: Cloud (1920x2500)
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: False
+Cannot change the sibling position of GameObject 'OpenPanel(Clone)' while activating or deactivating the parent GameObject HUD_System
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: False
+[CT TC-DISP-02] Panel Achievement không mở được qua nút (nút ẩn)
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: False
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: False
+0
+0
+0
+0
+0
+0
+0
+0
+[UBH] UbhShotManager Create instance.
+[UBH] UbhTimer Create instance.
+[UBH] UbhObjectPool Create instance.
+0
+0
+0
+0
+0
+[UBH] UbhBulletManager Create instance.
+2,135308<color=red>time in win panel!</color>
+[FIXED REWARD] Gốc: 0 | Hệ số: 1 | Kết quả: 10
+10
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: False
+<color=#0099bc><b>DOTWEEN ► </b></color>Target or field is missing/null (Void TryThrowEditorNullExceptionObject(UnityEngine.Object, System.String)) ► The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00010] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Behaviour.get_isActiveAndEnabled () [0x00006] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.EventSystems.UIBehaviour.IsActive () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\EventSystem\UIBehaviour.cs:28 
+  at UnityEngine.UI.Graphic.SetVerticesDirty () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:295 
+  at UnityEngine.UI.Graphic.set_color (UnityEngine.Color value) [0x00011] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:156 
+  at DG.Tweening.DOTweenModuleUI+<>c__DisplayClass4_0.<DOFade>b__1 (UnityEngine.Color x) [0x00000] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUI.cs:79 
+  at DG.Tweening.Plugins.ColorPlugin.EvaluateAndApply (DG.Tweening.Plugins.Options.ColorOptions options, DG.Tweening.Tween t, System.Boolean isRelative, DG.Tweening.Core.DOGetter`1[T] getter, DG.Tweening.Core.DOSetter`1[T] setter, System.Single elapsed, UnityEngine.Color startValue, UnityEngine.Color changeValue, System.Single duration, System.Boolean usingInversePosition, System.Int32 newCompletedSteps, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x0013c] in <82a2fd073ee449928e161903460426d7>:0 
+  at DG.Tweening.Core.TweenerCore`3[T1,T2,TPlugOptions].ApplyTween (System.Single prevPosition, System.Int32 prevCompletedLoops, System.Int32 newCompletedSteps, System.Boolean useInversePosition, DG.Tweening.Core.Enums.UpdateMode updateMode, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x00043] in <82a2fd073ee449928e161903460426d7>:0 
+
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+[FIXED REWARD] Gốc: 0 | Hệ số: 1 | Kết quả: 5
+5
+<color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - UnityEngine.Vector3 <DOScale>b__0()): the tween will now be killed ► Object reference not set to an instance of an object
+[CT] ===== END TC-DISP-02 => Không đạt | Ô trắng theo màn hình: Open:0, Map:1, Setting:0, Quest:0, Achievement:không mở được, Upgrade:0, InGame:0, Win:0, Lose:0 | Map blank: Cloud (1920x2500) ; Panel Achievement không mở được qua nút (nút ẩn) ; thời gian thực 24s
+]]></output>
+          </test-case>
+          <test-case id="1004" name="Case(&quot;TC_DISP_03&quot;)" fullname="ClientTestGateway.Case(&quot;TC_DISP_03&quot;)" methodname="Case" classname="ClientTestGateway" runstate="Runnable" seed="607718577" result="Passed" start-time="2026-12-04 19:57:54Z" end-time="2026-12-04 19:58:01Z" duration="7.159178" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-DISP-03
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+<color=#0099bc><b>DOTWEEN ► </b></color>Target or field is missing/null (Void TryThrowEditorNullExceptionObject(UnityEngine.Object, System.String)) ► The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00010] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Behaviour.get_isActiveAndEnabled () [0x00006] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.EventSystems.UIBehaviour.IsActive () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\EventSystem\UIBehaviour.cs:28 
+  at UnityEngine.UI.Graphic.SetVerticesDirty () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:295 
+  at UnityEngine.UI.Graphic.set_color (UnityEngine.Color value) [0x00011] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:156 
+  at DG.Tweening.DOTweenModuleUI+<>c__DisplayClass4_0.<DOFade>b__1 (UnityEngine.Color x) [0x00000] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUI.cs:79 
+  at DG.Tweening.Plugins.ColorPlugin.EvaluateAndApply (DG.Tweening.Plugins.Options.ColorOptions options, DG.Tweening.Tween t, System.Boolean isRelative, DG.Tweening.Core.DOGetter`1[T] getter, DG.Tweening.Core.DOSetter`1[T] setter, System.Single elapsed, UnityEngine.Color startValue, UnityEngine.Color changeValue, System.Single duration, System.Boolean usingInversePosition, System.Int32 newCompletedSteps, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x0013c] in <82a2fd073ee449928e161903460426d7>:0 
+  at DG.Tweening.Core.TweenerCore`3[T1,T2,TPlugOptions].ApplyTween (System.Single prevPosition, System.Int32 prevCompletedLoops, System.Int32 newCompletedSteps, System.Boolean useInversePosition, DG.Tweening.Core.Enums.UpdateMode updateMode, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x00043] in <82a2fd073ee449928e161903460426d7>:0 
+
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+[FIXED REWARD] Gốc: 0 | Hệ số: 1 | Kết quả: 5
+5
+[CT TC-DISP-03] boss session: {"level":10,"attempt":0,"speed":"x3","outcome":"Thua","gameSeconds":12.938865661621094,"realSeconds":3.844776153564453,"bossAt":1.4512290954589844,"bossFightSeconds":-1.0,"maxStarLevel":1,"minHpPct":10.0,"kills":0,"stardust":0,"levelUps":0,"maxSatellites":0,"avgFrameMs":16.750154495239259,"worstFrameMs":32.335296630859378,"framesOver100ms":0,"exceptions":0,"bossName":"SolarEaterBoss(Clone)","notes":"pink=FX_bullet_Boss/null-material","sfxSeen":["Bullet Shooting","Hit Sound 1","Hit Sound 2","Hit Sound 3","Defeat Sound"],"bossMusic":"","dangerZoneFrames":0,"laserFrames":0,"bossAbilityStarts":0,"cutsceneMaxOrtho":22.0,"bossWarningSeen":true,"arenaSeen":false}
+[CT] ===== END TC-DISP-03 => Không đạt | Renderer hồng: pink=FX_bullet_Boss/null-material | boss session: {"level":10,"attempt":0,"speed":"x3","outcome":"Thua","gameSeconds":12.938865661621094,"realSeconds":3.844776153564453,"bossAt":1.4512290954589844,"bossFightSeconds":-1.0,"maxStarLevel":1,"minHpPct":10.0,"kills":0,"stardust":0,"levelUps":0,"maxSatellites":0,"avgFrameMs":16.750154495239259,"worstFrameMs":32.335296630859378,"framesOver100ms":0,"exceptions":0,"bossName":"SolarEaterBoss(Clone)","notes":"pink=FX_bullet_Boss/null-material","sfxSeen":["Bullet Shooting","Hit Sound 1","Hit Sound 2","Hit Sound 3","Defeat Sound"],"bossMusic":"","dangerZoneFrames":0,"laserFrames":0,"bossAbilityStarts":0,"cutsceneMaxOrtho":22.0,"bossWarningSeen":true,"arenaSeen":false} ; thời gian thực 7s
+]]></output>
+          </test-case>
+          <test-case id="1005" name="Case(&quot;TC_DISP_04&quot;)" fullname="ClientTestGateway.Case(&quot;TC_DISP_04&quot;)" methodname="Case" classname="ClientTestGateway" runstate="Runnable" seed="104272276" result="Passed" start-time="2026-12-04 19:58:01Z" end-time="2026-12-04 19:58:04Z" duration="2.434065" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-DISP-04
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+<color=#0099bc><b>DOTWEEN ► </b></color>Target or field is missing/null (Void TryThrowEditorNullExceptionObject(UnityEngine.Object, System.String)) ► The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00010] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Behaviour.get_isActiveAndEnabled () [0x00006] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.EventSystems.UIBehaviour.IsActive () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\EventSystem\UIBehaviour.cs:28 
+  at UnityEngine.UI.Graphic.SetVerticesDirty () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:295 
+  at UnityEngine.UI.Graphic.set_color (UnityEngine.Color value) [0x00011] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:156 
+  at DG.Tweening.DOTweenModuleUI+<>c__DisplayClass4_0.<DOFade>b__1 (UnityEngine.Color x) [0x00000] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUI.cs:79 
+  at DG.Tweening.Plugins.ColorPlugin.EvaluateAndApply (DG.Tweening.Plugins.Options.ColorOptions options, DG.Tweening.Tween t, System.Boolean isRelative, DG.Tweening.Core.DOGetter`1[T] getter, DG.Tweening.Core.DOSetter`1[T] setter, System.Single elapsed, UnityEngine.Color startValue, UnityEngine.Color changeValue, System.Single duration, System.Boolean usingInversePosition, System.Int32 newCompletedSteps, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x0013c] in <82a2fd073ee449928e161903460426d7>:0 
+  at DG.Tweening.Core.TweenerCore`3[T1,T2,TPlugOptions].ApplyTween (System.Single prevPosition, System.Int32 prevCompletedLoops, System.Int32 newCompletedSteps, System.Boolean useInversePosition, DG.Tweening.Core.Enums.UpdateMode updateMode, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x00043] in <82a2fd073ee449928e161903460426d7>:0 
+
+
+<color=#0099bc><b>DOTWEEN ► </b></color>Target or field is missing/null (Void TryThrowEditorNullExceptionObject(UnityEngine.Object, System.String)) ► The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00010] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Behaviour.get_isActiveAndEnabled () [0x00006] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.EventSystems.UIBehaviour.IsActive () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\EventSystem\UIBehaviour.cs:28 
+  at UnityEngine.UI.Graphic.SetVerticesDirty () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:295 
+  at UnityEngine.UI.Graphic.set_color (UnityEngine.Color value) [0x00011] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:156 
+  at DG.Tweening.DOTweenModuleUI+<>c__DisplayClass4_0.<DOFade>b__1 (UnityEngine.Color x) [0x00000] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUI.cs:79 
+  at DG.Tweening.Plugins.ColorPlugin.EvaluateAndApply (DG.Tweening.Plugins.Options.ColorOptions options, DG.Tweening.Tween t, System.Boolean isRelative, DG.Tweening.Core.DOGetter`1[T] getter, DG.Tweening.Core.DOSetter`1[T] setter, System.Single elapsed, UnityEngine.Color startValue, UnityEngine.Color changeValue, System.Single duration, System.Boolean usingInversePosition, System.Int32 newCompletedSteps, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x0013c] in <82a2fd073ee449928e161903460426d7>:0 
+  at DG.Tweening.Core.TweenerCore`3[T1,T2,TPlugOptions].ApplyTween (System.Single prevPosition, System.Int32 prevCompletedLoops, System.Int32 newCompletedSteps, System.Boolean useInversePosition, DG.Tweening.Core.Enums.UpdateMode updateMode, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x00043] in <82a2fd073ee449928e161903460426d7>:0 
+
+
+<color=#0099bc><b>DOTWEEN ► </b></color>Target or field is missing/null (Void TryThrowEditorNullExceptionObject(UnityEngine.Object, System.String)) ► The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00010] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Behaviour.get_isActiveAndEnabled () [0x00006] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.EventSystems.UIBehaviour.IsActive () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\EventSystem\UIBehaviour.cs:28 
+  at UnityEngine.UI.Graphic.SetVerticesDirty () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:295 
+  at UnityEngine.UI.Image.set_fillAmount (System.Single value) [0x00016] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Image.cs:502 
+  at InGamePanel.<HealthBarUpdate>b__53_1 (System.Single x) [0x00000] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Script\UI\NewUI\InGamePanel.cs:237 
+  at DG.Tweening.Plugins.FloatPlugin.EvaluateAndApply (DG.Tweening.Plugins.Options.FloatOptions options, DG.Tweening.Tween t, System.Boolean isRelative, DG.Tweening.Core.DOGetter`1[T] getter, DG.Tweening.Core.DOSetter`1[T] setter, System.Single elapsed, System.Single startValue, System.Single changeValue, System.Single duration, System.Boolean usingInversePosition, System.Int32 newCompletedSteps, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x000e3] in <82a2fd073ee449928e161903460426d7>:0 
+  at DG.Tweening.Core.TweenerCore`3[T1,T2,TPlugOptions].ApplyTween (System.Single prevPosition, System.Int32 prevCompletedLoops, System.Int32 newCompletedSteps, System.Boolean useInversePosition, DG.Tweening.Core.Enums.UpdateMode updateMode, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x00043] in <82a2fd073ee449928e161903460426d7>:0 
+
+
+<color=#0099bc><b>DOTWEEN ► </b></color>Target or field is missing/null (Void TryThrowEditorNullExceptionObject(UnityEngine.Object, System.String)) ► The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00010] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Behaviour.get_isActiveAndEnabled () [0x00006] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.EventSystems.UIBehaviour.IsActive () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\EventSystem\UIBehaviour.cs:28 
+  at UnityEngine.UI.Graphic.SetVerticesDirty () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:295 
+  at UnityEngine.UI.Image.set_fillAmount (System.Single value) [0x00016] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Image.cs:502 
+  at InGamePanel.<HealthBarUpdate>b__53_1 (System.Single x) [0x00000] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Script\UI\NewUI\InGamePanel.cs:237 
+  at DG.Tweening.Plugins.FloatPlugin.EvaluateAndApply (DG.Tweening.Plugins.Options.FloatOptions options, DG.Tweening.Tween t, System.Boolean isRelative, DG.Tweening.Core.DOGetter`1[T] getter, DG.Tweening.Core.DOSetter`1[T] setter, System.Single elapsed, System.Single startValue, System.Single changeValue, System.Single duration, System.Boolean usingInversePosition, System.Int32 newCompletedSteps, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x000e3] in <82a2fd073ee449928e161903460426d7>:0 
+  at DG.Tweening.Core.TweenerCore`3[T1,T2,TPlugOptions].ApplyTween (System.Single prevPosition, System.Int32 prevCompletedLoops, System.Int32 newCompletedSteps, System.Boolean useInversePosition, DG.Tweening.Core.Enums.UpdateMode updateMode, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x00043] in <82a2fd073ee449928e161903460426d7>:0 
+
+
+<color=#0099bc><b>DOTWEEN ► </b></color>Target or field is missing/null (Void TryThrowEditorNullExceptionObject(UnityEngine.Object, System.String)) ► The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00010] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Behaviour.get_isActiveAndEnabled () [0x00006] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.EventSystems.UIBehaviour.IsActive () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\EventSystem\UIBehaviour.cs:28 
+  at UnityEngine.UI.Graphic.SetVerticesDirty () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:295 
+  at UnityEngine.UI.Graphic.set_color (UnityEngine.Color value) [0x00011] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:156 
+  at DG.Tweening.DOTweenModuleUI+<>c__DisplayClass3_0.<DOColor>b__1 (UnityEngine.Color x) [0x00000] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUI.cs:69 
+  at DG.Tweening.Plugins.ColorPlugin.EvaluateAndApply (DG.Tweening.Plugins.Options.ColorOptions options, DG.Tweening.Tween t, System.Boolean isRelative, DG.Tweening.Core.DOGetter`1[T] getter, DG.Tweening.Core.DOSetter`1[T] setter, System.Single elapsed, UnityEngine.Color startValue, UnityEngine.Color changeValue, System.Single duration, System.Boolean usingInversePosition, System.Int32 newCompletedSteps, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x00112] in <82a2fd073ee449928e161903460426d7>:0 
+  at DG.Tweening.Core.TweenerCore`3[T1,T2,TPlugOptions].ApplyTween (System.Single prevPosition, System.Int32 prevCompletedLoops, System.Int32 newCompletedSteps, System.Boolean useInversePosition, DG.Tweening.Core.Enums.UpdateMode updateMode, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x00043] in <82a2fd073ee449928e161903460426d7>:0 
+
+
+<color=#0099bc><b>DOTWEEN ► </b></color>Target or field is missing/null (Void TryThrowEditorNullExceptionObject(UnityEngine.Object, System.String)) ► The object of type 'UnityEngine.Transform' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00010] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Transform.set_position (UnityEngine.Vector3 value) [0x00006] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at DG.Tweening.ShortcutExtensions+<>c__DisplayClass32_0.<DOMove>b__1 (UnityEngine.Vector3 x) [0x00000] in <82a2fd073ee449928e161903460426d7>:0 
+  at DG.Tweening.Plugins.Vector3Plugin.EvaluateAndApply (DG.Tweening.Plugins.Options.VectorOptions options, DG.Tweening.Tween t, System.Boolean isRelative, DG.Tweening.Core.DOGetter`1[T] getter, DG.Tweening.Core.DOSetter`1[T] setter, System.Single elapsed, UnityEngine.Vector3 startValue, UnityEngine.Vector3 changeValue, System.Single duration, System.Boolean usingInversePosition, System.Int32 newCompletedSteps, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x0022b] in <82a2fd073ee449928e161903460426d7>:0 
+  at DG.Tweening.Core.TweenerCore`3[T1,T2,TPlugOptions].ApplyTween (System.Single prevPosition, System.Int32 prevCompletedLoops, System.Int32 newCompletedSteps, System.Boolean useInversePosition, DG.Tweening.Core.Enums.UpdateMode updateMode, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x00043] in <82a2fd073ee449928e161903460426d7>:0 
+
+
+<color=#0099bc><b>DOTWEEN ► </b></color>Target or field is missing/null (Void TryThrowEditorNullExceptionObject(UnityEngine.Object, System.String)) ► The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00010] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Behaviour.get_isActiveAndEnabled () [0x00006] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.EventSystems.UIBehaviour.IsActive () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\EventSystem\UIBehaviour.cs:28 
+  at UnityEngine.UI.Graphic.SetVerticesDirty () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:295 
+  at UnityEngine.UI.Image.set_fillAmount (System.Single value) [0x00016] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Image.cs:502 
+  at InGamePanel.<SetEvoluSlider>b__45_1 (System.Single x) [0x00000] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Script\UI\NewUI\InGamePanel.cs:153 
+  at DG.Tweening.Plugins.FloatPlugin.EvaluateAndApply (DG.Tweening.Plugins.Options.FloatOptions options, DG.Tweening.Tween t, System.Boolean isRelative, DG.Tweening.Core.DOGetter`1[T] getter, DG.Tweening.Core.DOSetter`1[T] setter, System.Single elapsed, System.Single startValue, System.Single changeValue, System.Single duration, System.Boolean usingInversePosition, System.Int32 newCompletedSteps, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x000e3] in <82a2fd073ee449928e161903460426d7>:0 
+  at DG.Tweening.Core.TweenerCore`3[T1,T2,TPlugOptions].ApplyTween (System.Single prevPosition, System.Int32 prevCompletedLoops, System.Int32 newCompletedSteps, System.Boolean useInversePosition, DG.Tweening.Core.Enums.UpdateMode updateMode, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x00043] in <82a2fd073ee449928e161903460426d7>:0 
+
+
+<color=#0099bc><b>DOTWEEN ► </b></color>Target or field is missing/null (Void TryThrowEditorNullExceptionObject(UnityEngine.Object, System.String)) ► The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00010] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Behaviour.get_isActiveAndEnabled () [0x00006] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.EventSystems.UIBehaviour.IsActive () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\EventSystem\UIBehaviour.cs:28 
+  at UnityEngine.UI.Graphic.SetVerticesDirty () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:295 
+  at UnityEngine.UI.Image.set_fillAmount (System.Single value) [0x00016] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Image.cs:502 
+  at InGamePanel.<HealthBarUpdate>b__53_1 (System.Single x) [0x00000] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Script\UI\NewUI\InGamePanel.cs:237 
+  at DG.Tweening.Plugins.FloatPlugin.EvaluateAndApply (DG.Tweening.Plugins.Options.FloatOptions options, DG.Tweening.Tween t, System.Boolean isRelative, DG.Tweening.Core.DOGetter`1[T] getter, DG.Tweening.Core.DOSetter`1[T] setter, System.Single elapsed, System.Single startValue, System.Single changeValue, System.Single duration, System.Boolean usingInversePosition, System.Int32 newCompletedSteps, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x000e3] in <82a2fd073ee449928e161903460426d7>:0 
+  at DG.Tweening.Core.TweenerCore`3[T1,T2,TPlugOptions].ApplyTween (System.Single prevPosition, System.Int32 prevCompletedLoops, System.Int32 newCompletedSteps, System.Boolean useInversePosition, DG.Tweening.Core.Enums.UpdateMode updateMode, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x00043] in <82a2fd073ee449928e161903460426d7>:0 
+
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+<color=#0099bc><b>DOTWEEN ► </b></color>An error inside a tween callback was taken care of (Void TryThrowEditorNullExceptionObject(UnityEngine.Object, System.String)) ► The object of type 'StageSystem' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object. Parameter name: obj
+
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowArgumentNullException (System.Object obj, System.String parameterName) [0x00010] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.MonoBehaviour.IsObjectMonoBehaviour (UnityEngine.Object obj) [0x00015] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.MonoBehaviour.StopCoroutine (UnityEngine.Coroutine routine) [0x00014] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at StageSystem.StopAllSpawnRoutines () [0x00021] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Script\Bot_SpaceShip\New\StageSystem.cs:397 
+  at StageSystem.HandleBossStage () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Script\Bot_SpaceShip\New\StageSystem.cs:455 
+  at DG.Tweening.Tween.OnTweenCallback (DG.Tweening.TweenCallback callback, DG.Tweening.Tween t) [0x00007] in <82a2fd073ee449928e161903460426d7>:0 
+
+
+[CT] ===== END TC-DISP-04 => Đạt | Sprite Star/Planet/Meteoroid/Boss đều có; sprite người chơi hiển thị | thời gian thực 2s
+]]></output>
+          </test-case>
+          <test-case id="1006" name="Case(&quot;TC_DISP_05&quot;)" fullname="ClientTestGateway.Case(&quot;TC_DISP_05&quot;)" methodname="Case" classname="ClientTestGateway" runstate="Runnable" seed="380338500" result="Passed" start-time="2026-12-04 19:58:04Z" end-time="2026-12-04 19:58:04Z" duration="0.045136" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-DISP-05
+[CT] ===== END TC-DISP-05 => Không test được | Đánh giá bằng mắt trên ảnh chụp (xem báo cáo) — chưa kết luận tự động | thời gian thực 0s
+Saving results to: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010\TestResults.xml
+]]></output>
+          </test-case>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

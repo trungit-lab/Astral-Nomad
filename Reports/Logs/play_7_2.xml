@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 20:18:27Z" end-time="2026-12-04 20:18:44Z" duration="17,5569758">
+  <test-suite type="TestSuite" id="1104" name="CB-A01-20261010" fullname="CB-A01-20261010" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:18:27Z" end-time="2026-12-04 20:18:44Z" duration="17.556976" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1101" name="ClientTest.Tests.dll" fullname="D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Library/ScriptAssemblies/ClientTest.Tests.dll" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:18:27Z" end-time="2026-12-04 20:18:44Z" duration="17.539729" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5460" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ClientTestGateway" fullname="ClientTestGateway" classname="ClientTestGateway" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:18:27Z" end-time="2026-12-04 20:18:44Z" duration="17.528422" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1099" name="PlayRun" fullname="ClientTestGateway.PlayRun" methodname="PlayRun" classname="ClientTestGateway" runstate="Runnable" seed="1811823248" result="Passed" start-time="2026-12-04 20:18:27Z" end-time="2026-12-04 20:18:44Z" duration="17.505376" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="1800000" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[
+IgnoreFailingMessages:true
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+[CT PLAY-L07-a2] trước khi chơi: mapLevelIndices[0]=6
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+[UBH] UbhShotManager Create instance.
+[UBH] UbhTimer Create instance.
+[UBH] UbhObjectPool Create instance.
+[UBH] UbhBulletManager Create instance.
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+Start To Orbit Planet(Clone)
+100
+100
+[FIXED REWARD] Gốc: 0 | Hệ số: 1 | Kết quả: 6
+6
+<color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - UnityEngine.Vector3 <DOScale>b__0()): the tween will now be killed ► Object reference not set to an instance of an object
+[CT] PLAY RESULT {"level":7,"attempt":2,"speed":"x3","outcome":"Thua","gameSeconds":36.454978942871097,"realSeconds":12.015190124511719,"bossAt":-1.0,"bossFightSeconds":-1.0,"maxStarLevel":1,"minHpPct":35.0,"kills":0,"stardust":35,"levelUps":0,"maxSatellites":2,"avgFrameMs":16.784753799438478,"worstFrameMs":31.786094665527345,"framesOver100ms":0,"exceptions":0,"bossName":"","notes":"","sfxSeen":["Click Button","Bullet Shooting","Hit Sound 2","Hit Sound 1","Destroyed Sound","Hit Sound 3","Defeat Sound"],"bossMusic":"","dangerZoneFrames":715,"laserFrames":0,"bossAbilityStarts":0,"cutsceneMaxOrtho":0.0,"bossWarningSeen":false,"arenaSeen":false,"damageBy":"near:DestroyAlienFar/Default=35, near:Planet/Default=25, drain:satellites=4, contact:EnemyChaser=1","aliveSnaps":"t10: | t20: | t30:EnemyShooter=1,EnemyChaser=1"}
+Saving results to: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

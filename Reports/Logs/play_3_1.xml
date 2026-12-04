@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 20:08:29Z" end-time="2026-12-04 20:08:56Z" duration="26,4695643">
+  <test-suite type="TestSuite" id="1103" name="CB-A01-20261010" fullname="CB-A01-20261010" runstate="Runnable" testcasecount="97" result="Passed" start-time="2026-12-04 20:08:29Z" end-time="2026-12-04 20:08:56Z" duration="26.469564" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1100" name="ClientTest.Tests.dll" fullname="D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Library/ScriptAssemblies/ClientTest.Tests.dll" runstate="Runnable" testcasecount="97" result="Passed" start-time="2026-12-04 20:08:29Z" end-time="2026-12-04 20:08:56Z" duration="26.451723" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="10180" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ClientTestGateway" fullname="ClientTestGateway" classname="ClientTestGateway" runstate="Runnable" testcasecount="97" result="Passed" start-time="2026-12-04 20:08:29Z" end-time="2026-12-04 20:08:56Z" duration="26.440019" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1099" name="PlayRun" fullname="ClientTestGateway.PlayRun" methodname="PlayRun" classname="ClientTestGateway" runstate="Runnable" seed="1998220953" result="Passed" start-time="2026-12-04 20:08:29Z" end-time="2026-12-04 20:08:56Z" duration="26.414654" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="1800000" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[
+IgnoreFailingMessages:true
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+[CT PLAY-L03-a1] trước khi chơi: mapLevelIndices[0]=2
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+[UBH] UbhShotManager Create instance.
+[UBH] UbhTimer Create instance.
+[UBH] UbhObjectPool Create instance.
+[UBH] UbhBulletManager Create instance.
+0
+0
+0
+0
+0
+0
+Start To Orbit Planet(Clone)
+100
+100
+100
+100
+Start To Orbit Planet(Clone)
+0
+100
+Start To Orbit Planet(Clone)
+100
+100
+100
+100
+100
+100
+0
+100
+0
+0
+0
+0
+0
+100
+100
+[FIXED REWARD] Gốc: 0 | Hệ số: 1 | Kết quả: 11
+11
+100
+<color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - UnityEngine.Vector3 <DOScale>b__0()): the tween will now be killed ► Object reference not set to an instance of an object
+[CT] PLAY RESULT {"level":3,"attempt":1,"speed":"x3","outcome":"Thua","gameSeconds":62.381492614746097,"realSeconds":20.658214569091798,"bossAt":-1.0,"bossFightSeconds":-1.0,"maxStarLevel":1,"minHpPct":1.6000056266784669,"kills":1,"stardust":133,"levelUps":0,"maxSatellites":2,"avgFrameMs":16.835676193237306,"worstFrameMs":38.70690155029297,"framesOver100ms":0,"exceptions":0,"bossName":"","notes":"","sfxSeen":["Click Button","Bullet Shooting","Hit Sound 2","Hit Sound 3","Destroyed Sound","Hit Sound 1","Defeat Sound"],"bossMusic":"","dangerZoneFrames":1227,"laserFrames":0,"bossAbilityStarts":0,"cutsceneMaxOrtho":0.0,"bossWarningSeen":false,"arenaSeen":false,"damageBy":"contact:EnemyChaser=58, drain:satellites=15, near:DestroyAlienFar/Default=14, near:BulletPlanet1/Default=11, contact:EnemyShooter=1","aliveSnaps":"t10: | t20: | t30: | t40:EnemyShooter=1,EnemyChaser=5 | t50:EnemyChaser=5,EnemyShooter=1 | t60:EnemyShooter=1,EnemyChaser=5"}
+Saving results to: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,6 @@
+{
+    "id": "TC-PAUSE-02",
+    "status": "Bị chặn",
+    "actual": "Boss không xuất hiện (Thua) — bot chết hoặc hết giờ trước 180 s, không kết luận được | pause 1 lần; thua=True; bossAt=-1,0; gameTimer=70,7 ; exception trong ca: 1 (đầu tiên: MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.\nYour script should either check if it is ) ; thời gian thực 33s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

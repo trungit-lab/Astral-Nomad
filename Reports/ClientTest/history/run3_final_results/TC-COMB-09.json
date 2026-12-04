@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-09",
+    "status": "Không đạt",
+    "actual": "Không thấy Fx_DangerZone nào trong 75 s đánh boss SolarEaterBoss(Clone) (có thể chỉ hiện ở kỹ năng khác) | boss session: {\"level\":10,\"attempt\":0,\"speed\":\"x3\",\"outcome\":\"Thua\",\"gameSeconds\":19.434019088745118,\"realSeconds\":6.0216064453125,\"bossAt\":1.419793963432312,\"bossFightSeconds\":-1.0,\"maxStarLevel\":1,\"minHpPct\":10.0,\"kills\":0,\"stardust\":0,\"levelUps\":0,\"maxSatellites\":0,\"avgFrameMs\":16.688419342041017,\"worstFrameMs\":28.377395629882814,\"framesOver100ms\":0,\"exceptions\":0,\"bossName\":\"SolarEaterBoss(Clone)\",\"notes\":\"pink=FX_bullet_Boss/null-material\",\"sfxSeen\":[\"Bullet Shooting\",\"Hit Sound 3\",\"Hit Sound 1\",\"Entity Laser Shooting\",\"Destroyed Sound\",\"Defeat Sound\"],\"bossMusic\":\"\",\"dangerZoneFrames\":0,\"laserFrames\":108,\"bossAbilityStarts\":1,\"cutsceneMaxOrtho\":22.0,\"bossWarningSeen\":true,\"arenaSeen\":false} ; dangerZoneFrames=0 boss=SolarEaterBoss(Clone) ; thời gian thực 9s",
+    "evidence": "Reports/ClientTest/TC-COMB-09/boss_boss_cutscene.png; Reports/ClientTest/logs/unity-playmode.log"
+}

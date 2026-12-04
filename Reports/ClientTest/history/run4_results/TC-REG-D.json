@@ -1,0 +1,6 @@
+{
+    "id": "TC-REG-D",
+    "status": "Đạt",
+    "actual": "Star dmg/rate/mass đúng bảng; chapter 1: MiniBoss 600/800, Solar Eater 1500, DeathStar 600 | Star dmg=10/14/20/28/40 rate=1/0,909/0,8/0,714/0,625 mass=0/250/750/1500/3000 ; Boss: galaxy-1 final=SolarEaterBosses:1500; galaxy-1 Lv0-3=MiniBoss_1:600; galaxy-1 Lv4-8=MiniBoss_2:800; galaxy-2 final=RoguePulsarBosses:1500; galaxy-2 Lv0-3=MiniBoss_2:800; galaxy-2 Lv4-8=MiniBoss_3:1000; galaxy-3 final=LeviathanBosses:1500; galaxy-3 Lv0-3=MiniBoss_2:800; galaxy-3 Lv4-8=MiniBoss_3:1000; default=DeadStarBosses:600 ; thời gian thực 2s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

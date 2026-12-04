@@ -1,0 +1,6 @@
+{
+    "id": "TC-STATE-09",
+    "status": "Không đạt",
+    "actual": "clickOk=True state=Menu stage=DataStage-2 selectedLv=1 | exception trong ca: 1 (đầu tiên: NullReferenceException: Object reference not set to an instance of an object | StageSystem.StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:227)) ; thời gian thực 16s",
+    "evidence": "Reports/ClientTest/TC-STATE-09/next_level.png; Reports/ClientTest/logs/unity-playmode.log"
+}

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 20:26:05Z" end-time="2026-12-04 20:27:41Z" duration="96,3544852">
+  <test-suite type="TestSuite" id="1104" name="CB-A01-20261010" fullname="CB-A01-20261010" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:26:05Z" end-time="2026-12-04 20:27:41Z" duration="96.354485" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1101" name="ClientTest.Tests.dll" fullname="D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Library/ScriptAssemblies/ClientTest.Tests.dll" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:26:05Z" end-time="2026-12-04 20:27:41Z" duration="96.337887" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="21052" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ClientTestGateway" fullname="ClientTestGateway" classname="ClientTestGateway" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:26:05Z" end-time="2026-12-04 20:27:41Z" duration="96.327932" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1099" name="PlayRun" fullname="ClientTestGateway.PlayRun" methodname="PlayRun" classname="ClientTestGateway" runstate="Runnable" seed="1061225474" result="Passed" start-time="2026-12-04 20:26:05Z" end-time="2026-12-04 20:27:41Z" duration="96.304015" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="1800000" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[
+IgnoreFailingMessages:true
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+[CT PLAY-L01-a3] trước khi chơi: mapLevelIndices[0]=0
+0
+0
+0
+0
+0
+0
+0
+0
+[UBH] UbhShotManager Create instance.
+[UBH] UbhTimer Create instance.
+[UBH] UbhObjectPool Create instance.
+0
+0
+0
+0
+0
+[UBH] UbhBulletManager Create instance.
+0
+0
+0
+0
+0
+0
+0
+0
+Start To Orbit Planet(Clone)
+0
+0
+0
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+100
+100
+100
+100
+Start To Orbit Planet(Clone)
+100
+Start To Orbit Planet(Clone)
+100
+Start To Orbit Planet(Clone)
+100
+0
+0
+0
+0
+Failed to load 'D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Assets/_LuckyCowboy/Fonts/FontLocalize/Baloo2-Bold SDF.asset'. File may be corrupted or was serialized with a newer version of Unity.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Final displayed skill: Mass gain increase
+Final displayed skill: HP Increase_0
+[FIXED REWARD] Gốc: 0 | Hệ số: 1 | Kết quả: 15
+15
+<color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - UnityEngine.Vector3 <DOScale>b__0()): the tween will now be killed ► Object reference not set to an instance of an object
+[CT] PLAY RESULT {"level":1,"attempt":3,"speed":"game (HUDSystem 1.2)","outcome":"Thua","gameSeconds":90.12224578857422,"realSeconds":90.92945861816406,"bossAt":-1.0,"bossFightSeconds":-1.0,"maxStarLevel":2,"minHpPct":0.9000045657157898,"kills":5,"stardust":181,"levelUps":1,"maxSatellites":2,"avgFrameMs":16.680944442749025,"worstFrameMs":37.445796966552737,"framesOver100ms":0,"exceptions":0,"bossName":"","notes":"","sfxSeen":["Click Button","Bullet Shooting","Hit Sound 2","Hit Sound 1","Destroyed Sound","Hit Sound 3","Defeat Sound"],"bossMusic":"","dangerZoneFrames":5376,"laserFrames":0,"bossAbilityStarts":0,"cutsceneMaxOrtho":0.0,"bossWarningSeen":false,"arenaSeen":false,"damageBy":"near:DestroyAlienFar/Default=65, drain:satellites=52, contact:EnemyChaser=7, near:BulletPlanet1/Default=5","aliveSnaps":"t10:EnemyShooter=2 | t20:EnemyShooter=1 | t30: | t40:EnemyChaser=3 | t50:EnemyChaser=3 | t60:EnemyChaser=3 | t70:EnemyChaser=2 | t80:EnemyChaser=1 | t90:"}
+Saving results to: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

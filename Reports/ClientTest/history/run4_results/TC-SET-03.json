@@ -1,0 +1,6 @@
+{
+    "id": "TC-SET-03",
+    "status": "Đạt",
+    "actual": "Đổi EN↔ES đúng, lưu qua reload và áp ngay khi vào menu | locales=3 khởi đầu=en-US sau ES=es-ES lưu=2 sau reload (menu)=es-ES sau mở Setting=es-ES sau EN=en-US lưu=1 ; thời gian thực 7s",
+    "evidence": "Reports/ClientTest/TC-SET-03/spanish.png; Reports/ClientTest/logs/unity-playmode.log"
+}

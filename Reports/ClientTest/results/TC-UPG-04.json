@@ -1,0 +1,6 @@
+{
+    "id": "TC-UPG-04",
+    "status": "Đạt",
+    "actual": "Ở cấp tối đa Lv6: bấm thêm không đổi level/tiền | mua 5 lần, level=6, dữ liệu max=5, bấm thêm được=False ; thời gian thực 4s",
+    "evidence": "Reports/ClientTest/TC-UPG-04/max_level.png; Reports/ClientTest/logs/unity-playmode.log"
+}

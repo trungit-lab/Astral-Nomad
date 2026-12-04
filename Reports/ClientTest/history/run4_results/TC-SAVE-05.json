@@ -1,0 +1,6 @@
+{
+    "id": "TC-SAVE-05",
+    "status": "Đạt",
+    "actual": "Thiếu file → tạo save mặc định | thời gian thực 3s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

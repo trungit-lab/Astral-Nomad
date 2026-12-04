@@ -1,0 +1,6 @@
+{
+    "id": "TC-MAP-09",
+    "status": "Đạt",
+    "actual": "Thua level 1 → tiến độ không đổi | thời gian thực 5s",
+    "evidence": "Reports/ClientTest/TC-MAP-09/lose.png; Reports/ClientTest/logs/unity-playmode.log"
+}

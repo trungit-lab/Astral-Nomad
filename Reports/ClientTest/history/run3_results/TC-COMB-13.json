@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-13",
+    "status": "Đạt",
+    "actual": "maxHp-1 → sống (HP=1); thêm 1 → boss chết, KillBoss=1, state Win, WinPanel hiện | HP boss sau maxHp-1 = 1; KillBoss=1; state=Win ; thời gian thực 5s",
+    "evidence": "Reports/ClientTest/TC-COMB-13/win_after_boss.png; Reports/ClientTest/logs/unity-playmode.log"
+}

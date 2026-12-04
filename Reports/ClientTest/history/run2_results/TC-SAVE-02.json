@@ -1,0 +1,6 @@
+{
+    "id": "TC-SAVE-02",
+    "status": "Đạt",
+    "actual": "Sau reload: tiền 4950, Speed Lv2, giá trị chỉ số 105 | thời gian thực 5s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

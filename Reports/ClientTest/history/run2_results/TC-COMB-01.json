@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-01",
+    "status": "Không đạt",
+    "actual": "Δquest=116 Δstage=62 Δmass=116 | Δquest=116 Δstage=62 Δmass=116 MassGainAmp=0 phase=1 ; exception trong ca: 2 (đầu tiên: MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.\nYour script should either check if it is ) ; thời gian thực 22s",
+    "evidence": "Reports/ClientTest/TC-COMB-01/after.png; Reports/ClientTest/logs/unity-playmode.log"
+}

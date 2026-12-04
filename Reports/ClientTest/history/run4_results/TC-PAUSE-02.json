@@ -1,0 +1,6 @@
+{
+    "id": "TC-PAUSE-02",
+    "status": "Đạt",
+    "actual": "Sau 2 lần Pause/Continue boss ra ở gameTimer 180,0 s | pause 2 lần; thua=False; bossAt=180,0; gameTimer=180,0 ; exception trong ca: 2 (đầu tiên: MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.\nYour script should either check if it is ) ; thời gian thực 127s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="5" result="Passed" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 19:56:20Z" end-time="2026-12-04 19:56:51Z" duration="30,8682017">
+  <test-suite type="TestSuite" id="1012" name="CB-A01-20261010" fullname="CB-A01-20261010" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-04 19:56:20Z" end-time="2026-12-04 19:56:51Z" duration="30.868202" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1009" name="ClientTest.Tests.dll" fullname="D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Library/ScriptAssemblies/ClientTest.Tests.dll" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-04 19:56:20Z" end-time="2026-12-04 19:56:51Z" duration="30.853567" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="4276" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ClientTestGateway" fullname="ClientTestGateway" classname="ClientTestGateway" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-04 19:56:20Z" end-time="2026-12-04 19:56:51Z" duration="30.846457" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="ParameterizedMethod" id="1007" name="Case" fullname="ClientTestGateway.Case" classname="ClientTestGateway" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-04 19:56:20Z" end-time="2026-12-04 19:56:51Z" duration="30.835566" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="1800000" />
+          </properties>
+          <test-case id="1002" name="Case(&quot;TC_UPG_01&quot;)" fullname="ClientTestGateway.Case(&quot;TC_UPG_01&quot;)" methodname="Case" classname="ClientTestGateway" runstate="Runnable" seed="1570678028" result="Passed" start-time="2026-12-04 19:56:20Z" end-time="2026-12-04 19:56:24Z" duration="3.971445" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-UPG-01
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+[CT] ===== END TC-UPG-01 => Đạt | 9 thẻ, 9 loại khác nhau | thời gian thực 4s
+]]></output>
+          </test-case>
+          <test-case id="1003" name="Case(&quot;TC_UPG_02&quot;)" fullname="ClientTestGateway.Case(&quot;TC_UPG_02&quot;)" methodname="Case" classname="ClientTestGateway" runstate="Runnable" seed="309179215" result="Passed" start-time="2026-12-04 19:56:24Z" end-time="2026-12-04 19:56:35Z" duration="10.624754" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-UPG-02
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+[CT] ===== END TC-UPG-02 => Đạt | tiền 49 (giá 50): nút không tương tác, Lv1, còn 49 ✓ | tiền 50 (giá 50): bấm được, Lv2, còn 0 ✓ | tiền 51 (giá 50): bấm được, Lv2, còn 1 ✓ | thời gian thực 11s
+]]></output>
+          </test-case>
+          <test-case id="1004" name="Case(&quot;TC_UPG_03&quot;)" fullname="ClientTestGateway.Case(&quot;TC_UPG_03&quot;)" methodname="Case" classname="ClientTestGateway" runstate="Runnable" seed="15802908" result="Passed" start-time="2026-12-04 19:56:35Z" end-time="2026-12-04 19:56:40Z" duration="5.566945" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-UPG-03
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+[CT] ===== END TC-UPG-03 => Đạt | speed: Lv1→2 trừ 50 ✓ | controllability: Lv1→2 trừ 50 ✓ | massGained: Lv1→2 trừ 50 ✓ | dmgResistance: Lv1→2 trừ 50 ✓ | shieldPower: Lv1→2 trừ 100 ✓ | shieldRecoverRate: Lv1→2 trừ 100 ✓ | technologyBoost: Lv1→2 trừ 100 ✓ | moreUnit: Lv1→2 trừ 5000 ✓ | pointRate: Lv1→2 trừ 100 ✓ | thời gian thực 6s
+]]></output>
+          </test-case>
+          <test-case id="1005" name="Case(&quot;TC_UPG_04&quot;)" fullname="ClientTestGateway.Case(&quot;TC_UPG_04&quot;)" methodname="Case" classname="ClientTestGateway" runstate="Runnable" seed="1321505814" result="Passed" start-time="2026-12-04 19:56:40Z" end-time="2026-12-04 19:56:44Z" duration="4.052277" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-UPG-04
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+[CT TC-UPG-04] mua 5 lần, level=6, dữ liệu max=5, bấm thêm được=False
+[CT] ===== END TC-UPG-04 => Đạt | Ở cấp tối đa Lv6: bấm thêm không đổi level/tiền | mua 5 lần, level=6, dữ liệu max=5, bấm thêm được=False ; thời gian thực 4s
+]]></output>
+          </test-case>
+          <test-case id="1006" name="Case(&quot;TC_UPG_05&quot;)" fullname="ClientTestGateway.Case(&quot;TC_UPG_05&quot;)" methodname="Case" classname="ClientTestGateway" runstate="Runnable" seed="6619987" result="Passed" start-time="2026-12-04 19:56:44Z" end-time="2026-12-04 19:56:51Z" duration="6.600594" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-UPG-05
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+0
+0
+0
+0
+0
+0
+0
+0
+[UBH] UbhShotManager Create instance.
+[UBH] UbhTimer Create instance.
+[UBH] UbhObjectPool Create instance.
+0
+0
+0
+0
+0
+[UBH] UbhBulletManager Create instance.
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+<color=#0099bc><b>DOTWEEN ► </b></color>Target or field is missing/null (Void TryThrowEditorNullExceptionObject(UnityEngine.Object, System.String)) ► The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00010] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Behaviour.get_isActiveAndEnabled () [0x00006] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.EventSystems.UIBehaviour.IsActive () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\EventSystem\UIBehaviour.cs:28 
+  at UnityEngine.UI.Graphic.SetVerticesDirty () [0x00001] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:295 
+  at UnityEngine.UI.Graphic.set_color (UnityEngine.Color value) [0x00011] in D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc\Runtime\UGUI\UI\Core\Graphic.cs:156 
+  at DG.Tweening.DOTweenModuleUI+<>c__DisplayClass4_0.<DOFade>b__1 (UnityEngine.Color x) [0x00000] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUI.cs:79 
+  at DG.Tweening.Plugins.ColorPlugin.EvaluateAndApply (DG.Tweening.Plugins.Options.ColorOptions options, DG.Tweening.Tween t, System.Boolean isRelative, DG.Tweening.Core.DOGetter`1[T] getter, DG.Tweening.Core.DOSetter`1[T] setter, System.Single elapsed, UnityEngine.Color startValue, UnityEngine.Color changeValue, System.Single duration, System.Boolean usingInversePosition, System.Int32 newCompletedSteps, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x0013c] in <82a2fd073ee449928e161903460426d7>:0 
+  at DG.Tweening.Core.TweenerCore`3[T1,T2,TPlugOptions].ApplyTween (System.Single prevPosition, System.Int32 prevCompletedLoops, System.Int32 newCompletedSteps, System.Boolean useInversePosition, DG.Tweening.Core.Enums.UpdateMode updateMode, DG.Tweening.Core.Enums.UpdateNotice updateNotice) [0x00043] in <82a2fd073ee449928e161903460426d7>:0 
+
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+[CT TC-UPG-05] Lv1: maxSpeed=10 TotalUnit=2; Lv2: maxSpeed=10,5 TotalUnit=3
+[CT] ===== END TC-UPG-05 => Đạt | Speed Lv2 tăng maxSpeed 10→10,5; MoreUnit Lv2 tăng TotalUnit 2→3 | Lv1: maxSpeed=10 TotalUnit=2; Lv2: maxSpeed=10,5 TotalUnit=3 ; thời gian thực 7s
+Saving results to: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010\TestResults.xml
+]]></output>
+          </test-case>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

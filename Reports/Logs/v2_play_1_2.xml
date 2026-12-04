@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 20:32:28Z" end-time="2026-12-04 20:35:51Z" duration="203,2698339">
+  <test-suite type="TestSuite" id="1104" name="CB-A01-20261010" fullname="CB-A01-20261010" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:32:28Z" end-time="2026-12-04 20:35:51Z" duration="203.269834" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1101" name="ClientTest.Tests.dll" fullname="D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Library/ScriptAssemblies/ClientTest.Tests.dll" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:32:28Z" end-time="2026-12-04 20:35:51Z" duration="203.253226" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="15544" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ClientTestGateway" fullname="ClientTestGateway" classname="ClientTestGateway" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:32:28Z" end-time="2026-12-04 20:35:51Z" duration="203.242367" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1099" name="PlayRun" fullname="ClientTestGateway.PlayRun" methodname="PlayRun" classname="ClientTestGateway" runstate="Runnable" seed="401319049" result="Passed" start-time="2026-12-04 20:32:28Z" end-time="2026-12-04 20:35:51Z" duration="203.220052" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="1800000" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[
+IgnoreFailingMessages:true
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+[CT PLAY-L01-a2] trước khi chơi: mapLevelIndices[0]=0
+0
+0
+0
+0
+0
+0
+0
+0
+[UBH] UbhShotManager Create instance.
+[UBH] UbhTimer Create instance.
+[UBH] UbhObjectPool Create instance.
+0
+0
+0
+0
+0
+[UBH] UbhBulletManager Create instance.
+0
+0
+0
+0
+MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+UnityEngine.Behaviour.get_isActiveAndEnabled () (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+BaseEnemy.TryGetSeparationBody (UnityEngine.Vector2& center, System.Single& radius) (at Assets/Script/Enemy/BaseEnemy.cs:198)
+BaseEnemy.ApplySeparation (UnityEngine.Vector2 desiredVelocity) (at Assets/Script/Enemy/BaseEnemy.cs:144)
+EnemyShooter.BehaviorMoving () (at Assets/Script/Enemy/EnemyShooter/EnemyShooter.cs:45)
+BaseEnemy+<Init>d__20.MoveNext () (at Assets/Script/Enemy/BaseEnemy.cs:95)
+UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+
+0
+0
+0
+0
+Start To Orbit Planet(Clone)
+0
+0
+0
+100
+100
+Start To Orbit Planet(Clone)
+100
+Start To Orbit Planet(Clone)
+100
+Absorbing min satellites. target Index: 0/ Planet(Clone)/ host: Player(Clone)
+100
+100
+100
+Start To Orbit Planet(Clone)
+100
+Failed to load 'D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Assets/_LuckyCowboy/Fonts/FontLocalize/Baloo2-Bold SDF.asset'. File may be corrupted or was serialized with a newer version of Unity.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Final displayed skill: Orbital Railgun_0
+Final displayed skill: Solar Flare_0
+Final displayed skill: Asteroid Belt
+100
+Start To Orbit Planet(Clone)
+100
+100
+100
+100
+100
+Start To Orbit Planet(Clone)
+0
+0
+0
+0
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+100
+Absorbing min satellites. target Index: 1/ Planet(Clone)/ host: Player(Clone)
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+100
+Absorbing min satellites. target Index: 1/ Planet(Clone)/ host: Player(Clone)
+MissingReferenceException: The object of type 'Character' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+UnityEngine.Component.get_gameObject () (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+ObjectPool.DisableAllExcept (CharacterType type) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:161)
+StageSystem.SpawnUnit (CharacterType characterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:310)
+StageSystem+<SpawnRoutine>d__35.MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:355)
+UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+UnityEngine.MonoBehaviour:StartCoroutine(IEnumerator)
+StageSystem:StartStage(StateData) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:336)
+StageSystem:SetStageIndex(Int32) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:198)
+StageSystem:NextStage() (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:185)
+StageSystem:CheckStageProgress() (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:114)
+StageSystem:Update() (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:101)
+
+Shooting with Starting Spiral
+194,9986<color=red>time in win panel!</color>
+[FIXED REWARD] Gốc: 0 | Hệ số: 1 | Kết quả: 60
+60
+[CT] PLAY RESULT {"level":1,"attempt":2,"speed":"game (HUDSystem 1.2)","outcome":"Thắng","gameSeconds":0.0,"realSeconds":197.86520385742188,"bossAt":180.04473876953126,"bossFightSeconds":-180.04473876953126,"maxStarLevel":2,"minHpPct":50.100006103515628,"kills":9,"stardust":375,"levelUps":1,"maxSatellites":2,"avgFrameMs":16.688493728637697,"worstFrameMs":39.58759689331055,"framesOver100ms":0,"exceptions":2,"bossName":"MiniBoss_1(Clone)","notes":" exceptions[0]=MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.\nYour script should either check if it is null or you should n","sfxSeen":["Click Button","Bullet Shooting","Hit Sound 1","Hit Sound 2","Hit Sound 3","Destroyed Sound","Consume Sound","Laser Shooting","Entity Destroyed Sound","Big Bang"],"bossMusic":"","dangerZoneFrames":10759,"laserFrames":0,"bossAbilityStarts":1,"cutsceneMaxOrtho":22.0,"bossWarningSeen":false,"arenaSeen":false,"consumePresses":3,"damageBy":"drain:satellites=246, near:DestroyAlienFar/Default=34, contact:Boss=25, contact:EnemyChaser=20, near:BulletPlanet1/Default=10, contact:EnemyShooter=10, bullet:boss=10, near:bullet_plane_lv2/Default=5, near:BulletPlanet2/Default=5, bullet:enemy=1","aliveSnaps":"t10:EnemyShooter=3 | t20:EnemyShooter=1 | t30:EnemyShooter=1 | t40:EnemyChaser=3,EnemyShooter=1 | t50:EnemyChaser=3 | t60:EnemyChaser=3 | t70:EnemyChaser=3 | t80:EnemyChaser=1 | t90: | t100: | t110: | t120: | t130: | t140: | t150:EnemyChaser=1 | t160: | t170: | t180: | t190:Boss=1"}
+Saving results to: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,6 @@
+{
+    "id": "TC-SAVE-01",
+    "status": "Đạt",
+    "actual": "Sau reload: mapLevelIndices[0]=1, 2 level mở | thời gian thực 6s",
+    "evidence": "Reports/ClientTest/TC-SAVE-01/map_after_reload.png; Reports/ClientTest/logs/unity-playmode.log"
+}

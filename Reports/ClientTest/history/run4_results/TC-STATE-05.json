@@ -1,0 +1,6 @@
+{
+    "id": "TC-STATE-05",
+    "status": "Đạt",
+    "actual": "GameOver, LosePanel hiện, InGamePanel ẩn | thời gian thực 6s",
+    "evidence": "Reports/ClientTest/TC-STATE-05/lose.png; Reports/ClientTest/logs/unity-playmode.log"
+}

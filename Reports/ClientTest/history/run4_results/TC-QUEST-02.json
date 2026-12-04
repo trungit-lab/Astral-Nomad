@@ -1,0 +1,6 @@
+{
+    "id": "TC-QUEST-02",
+    "status": "Đạt",
+    "actual": "AbsorbStardust tăng 76 sau 20 s chơi | thời gian thực 22s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

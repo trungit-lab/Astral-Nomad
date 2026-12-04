@@ -1,0 +1,6 @@
+{
+    "id": "TC-REG-F",
+    "status": "Không đạt",
+    "actual": "meta xung đột: Assets\\Sprites\\Remake\\Ingame\\Consume2.png.meta; Fx_DangerZone=1; TMP null=0 | Fx_DangerZone instance trong scene=1; TMP font null=0 ; thời gian thực 2s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

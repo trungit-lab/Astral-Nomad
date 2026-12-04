@@ -1,0 +1,6 @@
+{
+    "id": "TC-MAP-07",
+    "status": "Đạt",
+    "actual": "Thắng level 1 → mapLevelIndices[0]=1 (level 2 mở) | thời gian thực 5s",
+    "evidence": "Reports/ClientTest/TC-MAP-07/win.png; Reports/ClientTest/logs/unity-playmode.log"
+}

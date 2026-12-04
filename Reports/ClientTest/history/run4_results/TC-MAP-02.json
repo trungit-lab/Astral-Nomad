@@ -1,0 +1,6 @@
+{
+    "id": "TC-MAP-02",
+    "status": "Đạt",
+    "actual": "Đi vòng 3 chapter đúng thứ tự; tên chapter/boss đúng | 2:galaxy-3/The Void Leviathan -> 0:galaxy-1/The Solar Eater/G0 -> 1:galaxy-2/The Rogue Pulsar/G1 -> 2:galaxy-3/The Void Leviathan/G2 -> 1:galaxy-2/The Rogue Pulsar -> 0:galaxy-1/The Solar Eater -> 2:galaxy-3/The Void Leviathan ; thời gian thực 4s",
+    "evidence": "Reports/ClientTest/TC-MAP-02/chapter_after_next.png; Reports/ClientTest/logs/unity-playmode.log"
+}

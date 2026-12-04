@@ -1,0 +1,6 @@
+{
+    "id": "TC-MAP-01",
+    "status": "Đạt",
+    "actual": "Chapter 1 chọn được, 2-3 khoá: True,False,False | thời gian thực 2s",
+    "evidence": "Reports/ClientTest/TC-MAP-01/map.png; Reports/ClientTest/logs/unity-playmode.log"
+}

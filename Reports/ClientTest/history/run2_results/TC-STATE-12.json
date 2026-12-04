@@ -1,0 +1,6 @@
+{
+    "id": "TC-STATE-12",
+    "status": "Đạt",
+    "actual": "Sau khi chọn thẻ game chạy bình thường, timeScale=1 | settingClickable=True settingOpen=True ; sau Continue: timeScale=1,2 levelUp=True ; thời gian thực 9s",
+    "evidence": "Reports/ClientTest/TC-STATE-12/after_card.png; Reports/ClientTest/logs/unity-playmode.log"
+}

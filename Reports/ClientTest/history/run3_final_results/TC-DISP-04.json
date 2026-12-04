@@ -1,0 +1,6 @@
+{
+    "id": "TC-DISP-04",
+    "status": "Đạt",
+    "actual": "Sprite Star/Planet/Meteoroid/Boss đều có; sprite người chơi hiển thị | thời gian thực 2s",
+    "evidence": "Reports/ClientTest/TC-DISP-04/ingame_player.png; Reports/ClientTest/logs/unity-playmode.log"
+}

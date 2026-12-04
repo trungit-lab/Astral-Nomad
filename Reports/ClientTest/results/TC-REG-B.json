@@ -1,0 +1,6 @@
+{
+    "id": "TC-REG-B",
+    "status": "Đạt",
+    "actual": "Pool Boss bị xoá → có log lỗi rõ ràng, boss vẫn tạo, 0 exception | poolCó=True log=True boss=True exceptions=0 ; thời gian thực 3s",
+    "evidence": "Reports/ClientTest/TC-REG-B/boss_after_pool_drop.png; Reports/ClientTest/logs/unity-playmode.log"
+}

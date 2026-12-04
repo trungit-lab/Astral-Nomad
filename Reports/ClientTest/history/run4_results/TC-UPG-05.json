@@ -1,0 +1,6 @@
+{
+    "id": "TC-UPG-05",
+    "status": "Đạt",
+    "actual": "Speed Lv2 tăng maxSpeed 10→10,5; MoreUnit Lv2 tăng TotalUnit 2→3 | Lv1: maxSpeed=10 TotalUnit=2; Lv2: maxSpeed=10,5 TotalUnit=3 ; thời gian thực 7s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

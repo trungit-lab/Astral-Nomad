@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-02",
+    "status": "Đạt",
+    "actual": "mass 249/250/251 → cấp (index) 0/1/1 | thời gian thực 3s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

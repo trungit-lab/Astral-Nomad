@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 20:30:16Z" end-time="2026-12-04 20:30:26Z" duration="10,3040006">
+  <test-suite type="TestSuite" id="1104" name="CB-A01-20261010" fullname="CB-A01-20261010" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:30:16Z" end-time="2026-12-04 20:30:26Z" duration="10.304001" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1101" name="ClientTest.Tests.dll" fullname="D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Library/ScriptAssemblies/ClientTest.Tests.dll" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:30:16Z" end-time="2026-12-04 20:30:26Z" duration="10.288709" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="22312" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ClientTestGateway" fullname="ClientTestGateway" classname="ClientTestGateway" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:30:16Z" end-time="2026-12-04 20:30:26Z" duration="10.280956" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1100" name="BossRun" fullname="ClientTestGateway.BossRun" methodname="BossRun" classname="ClientTestGateway" runstate="Runnable" seed="93183246" result="Passed" start-time="2026-12-04 20:30:16Z" end-time="2026-12-04 20:30:26Z" duration="10.257366" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="1800000" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[
+IgnoreFailingMessages:true
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+[UBH] UbhShotManager Create instance.
+[UBH] UbhTimer Create instance.
+[UBH] UbhObjectPool Create instance.
+[UBH] UbhBulletManager Create instance.
+[FIXED REWARD] Gốc: 0 | Hệ số: 1 | Kết quả: 5
+5
+<color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - UnityEngine.Vector3 <DOScale>b__0()): the tween will now be killed ► Object reference not set to an instance of an object
+[CT] BOSS RESULT {"level":10,"attempt":0,"speed":"x3","outcome":"Thua","gameSeconds":13.108771324157715,"realSeconds":3.8877525329589845,"bossAt":1.5082459449768067,"bossFightSeconds":-1.0,"maxStarLevel":1,"minHpPct":10.0,"kills":0,"stardust":0,"levelUps":0,"maxSatellites":0,"avgFrameMs":16.738506317138673,"worstFrameMs":34.40970230102539,"framesOver100ms":0,"exceptions":0,"bossName":"SolarEaterBoss(Clone)","notes":"boss=SolarEaterBoss(Clone) baseHp=1500 bossHpMinPct=97,7 enrageAt=-1,0 survivedAfterBoss=11,6 exceptions=0","sfxSeen":["Bullet Shooting","Hit Sound 1","Hit Sound 2","Hit Sound 3","Defeat Sound"],"bossMusic":"","dangerZoneFrames":0,"laserFrames":0,"bossAbilityStarts":0,"cutsceneMaxOrtho":22.0,"bossWarningSeen":true,"arenaSeen":false,"damageBy":"contact:Boss=90","aliveSnaps":"t10:Boss=1"}
+Saving results to: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

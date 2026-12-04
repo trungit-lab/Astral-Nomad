@@ -1,0 +1,6 @@
+{
+    "id": "TC-STATE-02",
+    "status": "Đạt",
+    "actual": "Pause: state=Pause, timeScale=0, gameTimer đứng yên (2,44) | thời gian thực 6s",
+    "evidence": "Reports/ClientTest/TC-STATE-02/paused.png; Reports/ClientTest/logs/unity-playmode.log"
+}

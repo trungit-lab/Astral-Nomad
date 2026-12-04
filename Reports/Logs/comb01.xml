@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 21:35:42Z" end-time="2026-12-04 21:36:03Z" duration="21,2001914">
+  <test-suite type="TestSuite" id="1009" name="CB-A01-20261010" fullname="CB-A01-20261010" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-04 21:35:42Z" end-time="2026-12-04 21:36:03Z" duration="21.200191" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1006" name="ClientTest.Tests.dll" fullname="D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Library/ScriptAssemblies/ClientTest.Tests.dll" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-04 21:35:42Z" end-time="2026-12-04 21:36:03Z" duration="21.186311" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="16032" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ClientTestGateway" fullname="ClientTestGateway" classname="ClientTestGateway" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-04 21:35:42Z" end-time="2026-12-04 21:36:03Z" duration="21.177888" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="ParameterizedMethod" id="1003" name="Case" fullname="ClientTestGateway.Case" classname="ClientTestGateway" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-04 21:35:42Z" end-time="2026-12-04 21:36:03Z" duration="21.167983" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="1800000" />
+          </properties>
+          <test-case id="1002" name="Case(&quot;TC_COMB_01&quot;)" fullname="ClientTestGateway.Case(&quot;TC_COMB_01&quot;)" methodname="Case" classname="ClientTestGateway" runstate="Runnable" seed="208225121" result="Passed" start-time="2026-12-04 21:35:42Z" end-time="2026-12-04 21:36:03Z" duration="21.150557" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-COMB-01
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+0
+0
+0
+0
+0
+0
+0
+0
+[UBH] UbhShotManager Create instance.
+[UBH] UbhTimer Create instance.
+[UBH] UbhObjectPool Create instance.
+0
+0
+0
+0
+0
+[UBH] UbhBulletManager Create instance.
+Start To Orbit Planet(Clone)
+0
+0
+0
+0
+MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+UnityEngine.Behaviour.get_isActiveAndEnabled () (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+BaseEnemy.TryGetSeparationBody (UnityEngine.Vector2& center, System.Single& radius) (at Assets/Script/Enemy/BaseEnemy.cs:198)
+BaseEnemy.ApplySeparation (UnityEngine.Vector2 desiredVelocity) (at Assets/Script/Enemy/BaseEnemy.cs:144)
+EnemyShooter.BehaviorMoving () (at Assets/Script/Enemy/EnemyShooter/EnemyShooter.cs:45)
+BaseEnemy+<Init>d__20.MoveNext () (at Assets/Script/Enemy/BaseEnemy.cs:95)
+UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+
+0
+0
+0
+0
+0
+0
+0
+100
+100
+100
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+100
+100
+100
+Start To Orbit Planet(Clone)
+[FIXED REWARD] Gốc: 0 | Hệ số: 1 | Kết quả: 7
+7
+[CT TC-COMB-01] Δquest=59 Δstage=10 Δmass=59 MassGainAmp=0 phase=1
+[CT] ===== END TC-COMB-01 => Đạt | Nhặt 59 mảnh: Δquest=Δmass=59 (bộ đếm stage bị đặt lại khi sang phase, Δstage=10) | Δquest=59 Δstage=10 Δmass=59 MassGainAmp=0 phase=1 ; exception trong ca: 1 (đầu tiên: MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.
+Your script should either check if it is ) ; thời gian thực 21s
+Saving results to: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010\TestResults.xml
+]]></output>
+          </test-case>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

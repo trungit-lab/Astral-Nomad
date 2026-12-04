@@ -1,0 +1,6 @@
+{
+    "id": "TC-SET-01",
+    "status": "Đạt",
+    "actual": "Tắt nhạc: -80 dB, lưu qua reload, bật lại về -3,1 dB | dB: bật=-3,1 tắt=-80,0 sau reload=-80,0 bật lại=-3,1 ; thời gian thực 7s",
+    "evidence": "Reports/ClientTest/TC-SET-01/setting.png; Reports/ClientTest/logs/unity-playmode.log"
+}

@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-17",
+    "status": "Đạt",
+    "actual": "Sau khi chết: state=GameOver, không hồi sinh (GameOver ngay; BasicReSpawn/ReSpawnPlayer không nằm trong luồng Normal) | thời gian thực 4s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

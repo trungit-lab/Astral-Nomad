@@ -1,0 +1,6 @@
+{
+    "id": "TC-AUDIO-03",
+    "status": "Không đạt",
+    "actual": "clip khi boss ra = '' (mong đợi null) | boss session: {\"level\":10,\"attempt\":0,\"speed\":\"x3\",\"outcome\":\"Thua\",\"gameSeconds\":14.915633201599121,\"realSeconds\":4.526157379150391,\"bossAt\":1.4099067449569703,\"bossFightSeconds\":-1.0,\"maxStarLevel\":1,\"minHpPct\":20.0,\"kills\":0,\"stardust\":1,\"levelUps\":0,\"maxSatellites\":0,\"avgFrameMs\":16.728004455566408,\"worstFrameMs\":34.85150146484375,\"framesOver100ms\":0,\"exceptions\":0,\"bossName\":\"SolarEaterBoss(Clone)\",\"notes\":\"pink=FX_bullet_Boss/null-material\",\"sfxSeen\":[\"Bullet Shooting\",\"Hit Sound 2\",\"Hit Sound 3\",\"Entity Laser Shooting\",\"Destroyed Sound\",\"Defeat Sound\"],\"bossMusic\":\"\",\"dangerZoneFrames\":0,\"laserFrames\":62,\"bossAbilityStarts\":1,\"cutsceneMaxOrtho\":22.0,\"bossWarningSeen\":true,\"arenaSeen\":false,\"consumePresses\":0,\"damageBy\":\"contact:Boss=60, laser=20\",\"aliveSnaps\":\"t10:Boss=1\"} ; thời gian thực 8s",
+    "evidence": "Reports/ClientTest/TC-AUDIO-03/boss_boss_cutscene.png; Reports/ClientTest/logs/unity-playmode.log"
+}

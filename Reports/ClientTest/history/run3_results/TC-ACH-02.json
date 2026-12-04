@@ -1,0 +1,6 @@
+{
+    "id": "TC-ACH-02",
+    "status": "Không test được",
+    "actual": "Achievemnet là ScriptableObject: UpdateProgress ghi trực tiếp vào asset khi chạy, vi phạm quy tắc 'không ghi ScriptableObject' của brief; chỉ kiểm tra đọc (TC-ACH-01) | thời gian thực 0s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

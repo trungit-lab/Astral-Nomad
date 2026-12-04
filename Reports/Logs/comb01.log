@@ -1,0 +1,2026 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.9f1 (7a9955a4f2fa) revision 8034645'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-trung" at "2026-12-04T21:35:03.5174709Z"
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 24277 MB
+BatchMode: 0, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-04T21:35:03Z
+
+COMMAND LINE ARGUMENTS:
+D:\Unity\Unity editor\Installs location\6000.3.9f1\Editor\Unity.exe
+-projectPath
+D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a
+-runTests
+-testPlatform
+PlayMode
+-testResults
+D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Reports/Logs/comb01.xml
+-testFilter
+ClientTestGateway.Case
+-assemblyNames
+ClientTest.Tests
+-logFile
+Reports/Logs/comb01.log
+Successfully changed project path to: D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a
+D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [16260]  Target information:
+
+Player connection [16260]  * "[IP] 100.95.229.184 [Port] 55504 [Flags] 2 [Guid] 561824306 [EditorId] 561824306 [Version] 1048832 [Id] WindowsEditor(7,MSI) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [16260]  * "[IP] 192.168.1.9 [Port] 55504 [Flags] 2 [Guid] 561824306 [EditorId] 561824306 [Version] 1048832 [Id] WindowsEditor(7,MSI) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [16260] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [16260] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-16032" after 0.3 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              f9405371495e4edabca6193335de2bea
+  Correlation Id:          b811ac962f808219af16db4b99962664
+  External correlation Id: 1956684281673581737
+  Machine Id:              8W1jM7Q9PpuDk/avWeQQAeN1c24=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-trung" (connect: 0.00s, validation: 0.00s, handshake: 1.18s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-trung-notifications" at "2026-12-04T21:35:04.699165Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18967697409050-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Module] Licensing Background thread has ended after 1.19s
+[Licensing::Module] Licensing is initialized (took 0.70s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Artifact Garbage Collection - Removed 2 unused hashed content files
+Refreshing native plugins compatible for Editor in 11.42 ms, found 12 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.9f1 (7a9955a4f2fa)
+[Subsystems] Discovering subsystems at path D:/Unity/Unity editor/Installs location/6000.3.9f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3050 Ti Laptop GPU (ID=0x25a0)
+    Vendor:   NVIDIA
+    VRAM:     3976 MB
+    Driver:   31.0.15.3742
+Property (_MainTex) already exists. Use SetTexture instead.
+Initialize mono
+Mono path[0] = 'D:/Unity/Unity editor/Installs location/6000.3.9f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Unity/Unity editor/Installs location/6000.3.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Unity/Unity editor/Installs location/6000.3.9f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56032
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Unity/Unity editor/Installs location/6000.3.9f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: D:/Unity/Unity editor/Installs location/6000.3.9f1/Editor/Data/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Register platform support module: D:/Unity/Unity editor/Installs location/6000.3.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: D:/Unity/Unity editor/Installs location/6000.3.9f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: D:/Unity/Unity editor/Installs location/6000.3.9f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
+Register platform support module: D:/Unity/Unity editor/Installs location/6000.3.9f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 0.007114 seconds.
+- Loaded All Assemblies, in  0.366 seconds
+Native extension for LinuxStandalone target not found
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+Native extension for iOS target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 2243 ms
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Licensing::Client] Successfully resolved entitlement details
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  9.758 seconds
+Domain Reload Profiling: 10124ms
+	BeginReloadAssembly (114ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (29ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (45ms)
+	LoadAllAssembliesAndSetupDomain (162ms)
+		LoadAssemblies (87ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (158ms)
+			TypeCache.Refresh (156ms)
+				TypeCache.ScanAssembly (144ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (9758ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (9721ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2361ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (77ms)
+			ProcessInitializeOnLoadAttributes (135ms)
+			ProcessInitializeOnLoadMethodAttributes (7143ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Package Manager] Registered 80 packages:
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Library\PackageCache\com.unity.modules.hierarchycore)
+  Local packages:
+    com.unity.ugui@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ugui@bb329a87fcdc)
+    com.unity.services.analytics@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.services.analytics@b6335889ba61 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.services.analytics@b6335889ba61)
+    com.unity.feature.2d@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.feature.2d@0309d34ea7f2 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.feature.2d@0309d34ea7f2)
+    com.unity.mobile.android-logcat@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.mobile.android-logcat@a8a404f035b3 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.mobile.android-logcat@a8a404f035b3)
+    com.unity.profiling.core@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.profiling.core@8a49f7027d06 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.profiling.core@8a49f7027d06)
+    com.unity.2d.sprite@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.sprite@d14b9d497a24 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.sprite@d14b9d497a24)
+    com.unity.collections@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.collections@aea9d3bd5e19 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.collections@aea9d3bd5e19)
+    com.unity.2d.psdimporter@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.psdimporter@9abe0f7cac7e (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.psdimporter@9abe0f7cac7e)
+    com.unity.mathematics@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.mathematics@19a9377c4ffa (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.mathematics@19a9377c4ffa)
+    com.unity.2d.pixel-perfect@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.pixel-perfect@09d99455b901 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.pixel-perfect@09d99455b901)
+    com.unity.2d.tilemap@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.tilemap@f011712243ad (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.tilemap@f011712243ad)
+    com.unity.2d.common@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.common@3e42aeccb30d (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.common@3e42aeccb30d)
+    com.unity.ide.vscode@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ide.vscode@82e68656b7bd (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ide.vscode@82e68656b7bd)
+    com.unity.ext.nunit@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ext.nunit@d8c07649098d (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ext.nunit@d8c07649098d)
+    com.unity.timeline@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.timeline@7f8b2fb101b6 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.timeline@7f8b2fb101b6)
+    com.unity.test-framework@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.test-framework@0b7a23ab2e1d (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.test-framework@0b7a23ab2e1d)
+    com.unity.collab-proxy@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.collab-proxy@e566cd3e7623 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.collab-proxy@e566cd3e7623)
+    com.unity.xr.legacyinputhelpers@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.xr.legacyinputhelpers@9535ff2c27ac (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.xr.legacyinputhelpers@9535ff2c27ac)
+    com.unity.analytics@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.analytics@c9d14a6bdec6 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.analytics@c9d14a6bdec6)
+    com.boxqkrtm.ide.cursor@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.boxqkrtm.ide.cursor@53e1baac3cde (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.boxqkrtm.ide.cursor@53e1baac3cde)
+    com.unity.multiplayer.center@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.multiplayer.center@f01f4ba8d00a (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.2d.aseprite@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.aseprite@809e3a168ff7 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.aseprite@809e3a168ff7)
+    com.unity.2d.tilemap.extras@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.tilemap.extras@3dde84bf3867 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.tilemap.extras@3dde84bf3867)
+    com.unity.burst@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.burst@07790c2d06d9 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.burst@07790c2d06d9)
+    com.unity.scriptablebuildpipeline@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.scriptablebuildpipeline@418957ab75a6 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.scriptablebuildpipeline@418957ab75a6)
+    com.olegknyazev.softmask@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.olegknyazev.softmask@cd0eba09ccab (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.olegknyazev.softmask@cd0eba09ccab)
+    com.unity.ide.visualstudio@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ide.visualstudio@a99d56dec63f (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.nuget.mono-cecil@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.nuget.mono-cecil@ecb9724e46ff (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.nuget.newtonsoft-json@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.nuget.newtonsoft-json@4dfd81071c64 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.services.core@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.services.core@8ba50f624741 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.services.core@8ba50f624741)
+    com.unity.visualscripting@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.visualscripting@191c0d7e3b69 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.visualscripting@191c0d7e3b69)
+    com.unity.ads@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ads@e89225828059 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ads@e89225828059)
+    com.unity.test-framework.performance@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.test-framework.performance@0840f58e4562 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.test-framework.performance@0840f58e4562)
+    com.unity.2d.spriteshape@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.spriteshape@0738bab11647 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.spriteshape@0738bab11647)
+    com.unity.editorcoroutines@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.editorcoroutines@54394ed3283c (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.editorcoroutines@54394ed3283c)
+    com.unity.purchasing@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.purchasing@039fd41c6e81 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.purchasing@039fd41c6e81)
+    com.unity.localization@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.localization@d45547f9f157 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.localization@d45547f9f157)
+    com.unity.ai.navigation@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ai.navigation@c33a115e9883 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ai.navigation@c33a115e9883)
+    com.unity.addressables@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.addressables@2dc42e61a5f5 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.addressables@2dc42e61a5f5)
+    com.unity.ide.rider@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ide.rider@4504839d03f7 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.ide.rider@4504839d03f7)
+    com.unity.2d.tooling@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.tooling@04422e023209 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.tooling@04422e023209)
+    com.unity.2d.animation@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.animation@7396d8477ca9 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.2d.animation@7396d8477ca9)
+    com.unity.bindings.openimageio@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.bindings.openimageio@94e2abc0bc65 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.bindings.openimageio@94e2abc0bc65)
+    com.unity.recorder@file:D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.recorder@d47c57a079f4 (location: D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.recorder@d47c57a079f4)
+[Package Manager] com.unity.ide.vscode is deprecated: Visual Studio Code package is not supported anymore. You can continue to use it, but we won't provide any update anymore.
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.00 seconds
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 31.6819ms
+Starting: D:\Unity\Unity editor\Installs location\6000.3.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aEDbg.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly unityeditor.ios.extensions.xcode has duplicate hint path. Ignoring "D:\Unity\Unity editor\Installs location\6000.3.9f1\Editor\Data\PlaybackEngines\MacStandaloneSupport\UnityEditor.iOS.Extensions.Xcode.dll" in favor of "D:\Unity\Unity editor\Installs location\6000.3.9f1\Editor\Data\PlaybackEngines\iOSSupport\UnityEditor.iOS.Extensions.Xcode.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "D:\Unity\Unity editor\Installs location\6000.3.9f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "D:\Unity\Unity editor\Installs location\6000.3.9f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "D:\Unity\Unity editor\Installs location\6000.3.9f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "D:\Unity\Unity editor\Installs location\6000.3.9f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Burst.Cecil, Version=0.11.4.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.burst@07790c2d06d9\Unity.Burst.CodeGen\Unity.Burst.Cecil.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Mono.Cecil, Version=0.11.5.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors application/grpc - - 200 - application/grpc 359.2118ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      Processing assembly Library/Bee/artifacts/1900b0aEDbg.dag/ClientTest.Tests.dll, with 138 defines and 267 references
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running Unity.Jobs.CodeGen.JobsILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly application/grpc - - 200 - application/grpc 12.9255ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly application/grpc -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      Processing assembly Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.dll, with 136 defines and 425 references
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      Processing assembly Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp.dll, with 138 defines and 392 references
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running Unity.Jobs.CodeGen.JobsILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running Unity.Jobs.CodeGen.JobsILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with Library\Bee\artifacts\1900b0aEDbg.dag\Unity.Collections.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved UnityEditor.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with D:\Unity\Unity editor\Installs location\6000.3.9f1\Editor\Data\Managed\UnityEngine\UnityEditor.CoreModule.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with D:\Unity\Unity editor\Installs location\6000.3.9f1\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Burst.Cecil.Rocks, Version=0.11.4.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with D:\Unity\UIOracleIsolation\2026-10-10-A01\OfflinePackages\com.unity.burst@07790c2d06d9\Unity.Burst.CodeGen\Unity.Burst.Cecil.Rocks.dll
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly application/grpc - - 200 - application/grpc 1129.3871ms
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly application/grpc - - 200 - application/grpc 1174.7811ms
+ExitCode: 0 Duration: 3s425ms
+[1289/1704  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1692/1704  1s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/ClientTest.Tests.dll (+2 others)
+[1693/1704  0s] ILPostProcess Library/Bee/artifacts/1900b0aEDbg.dag/post-processed/ClientTest.Tests.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aEDbg.dag/ClientTest.Tests.dll, with 138 defines and 267 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[1694/1704  0s] CopyFiles Library/ScriptAssemblies/ClientTest.Tests.pdb
+[1695/1704  0s] CopyFiles Library/ScriptAssemblies/ClientTest.Tests.dll
+[1696/1704  1s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp.dll (+2 others)
+Assets\Script\Bot_SpaceShip\Move\BulletType\BulletEnemy.cs(9,18): warning CS0108: 'BulletEnemy.Update()' hides inherited member 'Bullet.Update()'. Use the new keyword if hiding was intended.
+
+Assets\Script\ScriptableObject\UpgradeInfo.cs(26,19): warning CS0108: 'UpgradeInfo.name' hides inherited member 'Object.name'. Use the new keyword if hiding was intended.
+
+Assets\Script\UI\WinPanel.cs(211,18): warning CS0114: 'WinPanel.Start()' hides inherited member 'Panel.Start()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+
+Assets\Script\UI\NewUI\UIPanels.cs(61,26): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+
+Assets\Script\UI\NewUI\UIPanels.cs(84,35): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+
+Assets\Script\UI\NewUI\UIPanels.cs(125,33): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+
+Assets\Script\UI\NewUI\UIPanels.cs(135,37): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+
+Assets\Script\UI\NewUI\UIPanels.cs(146,33): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+
+Assets\Script\UI\NewUI\UIPanels.cs(156,37): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+
+Assets\Script\UI\NewUI\UIPanels.cs(167,23): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+
+Assets\Script\UI\NewUI\UIPanels.cs(287,26): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+
+Assets\Script\UI\NewUI\UIPanels.cs(308,42): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+
+Assets\_WorkSpace\Scripts\Battle\LevelBattleSystem.cs(44,22): warning CS0114: 'LevelBattleSystem.Awake()' hides inherited member 'SingletonMono<LevelBattleSystem>.Awake()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+
+Assets\Script\Boss\VoidLeviathan\SporeCloudAbility.cs(145,18): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\Script\Bot_SpaceShip\New\Tower.cs(58,20): warning CS0618: 'Physics2D.OverlapCircleNonAlloc(Vector2, float, Collider2D[])' is obsolete: 'OverlapCircleNonAlloc has been deprecated. Please use OverlapCircle.'
+
+Assets\Script\Other\FastSingleton.cs(28,28): warning CS0618: 'Object.FindObjectOfType(Type)' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\Script\Player\PlayerMapLoop.cs(22,25): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\Script\Player\Quest\CreatQuest.cs(88,26): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\Script\System\Singleton.cs(75,20): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\Script\System\Singleton.cs(118,23): warning CS0618: 'Object.FindObjectOfType(Type)' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\Script\Tutorial\Logic\BossFightingTut.cs(7,20): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\Script\Tutorial\Logic\BossFightingTut.cs(14,20): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\Script\UI\LosePanel.cs(117,14): warning CS0219: The variable 'isNewRecord' is assigned but its value is never used
+
+Assets\UniBulletHell\Example\Script\UbhBackground.cs(15,34): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\UniBulletHell\Example\Script\UbhPlayer.cs(32,21): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\UniBulletHell\Example\Script\UbhPlayer.cs(33,33): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\UniBulletHell\Example\Script\UbhEmitter.cs(20,21): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\UniBulletHell\Example\Script\UbhEnemy.cs(62,21): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\UniBulletHell\Example\Script\UbhDestroyArea.cs(26,34): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\UniBulletHell\Example\Script\UbhGameManager.cs(84,28): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\Tests\ClientTest\Runtime\Bot.cs(168,56): warning CS0618: 'Physics2D.OverlapCircleNonAlloc(Vector2, float, Collider2D[])' is obsolete: 'OverlapCircleNonAlloc has been deprecated. Please use OverlapCircle.'
+
+Assets\UniBulletHell\Script\Singleton\UbhSingletonMonoBehavior.cs(42,26): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\UniBulletHell\Script\Singleton\UbhTimer.cs(155,22): warning CS0618: 'Resolution.refreshRate' is obsolete: 'Resolution.refreshRate is obsolete. Use refreshRateRatio instead.'
+
+Assets\UniBulletHell\Script\Singleton\UbhTimer.cs(159,22): warning CS0618: 'Resolution.refreshRate' is obsolete: 'Resolution.refreshRate is obsolete. Use refreshRateRatio instead.'
+
+Assets\Script\UI\NewUI\UIPanels.cs(37,28): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+
+Assets\Tests\ClientTest\Runtime\Bot.cs(297,17): warning CS0618: 'Physics2D.OverlapCircleNonAlloc(Vector2, float, Collider2D[])' is obsolete: 'OverlapCircleNonAlloc has been deprecated. Please use OverlapCircle.'
+
+Assets\Tests\ClientTest\Runtime\Cases3.cs(32,19): warning CS0219: The variable 'res' is assigned but its value is never used
+
+Assets\Script\Player\Player.cs(20,19): warning CS0414: The field 'Player.velocityMoveUp' is assigned but its value is never used
+
+Assets\Script\Player\LogicMassDamage.cs(10,34): warning CS0414: The field 'LogicMassDamage.PlanetDamage' is assigned but its value is never used
+
+Assets\Script\Player\LogicMassDamage.cs(9,34): warning CS0414: The field 'LogicMassDamage.AsteroidDamage' is assigned but its value is never used
+
+Assets\Script\Player\LogicMassDamage.cs(8,34): warning CS0414: The field 'LogicMassDamage.MeteoroidDamage' is assigned but its value is never used
+
+Assets\Script\Boss\VoidLeviathan\LockAndDashAbility.cs(21,36): warning CS0414: The field 'LockAndDashAbility.damage' is assigned but its value is never used
+
+Assets\Script\Player\Ability\SolarFlareEffect.cs(18,19): warning CS0414: The field 'SolarFlareEffect.counter' is assigned but its value is never used
+
+Assets\Script\UI\NewUI\OpenPanel.cs(29,19): warning CS0414: The field 'OpenPanel.speedFactor' is assigned but its value is never used
+
+Assets\Script\Player\Player.cs(21,19): warning CS0414: The field 'Player.velocityMoveDown' is assigned but its value is never used
+
+Assets\Script\Player\Player.cs(22,19): warning CS0414: The field 'Player.velocityMoveLeft' is assigned but its value is never used
+
+Assets\_WorkSpace\Scripts\Battle\LevelBattleSystem.cs(33,21): warning CS0414: The field 'LevelBattleSystem.pendingLevelUps' is assigned but its value is never used
+
+Assets\Script\Player\Player.cs(23,19): warning CS0414: The field 'Player.velocityMoveRight' is assigned but its value is never used
+
+Assets\Script\Player\LogicMassDamage.cs(14,34): warning CS0414: The field 'LogicMassDamage.NeutronDamage' is assigned but its value is never used
+
+Assets\Script\Player\LogicMassDamage.cs(13,34): warning CS0414: The field 'LogicMassDamage.StarDamage' is assigned but its value is never used
+
+Assets\_WorkSpace\Scripts\UI\Gameplay\LevelUp\SkillRoller.cs(26,21): warning CS0414: The field 'SkillRoller._currentIndex' is assigned but its value is never used
+
+Assets\Script\UI\NewUI\Panel.cs(43,22): warning CS0414: The field 'Panel._isClosed' is assigned but its value is never used
+
+Assets\Script\Player\Player.cs(60,17): warning CS0414: The field 'Player._lineCount' is assigned but its value is never used
+
+Assets\Script\Player\LogicMassDamage.cs(11,34): warning CS0414: The field 'LogicMassDamage.LifePlanetDamage' is assigned but its value is never used
+
+Assets\Tests\ClientTest\Runtime\Bot.cs(80,9): warning CS0414: The field 'BotRun.lastLevel' is assigned but its value is never used
+
+Assets\Script\Player\LogicMassDamage.cs(12,34): warning CS0414: The field 'LogicMassDamage.GasGiantDamage' is assigned but its value is never used
+
+Assets\Script\Player\Shield.cs(34,18): warning CS0414: The field 'Shield.firstTimeGain' is assigned but its value is never used
+
+Assets\Script\Player\Ability\SolarFlareEffect.cs(15,28): warning CS0414: The field 'SolarFlareEffect.expandTime' is assigned but its value is never used
+
+Assets\Script\Bot_SpaceShip\New\Tower.cs(11,36): warning CS0414: The field 'Tower.rotationSpeed' is assigned but its value is never used
+[1698/1704  1s] ILPostProcess Library/Bee/artifacts/1900b0aEDbg.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp-Editor.dll, with 136 defines and 425 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[1700/1704  1s] ILPostProcess Library/Bee/artifacts/1900b0aEDbg.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp.dll, with 138 defines and 392 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[1701/1704  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[1703/1704  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (3.39 seconds), 10 items updated, 1704 evaluated
+Assets\Script\Bot_SpaceShip\Move\BulletType\BulletEnemy.cs(9,18): warning CS0108: 'BulletEnemy.Update()' hides inherited member 'Bullet.Update()'. Use the new keyword if hiding was intended.
+Assets\Script\ScriptableObject\UpgradeInfo.cs(26,19): warning CS0108: 'UpgradeInfo.name' hides inherited member 'Object.name'. Use the new keyword if hiding was intended.
+Assets\Script\UI\WinPanel.cs(211,18): warning CS0114: 'WinPanel.Start()' hides inherited member 'Panel.Start()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+Assets\Script\UI\NewUI\UIPanels.cs(61,26): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+Assets\Script\UI\NewUI\UIPanels.cs(84,35): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+Assets\Script\UI\NewUI\UIPanels.cs(125,33): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+Assets\Script\UI\NewUI\UIPanels.cs(135,37): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+Assets\Script\UI\NewUI\UIPanels.cs(146,33): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+Assets\Script\UI\NewUI\UIPanels.cs(156,37): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+Assets\Script\UI\NewUI\UIPanels.cs(167,23): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+Assets\Script\UI\NewUI\UIPanels.cs(287,26): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+Assets\Script\UI\NewUI\UIPanels.cs(308,42): warning CS0693: Type parameter 'T' has the same name as the type parameter from outer type 'UIPanels<T>'
+Assets\_WorkSpace\Scripts\Battle\LevelBattleSystem.cs(44,22): warning CS0114: 'LevelBattleSystem.Awake()' hides inherited member 'SingletonMono<LevelBattleSystem>.Awake()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+Assets\Script\Boss\VoidLeviathan\SporeCloudAbility.cs(145,18): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\Script\Bot_SpaceShip\New\Tower.cs(58,20): warning CS0618: 'Physics2D.OverlapCircleNonAlloc(Vector2, float, Collider2D[])' is obsolete: 'OverlapCircleNonAlloc has been deprecated. Please use OverlapCircle.'
+Assets\Script\Other\FastSingleton.cs(28,28): warning CS0618: 'Object.FindObjectOfType(Type)' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\Script\Player\PlayerMapLoop.cs(22,25): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\Script\Player\Quest\CreatQuest.cs(88,26): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\Script\System\Singleton.cs(75,20): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\Script\System\Singleton.cs(118,23): warning CS0618: 'Object.FindObjectOfType(Type)' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\Script\Tutorial\Logic\BossFightingTut.cs(7,20): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\Script\Tutorial\Logic\BossFightingTut.cs(14,20): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\Script\UI\LosePanel.cs(117,14): warning CS0219: The variable 'isNewRecord' is assigned but its value is never used
+Assets\UniBulletHell\Example\Script\UbhBackground.cs(15,34): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\UniBulletHell\Example\Script\UbhPlayer.cs(32,21): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\UniBulletHell\Example\Script\UbhPlayer.cs(33,33): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\UniBulletHell\Example\Script\UbhEmitter.cs(20,21): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\UniBulletHell\Example\Script\UbhEnemy.cs(62,21): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\UniBulletHell\Example\Script\UbhDestroyArea.cs(26,34): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\UniBulletHell\Example\Script\UbhGameManager.cs(84,28): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\Tests\ClientTest\Runtime\Bot.cs(168,56): warning CS0618: 'Physics2D.OverlapCircleNonAlloc(Vector2, float, Collider2D[])' is obsolete: 'OverlapCircleNonAlloc has been deprecated. Please use OverlapCircle.'
+Assets\UniBulletHell\Script\Singleton\UbhSingletonMonoBehavior.cs(42,26): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\UniBulletHell\Script\Singleton\UbhTimer.cs(155,22): warning CS0618: 'Resolution.refreshRate' is obsolete: 'Resolution.refreshRate is obsolete. Use refreshRateRatio instead.'
+Assets\UniBulletHell\Script\Singleton\UbhTimer.cs(159,22): warning CS0618: 'Resolution.refreshRate' is obsolete: 'Resolution.refreshRate is obsolete. Use refreshRateRatio instead.'
+Assets\Script\UI\NewUI\UIPanels.cs(37,28): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindFirstObjectByType instead or if finding any instance is acceptable the faster Object.FindAnyObjectByType'
+Assets\Tests\ClientTest\Runtime\Bot.cs(297,17): warning CS0618: 'Physics2D.OverlapCircleNonAlloc(Vector2, float, Collider2D[])' is obsolete: 'OverlapCircleNonAlloc has been deprecated. Please use OverlapCircle.'
+Assets\Tests\ClientTest\Runtime\Cases3.cs(32,19): warning CS0219: The variable 'res' is assigned but its value is never used
+Assets\Script\Player\Player.cs(20,19): warning CS0414: The field 'Player.velocityMoveUp' is assigned but its value is never used
+Assets\Script\Player\LogicMassDamage.cs(10,34): warning CS0414: The field 'LogicMassDamage.PlanetDamage' is assigned but its value is never used
+Assets\Script\Player\LogicMassDamage.cs(9,34): warning CS0414: The field 'LogicMassDamage.AsteroidDamage' is assigned but its value is never used
+Assets\Script\Player\LogicMassDamage.cs(8,34): warning CS0414: The field 'LogicMassDamage.MeteoroidDamage' is assigned but its value is never used
+Assets\Script\Boss\VoidLeviathan\LockAndDashAbility.cs(21,36): warning CS0414: The field 'LockAndDashAbility.damage' is assigned but its value is never used
+Assets\Script\Player\Ability\SolarFlareEffect.cs(18,19): warning CS0414: The field 'SolarFlareEffect.counter' is assigned but its value is never used
+Assets\Script\UI\NewUI\OpenPanel.cs(29,19): warning CS0414: The field 'OpenPanel.speedFactor' is assigned but its value is never used
+Assets\Script\Player\Player.cs(21,19): warning CS0414: The field 'Player.velocityMoveDown' is assigned but its value is never used
+Assets\Script\Player\Player.cs(22,19): warning CS0414: The field 'Player.velocityMoveLeft' is assigned but its value is never used
+Assets\_WorkSpace\Scripts\Battle\LevelBattleSystem.cs(33,21): warning CS0414: The field 'LevelBattleSystem.pendingLevelUps' is assigned but its value is never used
+Assets\Script\Player\Player.cs(23,19): warning CS0414: The field 'Player.velocityMoveRight' is assigned but its value is never used
+Assets\Script\Player\LogicMassDamage.cs(14,34): warning CS0414: The field 'LogicMassDamage.NeutronDamage' is assigned but its value is never used
+Assets\Script\Player\LogicMassDamage.cs(13,34): warning CS0414: The field 'LogicMassDamage.StarDamage' is assigned but its value is never used
+Assets\_WorkSpace\Scripts\UI\Gameplay\LevelUp\SkillRoller.cs(26,21): warning CS0414: The field 'SkillRoller._currentIndex' is assigned but its value is never used
+Assets\Script\UI\NewUI\Panel.cs(43,22): warning CS0414: The field 'Panel._isClosed' is assigned but its value is never used
+Assets\Script\Player\Player.cs(60,17): warning CS0414: The field 'Player._lineCount' is assigned but its value is never used
+Assets\Script\Player\LogicMassDamage.cs(11,34): warning CS0414: The field 'LogicMassDamage.LifePlanetDamage' is assigned but its value is never used
+Assets\Tests\ClientTest\Runtime\Bot.cs(80,9): warning CS0414: The field 'BotRun.lastLevel' is assigned but its value is never used
+Assets\Script\Player\LogicMassDamage.cs(12,34): warning CS0414: The field 'LogicMassDamage.GasGiantDamage' is assigned but its value is never used
+Assets\Script\Player\Shield.cs(34,18): warning CS0414: The field 'Shield.firstTimeGain' is assigned but its value is never used
+Assets\Script\Player\Ability\SolarFlareEffect.cs(15,28): warning CS0414: The field 'SolarFlareEffect.expandTime' is assigned but its value is never used
+Assets\Script\Bot_SpaceShip\New\Tower.cs(11,36): warning CS0414: The field 'Tower.rotationSpeed' is assigned but its value is never used
+AssetDatabase: script compilation time: 3.953803s
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  1.143 seconds
+Refreshing native plugins compatible for Editor in 12.08 ms, found 20 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 11.41 ms, found 20 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:False
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  5.270 seconds
+Domain Reload Profiling: 6412ms
+	BeginReloadAssembly (266ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (11ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (156ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (30ms)
+	LoadAllAssembliesAndSetupDomain (803ms)
+		LoadAssemblies (588ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (281ms)
+			TypeCache.Refresh (196ms)
+				TypeCache.ScanAssembly (178ms)
+			BuildScriptInfoCaches (71ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (5271ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (5139ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (50ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (237ms)
+			ProcessInitializeOnLoadAttributes (4602ms)
+			ProcessInitializeOnLoadMethodAttributes (241ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 10.81 ms, found 20 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=bc3a4d457367f5540937d519cb6f2ad9): Total: 11.553 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=5975 ms
+		Asset DB Callback time: managed=316 ms, native=28 ms
+		Scripting: domain reloads=1, domain reload time=1144 ms, compile time=3955 ms, other=133 ms
+		Project Asset Count: scripts=2151, non-scripts=4229
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 27.424ms
+	ApplyChangesToAssetFolders: 4.162ms
+	Scan: 162.450ms
+	OnSourceAssetsModified: 0.779ms
+	CategorizeAssetsWithTransientArtifact: 73.195ms
+	ProcessAssetsWithTransientArtifactChanges: 91.376ms
+	CategorizeAssets: 51.632ms
+	ImportOutOfDateAssets: 5305.501ms (1346.826ms without children)
+		CompileScripts: 3955.071ms
+		ReloadNativeAssets: 0.048ms
+		UnloadImportedAssets: 1.600ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.009ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.948ms
+	PostProcessAllAssets: 318.549ms
+	Hotreload: 12.622ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.004ms
+	UnloadStreamsBegin: 1.609ms
+	PersistCurrentRevisions: 0.235ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 5.458ms
+	Untracked: 5503.316ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Scanning for USB devices : 3.188ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-CB-A01-20261010
+Unloading 83 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7808 unused Assets / (12.5 MB). Loaded Objects now: 8332.
+Memory consumption went from 205.4 MB to 193.0 MB.
+Total: 18.597100 ms (FindLiveObjects: 0.607500 ms CreateObjectMapping: 0.642600 ms MarkObjects: 11.395700 ms  DeleteObjects: 5.950300 ms)
+
+[LAYOUT] About to load C:/Users/trung/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt, keepMainWindow=False
+[Logcat] [WorkThread] 04:35:32.8201 Worker thread started
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+<RI> Initializing input.
+<RI> Input initialized.
+[Project] Loading completed in 29.816 seconds
+	Project init time: 				26.840 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		1.002 seconds
+		Asset Database init time: 		0.351 seconds
+		Global illumination init time: 	0.003 seconds
+		Assemblies load time: 			10.139 seconds
+		Unity extensions init time: 	0.008 seconds
+		Asset Database refresh time: 	11.553 seconds
+	Scene opening time: 			2.807 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796420133316,"processId":16032,"projectLoad":29.8164992,"projectInit":26.8403501,"templateInit":0.0,"packageManagerInit":1.0019886,"assetDatabaseInit":0.3508253,"globalIlluminationInit":0.0031236,"assembliesLoad":10.1390738,"unityExtensionsInit":0.0083255,"assetDatabaseRefresh":11.5529822,"sceneOpening":2.8071765}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796420133316,"processId":16032,"editorVersion":"6000.3.9f1 (7a9955a4f2fa)","branch":"6000.3/staging","buildType":"Release","platform":"Windows"}
+Asset Pipeline Refresh (id=c7e920a0a79608943b5766641d3dfc1f): Total: 0.050 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=d6baefc0c9ed37644802b0001e1db394): Total: 0.043 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Property (_MainTex) already exists. Use SetTexture instead.
+Running tests for ExecutionSettings with details:
+targetPlatform = 
+playerHeartbeatTimeout = 600
+filters[0] = 
+   Filter with settings:
+   testMode = PlayMode
+   targetPlatform = 
+   testNames = null
+   groupNames = ClientTestGateway.Case
+   categoryNames = null
+   assemblyNames = ClientTest.Tests
+ignoreTests = {}
+featureFlags = null
+
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:InitializeAndExecuteRun (string[]) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/CommandLineTest/Executer.cs:53)
+UnityEditor.TestTools.TestRunner.CommandLineTest.TestStarter:InitializeAndExecuteRun () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/CommandLineTest/TestStarter.cs:64)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/CommandLineTest/Executer.cs Line: 53)
+
+Created GICache directory at C:/Users/trung/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.033s, timestamps: [30.887 - 30.920]
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "VwD6ftUb"... (expires: 2026-12-04T23:27:31Z)
+Unloading 88 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 121 unused Assets / (274.2 KB). Loaded Objects now: 9537.
+Memory consumption went from 340.9 MB to 340.7 MB.
+Total: 22.850000 ms (FindLiveObjects: 0.434500 ms CreateObjectMapping: 0.270800 ms MarkObjects: 21.752200 ms  DeleteObjects: 0.391300 ms)
+
+Start importing Assets/InitTestScenea9b06d16-0819-4e57-a9fe-d7d7de084d7f.unity using Guid(d4a499e9431ec804a88edc2d6e887fd7) (DefaultImporter) -> (artifact id: 'a1d749eba3f8cc0883d11c027c480af9') in 0.0079079 seconds
+Refreshing native plugins compatible for Editor in 11.41 ms, found 20 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c6e0e8a4df62177408d3823fd51e277b): Total: 0.083 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Executing IPrebuildSetup for: Unity.PerformanceTesting.Editor.TestRunBuilder.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<ExecuteMethods>d__8<UnityEngine.TestTools.IPrebuildSetup>:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:48)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<Execute>d__7<UnityEngine.TestTools.IPrebuildSetup>:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:34)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteStep () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:173)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteCallback () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:108)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs Line: 48)
+
+SpriteAtlasPacking completed in 0.004875 sec
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+[Logcat] [WorkThread] 04:35:36.6275 Worker thread exited
+[Logcat] [MainThread]04:35:36.6285 Dispatcher shutting down
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  1.093 seconds
+Refreshing native plugins compatible for Editor in 11.63 ms, found 20 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:False
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Logcat] [WorkThread] 04:35:39.9233 Worker thread started
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.757 seconds
+Domain Reload Profiling: 3853ms
+	BeginReloadAssembly (735ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (115ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (478ms)
+	RebuildCommonClasses (32ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (31ms)
+	LoadAllAssembliesAndSetupDomain (284ms)
+		LoadAssemblies (140ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (207ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (183ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (2758ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1152ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (44ms)
+			SetLoadedEditorAssemblies (8ms)
+			BeforeProcessingInitializeOnLoad (335ms)
+			ProcessInitializeOnLoadAttributes (413ms)
+			ProcessInitializeOnLoadMethodAttributes (350ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (1117ms)
+Asset Pipeline Refresh (id=0aaa19d53be90ea4b8a64059849331a3): Total: 4.006 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2867 ms
+		Asset DB Callback time: managed=20 ms, native=3 ms
+		Scripting: domain reloads=1, domain reload time=1112 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=2151, non-scripts=4230
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 16.977ms
+	ApplyChangesToAssetFolders: 0.415ms
+	Scan: 0.000ms
+	OnSourceAssetsModified: 0.002ms
+	CategorizeAssetsWithTransientArtifact: 0.004ms
+	ProcessAssetsWithTransientArtifactChanges: 3.934ms
+	CategorizeAssets: 40.639ms
+	ImportOutOfDateAssets: 2778.480ms (2773.286ms without children)
+		CompileScripts: 1.043ms
+		CollectScriptTypesHashes: 0.631ms
+		ReloadNativeAssets: 0.685ms
+		UnloadImportedAssets: 1.460ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.989ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.386ms
+	PostProcessAllAssets: 20.442ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.346ms
+	UnloadStreamsBegin: 1.350ms
+	PersistCurrentRevisions: 0.216ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 5.740ms
+	Untracked: 1143.084ms
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.793 ms
+	Integration:            273.588 ms
+	Integration of assets:  0.007 ms
+	Thread Wait Time:       0.027 ms
+	Total Operation Time:   274.416 ms
+
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-COMB-01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ClientTestKit/<RunCase>d__2:MoveNext () (at Assets/Tests/ClientTest/Runtime/Cases.cs:35)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Tests/ClientTest/Runtime/Cases.cs Line: 35)
+
+Failed to load 'D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Assets/_LuckyCowboy/Fonts/FontLocalize/Baloo2-Bold SDF.asset'. File may be corrupted or was serialized with a newer version of Unity.
+Unloading 806 Unused Serialized files (Serialized files now loaded: 0)
+Refreshing native plugins compatible for Editor in 12.28 ms, found 20 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+UnloadTime: 0.680600 ms
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SaveManager:Load () (at Assets/Script/Save/SaveManager.cs:45)
+SaveManager:Awake () (at Assets/Script/Save/SaveManager.cs:28)
+
+(Filename: Assets/Script/Save/SaveManager.cs Line: 45)
+
+Loaded scene 'Assets/Scenes/Main.unity'
+	Deserialize:            850.749 ms
+	Integration:            361.315 ms
+	Integration of assets:  268.688 ms
+	Thread Wait Time:       17.577 ms
+	Total Operation Time:   1498.328 ms
+Unloading 3306 unused Assets / (3.4 MB). Loaded Objects now: 25119.
+Memory consumption went from 0.57 GB to 0.57 GB.
+Total: 30.778300 ms (FindLiveObjects: 1.693300 ms CreateObjectMapping: 0.898700 ms MarkObjects: 25.944000 ms  DeleteObjects: 2.241200 ms)
+
+IsNew Day: True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NQTrung.Logs:Info (string,bool) (at Assets/Script/Logs/Logs.cs:28)
+QuestSystem:Init () (at Assets/Script/Quests/QuestSystem.cs:38)
+QuestSystem:Start () (at Assets/Script/Quests/QuestSystem.cs:17)
+
+(Filename: Assets/Script/Logs/Logs.cs Line: 28)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:InitializePools (CharacterType,int) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:65)
+ObjectPool:InitializePools (DataForMode) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:46)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:233)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:InitializePools (CharacterType,int) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:65)
+ObjectPool:InitializePools (DataForMode) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:46)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:233)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:InitializePools (CharacterType,int) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:65)
+ObjectPool:InitializePools (DataForMode) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:46)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:233)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:InitializePools (CharacterType,int) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:65)
+ObjectPool:InitializePools (DataForMode) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:46)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:233)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:InitializePools (CharacterType,int) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:65)
+ObjectPool:InitializePools (DataForMode) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:46)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:233)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:InitializePools (CharacterType,int) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:65)
+ObjectPool:InitializePools (DataForMode) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:46)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:233)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:InitializePools (CharacterType,int) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:65)
+ObjectPool:InitializePools (DataForMode) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:46)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:233)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:InitializePools (CharacterType,int) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:65)
+ObjectPool:InitializePools (DataForMode) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:46)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:233)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+[UBH] UbhShotManager Create instance.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UbhDebugLog:Log (object) (at Assets/UniBulletHell/Script/Utility/UbhDebugLog.cs:33)
+UbhSingletonMonoBehavior`1<UbhShotManager>:CreateInstance (UnityEngine.Transform) (at Assets/UniBulletHell/Script/Singleton/UbhSingletonMonoBehavior.cs:46)
+UbhSingletonMonoBehavior`1<UbhShotManager>:get_instance () (at Assets/UniBulletHell/Script/Singleton/UbhSingletonMonoBehavior.cs:26)
+UbhShotCtrl:OnEnable () (at Assets/UniBulletHell/Script/Controller/UbhShotCtrl.cs:86)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:InitializePools (CharacterType,int) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:65)
+ObjectPool:InitializePools (DataForMode) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:46)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:233)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/UniBulletHell/Script/Utility/UbhDebugLog.cs Line: 33)
+
+[UBH] UbhTimer Create instance.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UbhDebugLog:Log (object) (at Assets/UniBulletHell/Script/Utility/UbhDebugLog.cs:33)
+UbhSingletonMonoBehavior`1<UbhTimer>:CreateInstance (UnityEngine.Transform) (at Assets/UniBulletHell/Script/Singleton/UbhSingletonMonoBehavior.cs:46)
+UbhSingletonMonoBehavior`1<UbhTimer>:get_instance () (at Assets/UniBulletHell/Script/Singleton/UbhSingletonMonoBehavior.cs:26)
+UbhShotManager:DoAwake () (at Assets/UniBulletHell/Script/Singleton/UbhShotManager.cs:18)
+UbhSingletonMonoBehavior`1<UbhShotManager>:Awake () (at Assets/UniBulletHell/Script/Singleton/UbhSingletonMonoBehavior.cs:78)
+UnityEngine.GameObject:Internal_AddComponentWithType (System.Type)
+UnityEngine.GameObject:AddComponent (System.Type)
+UnityEngine.GameObject:AddComponent<UbhShotManager> ()
+UbhSingletonMonoBehavior`1<UbhShotManager>:CreateInstance (UnityEngine.Transform) (at Assets/UniBulletHell/Script/Singleton/UbhSingletonMonoBehavior.cs:47)
+UbhSingletonMonoBehavior`1<UbhShotManager>:get_instance () (at Assets/UniBulletHell/Script/Singleton/UbhSingletonMonoBehavior.cs:26)
+UbhShotCtrl:OnEnable () (at Assets/UniBulletHell/Script/Controller/UbhShotCtrl.cs:86)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:InitializePools (CharacterType,int) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:65)
+ObjectPool:InitializePools (DataForMode) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:46)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:233)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/UniBulletHell/Script/Utility/UbhDebugLog.cs Line: 33)
+
+[UBH] UbhObjectPool Create instance.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UbhDebugLog:Log (object) (at Assets/UniBulletHell/Script/Utility/UbhDebugLog.cs:33)
+UbhSingletonMonoBehavior`1<UbhObjectPool>:CreateInstance (UnityEngine.Transform) (at Assets/UniBulletHell/Script/Singleton/UbhSingletonMonoBehavior.cs:46)
+UbhSingletonMonoBehavior`1<UbhObjectPool>:get_instance () (at Assets/UniBulletHell/Script/Singleton/UbhSingletonMonoBehavior.cs:26)
+BaseBoss:OnDisable () (at Assets/Script/Boss/BaseBoss.cs:179)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:InitializePools (CharacterType,int) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:66)
+ObjectPool:InitializePools (DataForMode) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:46)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:233)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/UniBulletHell/Script/Utility/UbhDebugLog.cs Line: 33)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:355)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+StageSystem:StartStage (StateData) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:336)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:247)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:355)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+StageSystem:StartStage (StateData) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:336)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:247)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:355)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+StageSystem:StartStage (StateData) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:336)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:247)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:355)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+StageSystem:StartStage (StateData) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:336)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:247)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:355)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+StageSystem:StartStage (StateData) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:336)
+StageSystem:StartGame () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:247)
+GameManager:StartGame () (at Assets/Script/GameManager.cs:233)
+MapPanel:StartGame () (at Assets/Script/UI/Menu/MapPanel.cs:87)
+LevelItem:PlayBtnOnClick () (at Assets/Script/UI/Menu/LevelItem.cs:96)
+UnityEngine.Events.InvokableCall:Invoke ()
+UnityEngine.Events.UnityEvent:Invoke ()
+UnityEngine.UI.Button:Press () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:70)
+UnityEngine.UI.Button:OnPointerClick (UnityEngine.EventSystems.PointerEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/UI/Core/Button.cs:114)
+UnityEngine.EventSystems.ExecuteEvents:Execute (UnityEngine.EventSystems.IPointerClickHandler,UnityEngine.EventSystems.BaseEventData) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:57)
+UnityEngine.EventSystems.ExecuteEvents:Execute<UnityEngine.EventSystems.IPointerClickHandler> (UnityEngine.GameObject,UnityEngine.EventSystems.BaseEventData,UnityEngine.EventSystems.ExecuteEvents/EventFunction`1<UnityEngine.EventSystems.IPointerClickHandler>) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.ugui@bb329a87fcdc/Runtime/UGUI/EventSystem/ExecuteEvents.cs:272)
+Kit:Click (UnityEngine.Component) (at Assets/Tests/ClientTest/Runtime/Kit.cs:223)
+Kit/<StartLevel>d__22:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:261)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+[UBH] UbhBulletManager Create instance.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UbhDebugLog:Log (object) (at Assets/UniBulletHell/Script/Utility/UbhDebugLog.cs:33)
+UbhSingletonMonoBehavior`1<UbhBulletManager>:CreateInstance (UnityEngine.Transform) (at Assets/UniBulletHell/Script/Singleton/UbhSingletonMonoBehavior.cs:46)
+UbhSingletonMonoBehavior`1<UbhBulletManager>:get_instance () (at Assets/UniBulletHell/Script/Singleton/UbhSingletonMonoBehavior.cs:26)
+UbhTimer:Update () (at Assets/UniBulletHell/Script/Singleton/UbhTimer.cs:123)
+
+(Filename: Assets/UniBulletHell/Script/Utility/UbhDebugLog.cs Line: 33)
+
+[Licensing::Client] Successfully resolved entitlement details
+Start To Orbit Planet(Clone)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NQTrung.Logs:Info (string,bool) (at Assets/Script/Logs/Logs.cs:28)
+DynamicOrbitLink/<StartOrbit>d__7:MoveNext () (at Assets/Script/Gravity/DynamicOrbitLink.cs:63)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+DynamicOrbitLink:OnTriggerStay2D (UnityEngine.Collider2D) (at Assets/Script/Gravity/DynamicOrbitLink.cs:58)
+
+(Filename: Assets/Script/Logs/Logs.cs Line: 28)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:92)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:92)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:92)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:92)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x0006a] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x00010] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at UnityEngine.Behaviour.get_isActiveAndEnabled () [0x00006] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+  at BaseEnemy.TryGetSeparationBody (UnityEngine.Vector2& center, System.Single& radius) [0x00013] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Script\Enemy\BaseEnemy.cs:198 
+  at BaseEnemy.ApplySeparation (UnityEngine.Vector2 desiredVelocity) [0x0007e] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Script\Enemy\BaseEnemy.cs:144 
+  at EnemyShooter.BehaviorMoving () [0x00070] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Script\Enemy\EnemyShooter\EnemyShooter.cs:45 
+  at BaseEnemy+<Init>d__20.MoveNext () [0x00106] in D:\Unity\UIOracleIsolation\2026-10-10-A01\.claude\worktrees\client-test-2bc71a\Assets\Script\Enemy\BaseEnemy.cs:95 
+  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00026] in <31f3cd5c2a074982a9d5664e7709cac1>:0 
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 198)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:92)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:92)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:92)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.Object:Internal_CloneSingleWithParent (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate (UnityEngine.Object,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform,bool)
+UnityEngine.Object:Instantiate<Character> (Character,UnityEngine.Transform)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:92)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:355)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+StageSystem:StartStage (StateData) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:336)
+StageSystem:SetStageIndex (int) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:198)
+StageSystem:NextStage () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:185)
+StageSystem:CheckStageProgress () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:114)
+StageSystem:Update () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:101)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+Start To Orbit Planet(Clone)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NQTrung.Logs:Info (string,bool) (at Assets/Script/Logs/Logs.cs:28)
+DynamicOrbitLink/<StartOrbit>d__7:MoveNext () (at Assets/Script/Gravity/DynamicOrbitLink.cs:63)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+DynamicOrbitLink:OnTriggerStay2D (UnityEngine.Collider2D) (at Assets/Script/Gravity/DynamicOrbitLink.cs:58)
+
+(Filename: Assets/Script/Logs/Logs.cs Line: 28)
+
+Start To Orbit Planet(Clone)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NQTrung.Logs:Info (string,bool) (at Assets/Script/Logs/Logs.cs:28)
+DynamicOrbitLink/<StartOrbit>d__7:MoveNext () (at Assets/Script/Gravity/DynamicOrbitLink.cs:63)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+DynamicOrbitLink:OnTriggerStay2D (UnityEngine.Collider2D) (at Assets/Script/Gravity/DynamicOrbitLink.cs:58)
+
+(Filename: Assets/Script/Logs/Logs.cs Line: 28)
+
+Start To Orbit Planet(Clone)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NQTrung.Logs:Info (string,bool) (at Assets/Script/Logs/Logs.cs:28)
+DynamicOrbitLink/<StartOrbit>d__7:MoveNext () (at Assets/Script/Gravity/DynamicOrbitLink.cs:63)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+DynamicOrbitLink:OnTriggerStay2D (UnityEngine.Collider2D) (at Assets/Script/Gravity/DynamicOrbitLink.cs:58)
+
+(Filename: Assets/Script/Logs/Logs.cs Line: 28)
+
+Start To Orbit Planet(Clone)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NQTrung.Logs:Info (string,bool) (at Assets/Script/Logs/Logs.cs:28)
+DynamicOrbitLink/<StartOrbit>d__7:MoveNext () (at Assets/Script/Gravity/DynamicOrbitLink.cs:63)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+DynamicOrbitLink:OnTriggerStay2D (UnityEngine.Collider2D) (at Assets/Script/Gravity/DynamicOrbitLink.cs:58)
+
+(Filename: Assets/Script/Logs/Logs.cs Line: 28)
+
+100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+100
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BaseEnemy:OnEnable () (at Assets/Script/Enemy/BaseEnemy.cs:53)
+UnityEngine.GameObject:SetActive (bool)
+ObjectPool:SpawnFromPool (CharacterType,UnityEngine.Vector3,UnityEngine.Quaternion) (at Assets/Script/Bot_SpaceShip/New/ObjectPool.cs:100)
+StageSystem:SpawnUnit (CharacterType) (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:287)
+StageSystem/<SpawnRoutine>d__35:MoveNext () (at Assets/Script/Bot_SpaceShip/New/StageSystem.cs:376)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Script/Enemy/BaseEnemy.cs Line: 53)
+
+Start To Orbit Planet(Clone)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NQTrung.Logs:Info (string,bool) (at Assets/Script/Logs/Logs.cs:28)
+DynamicOrbitLink/<StartOrbit>d__7:MoveNext () (at Assets/Script/Gravity/DynamicOrbitLink.cs:63)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+UnityEngine.MonoBehaviour:StartCoroutineManaged2 (System.Collections.IEnumerator)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+DynamicOrbitLink:OnTriggerStay2D (UnityEngine.Collider2D) (at Assets/Script/Gravity/DynamicOrbitLink.cs:58)
+
+(Filename: Assets/Script/Logs/Logs.cs Line: 28)
+
+[FIXED REWARD] Gốc: 0 | Hệ số: 1 | Kết quả: 7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+LosePanel:CalculateFinalReward () (at Assets/Script/UI/LosePanel.cs:154)
+LosePanel:UpdateUI () (at Assets/Script/UI/LosePanel.cs:130)
+LosePanel:OnEnable () (at Assets/Script/UI/LosePanel.cs:64)
+UnityEngine.GameObject:SetActive (bool)
+Solar.Panel:Show (object,bool) (at Assets/Script/UI/NewUI/Panel.cs:73)
+Solar.UIPanels`1<Solar.HUDSystem>:Show<LosePanel> (Solar.ShowType,bool) (at Assets/Script/UI/NewUI/UIPanels.cs:214)
+GameManager:ChangeGameState (GameState) (at Assets/Script/GameManager.cs:85)
+UpdateStatusCharacter:HandleDeath () (at Assets/Script/Player/UpdateStatusCharacter.cs:133)
+Character:ApplyHealthLoss (single,bool) (at Assets/Script/Player/Character.cs:228)
+Character:TakeDamage (single) (at Assets/Script/Player/Character.cs:212)
+LogicMassDamage:OnDamage (Character,Character,int) (at Assets/Script/Player/LogicMassDamage.cs:76)
+Character:HandleCollision (Character) (at Assets/Script/Player/Character.cs:530)
+Character:OnCollisionStay2D (UnityEngine.Collision2D) (at Assets/Script/Player/Character.cs:409)
+
+(Filename: Assets/Script/UI/LosePanel.cs Line: 154)
+
+7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+LosePanel:UpdateUI () (at Assets/Script/UI/LosePanel.cs:131)
+LosePanel:OnEnable () (at Assets/Script/UI/LosePanel.cs:64)
+UnityEngine.GameObject:SetActive (bool)
+Solar.Panel:Show (object,bool) (at Assets/Script/UI/NewUI/Panel.cs:73)
+Solar.UIPanels`1<Solar.HUDSystem>:Show<LosePanel> (Solar.ShowType,bool) (at Assets/Script/UI/NewUI/UIPanels.cs:214)
+GameManager:ChangeGameState (GameState) (at Assets/Script/GameManager.cs:85)
+UpdateStatusCharacter:HandleDeath () (at Assets/Script/Player/UpdateStatusCharacter.cs:133)
+Character:ApplyHealthLoss (single,bool) (at Assets/Script/Player/Character.cs:228)
+Character:TakeDamage (single) (at Assets/Script/Player/Character.cs:212)
+LogicMassDamage:OnDamage (Character,Character,int) (at Assets/Script/Player/LogicMassDamage.cs:76)
+Character:HandleCollision (Character) (at Assets/Script/Player/Character.cs:530)
+Character:OnCollisionStay2D (UnityEngine.Collision2D) (at Assets/Script/Player/Character.cs:409)
+
+(Filename: Assets/Script/UI/LosePanel.cs Line: 131)
+
+[CT TC-COMB-01] Δquest=59 Δstage=10 Δmass=59 MassGainAmp=0 phase=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Ctx:Note (string) (at Assets/Tests/ClientTest/Runtime/Kit.cs:37)
+Cases/<TC_COMB_01>d__60:MoveNext () (at Assets/Tests/ClientTest/Runtime/Cases2.cs:72)
+Co/<Run>d__0:MoveNext () (at Assets/Tests/ClientTest/Runtime/Kit.cs:93)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Tests/ClientTest/Runtime/Kit.cs Line: 37)
+
+[CT] ===== END TC-COMB-01 => Đạt | Nhặt 59 mảnh: Δquest=Δmass=59 (bộ đếm stage bị đặt lại khi sang phase, Δstage=10) | Δquest=59 Δstage=10 Δmass=59 MassGainAmp=0 phase=1 ; exception trong ca: 1 (đầu tiên: MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.
+Your script should either check if it is ) ; thời gian thực 21s
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ClientTestKit/<RunCase>d__2:MoveNext () (at Assets/Tests/ClientTest/Runtime/Cases.cs:51)
+UnityEngine.TestTools.TestEnumerator/<Execute>d__7:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+(Filename: Assets/Tests/ClientTest/Runtime/Cases.cs Line: 51)
+
+Saving results to: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010\TestResults.xml
+Saving results to: D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Reports/Logs/comb01.xml
+Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.525 ms
+	Integration:            232.901 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.050 ms
+	Total Operation Time:   233.477 ms
+Unloading 2186 unused Assets / (13.3 MB). Loaded Objects now: 16688.
+Memory consumption went from 0.55 GB to 0.54 GB.
+Total: 32.660400 ms (FindLiveObjects: 1.043200 ms CreateObjectMapping: 0.848200 ms MarkObjects: 28.200700 ms  DeleteObjects: 2.567100 ms)
+
+Executing IPostBuildCleanup for: Unity.PerformanceTesting.Editor.TestRunBuilder.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<ExecuteMethods>d__8<UnityEngine.TestTools.IPostBuildCleanup>:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:48)
+UnityEditor.TestTools.TestRunner.TestRun.Tasks.BuildActionTaskBase`1/<Execute>d__7<UnityEngine.TestTools.IPostBuildCleanup>:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs:34)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteStep () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:173)
+UnityEditor.TestTools.TestRunner.TestRun.TestJobRunner:ExecuteCallback () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/TestRun/TestJobRunner.cs:108)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/TestRun/Tasks/BuildActionTaskBase.cs Line: 48)
+
+Asset Pipeline Refresh (id=633d1ae4139612c4aa82eeecac32476f): Total: 0.029 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Unloading 9 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 63 unused Assets / (38.7 KB). Loaded Objects now: 16731.
+Memory consumption went from 489.7 MB to 489.6 MB.
+Total: 31.078100 ms (FindLiveObjects: 0.893600 ms CreateObjectMapping: 0.633500 ms MarkObjects: 29.458700 ms  DeleteObjects: 0.091300 ms)
+
+Refreshing native plugins compatible for Editor in 11.20 ms, found 20 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=7b8601107e1ed5b42ad99e589dc4b4d3): Total: 0.085 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Test run completed. Exiting with code 0 (Ok). Run completed.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitApplication (UnityEditor.TestTools.TestRunner.CommandLineTest.Executer/ReturnCodes,string) (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/CommandLineTest/Executer.cs:81)
+UnityEditor.TestTools.TestRunner.CommandLineTest.Executer:ExitIfRunIsCompleted () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/CommandLineTest/Executer.cs:74)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEditor.TestRunner/CommandLineTest/Executer.cs Line: 81)
+
+Killing ADB server in 0,0591058 seconds.
+Asset Pipeline Refresh (id=26a48f26b18119b438075df588d401e0): Total: 0.013 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing ProjectSettings/ProjectSettings.asset using Guid(00000000000000004000000000000000) (LibraryAssetImporter) -> (artifact id: 'f9d3b0e2c3cf38d99364e7b2a38e0e7f') in 0.0091262 seconds
+Refreshing native plugins compatible for Editor in 12.43 ms, found 20 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=174eee36f1346044cab824ec58a7f03a): Total: 0.060 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Logcat] [WorkThread] 04:36:05.2724 Worker thread exited
+[Logcat] [MainThread]04:36:05.2724 Dispatcher shutting down
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-trung-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-trung channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+abort_threads: Failed aborting id: 0000000000003818, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000613C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000003818, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000613C, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4004
+[usbmuxd] Stop listen thread
+[usbmuxd] Listen thread exiting
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796420167878,"processId":16032,"allocatedMemory":62155617,"memoryLabels":[{"Default":14409},{"Permanent":15236},{"NewDelete":71917},{"Thread":4230344},{"Manager":34045},{"VertexData":1352},{"Geometry":816},{"Texture":296},{"Shader":79391},{"Material":24},{"GfxDevice":55977},{"Animation":392},{"Audio":3040},{"FreeType":8},{"FontEngine":42622180},{"Physics":2090},{"Physics2D":16},{"Serialization":31024},{"Input":14984},{"JobScheduler":33024},{"TextLib":25176},{"Mono":32},{"MonoCode":3392},{"ScriptingNativeRuntime":155060},{"BaseObject":1682416},{"Resource":1336},{"Renderer":3000},{"Transform":4685},{"File":47932},{"WebCam":616},{"Culling":32},{"Terrain":11394},{"Wind":24},{"STL":40},{"String":10271},{"DynamicArray":175375},{"HashMap":85856},{"Utility":2661010},{"PoolAlloc":2104},{"AI":80},{"TypeTree":5341},{"ScriptManager":512},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":112},{"GI":7792},{"Director":8240},{"CloudService":432},{"WebRequest":808},{"VR":47994},{"SceneManager":504},{"Video":208},{"LazyScriptCache":32},{"Camera":21553},{"Secure":2817},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":256},{"Hierarchy":608},{"UIElements":59400},{"CoreStats":13032},{"Identifiers":12960},{"Gui":267613},{"EditorUtility":263939},{"VersionControl":4},{"Undo":947},{"AssetDatabase":8964850},{"EditorGi":328},{"UnityConnect":29432},{"Upm":1896},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":211},{"ProfilerEditor":9746},{"CoreBusinessMetrics":2576},{"TLS":6870},{"Licensing":664},{"AssetReference":32},{"IPCStream":32}]}

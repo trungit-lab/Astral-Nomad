@@ -1,0 +1,6 @@
+{
+    "id": "TC-SET-04",
+    "status": "Không đạt",
+    "actual": "LanguageCount=0: exception=0, panel mở=True | LanguageCount=3: exception=1 (ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than th), panel mở=True | locales=3 ; exception trong ca: 1 (đầu tiên: ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.\r\nParameter name: index | System.Collections.) ; thời gian thực 5s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

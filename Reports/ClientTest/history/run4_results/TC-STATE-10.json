@@ -1,0 +1,6 @@
+{
+    "id": "TC-STATE-10",
+    "status": "Đạt",
+    "actual": "Về Menu sau Pause→Save&Exit, timeScale=1,2 | thời gian thực 7s",
+    "evidence": "Reports/ClientTest/TC-STATE-10/menu_after_exit.png; Reports/ClientTest/logs/unity-playmode.log"
+}

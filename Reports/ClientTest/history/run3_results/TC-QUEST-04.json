@@ -1,0 +1,6 @@
+{
+    "id": "TC-QUEST-04",
+    "status": "Đạt",
+    "actual": "Chỉ nhận một lần (+1000); nhận lại và sau khi nạp lại đều bị chặn | thời gian thực 7s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

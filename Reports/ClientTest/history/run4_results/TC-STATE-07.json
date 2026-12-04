@@ -1,0 +1,6 @@
+{
+    "id": "TC-STATE-07",
+    "status": "Đạt",
+    "actual": "Về Menu, không exception | thời gian thực 5s",
+    "evidence": "Reports/ClientTest/TC-STATE-07/menu_after_lose.png; Reports/ClientTest/logs/unity-playmode.log"
+}

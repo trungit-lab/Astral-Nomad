@@ -1,0 +1,6 @@
+{
+    "id": "TC-TUT-02",
+    "status": "Bị chặn",
+    "actual": "Bot không đi hết tutorial trong giới hạn; dừng ở step 0 (bot tổng quát chưa làm được thao tác của bước này) | tutorial step -> 0 @real 0s ; kết thúc: outcome=Hết giờ (12 phút game) step=0 state=InGame ; thời gian thực 162s",
+    "evidence": "Reports/ClientTest/TC-TUT-02/tutorial_mid.png; Reports/ClientTest/TC-TUT-02/tutorial_end.png; Reports/ClientTest/logs/unity-playmode.log"
+}

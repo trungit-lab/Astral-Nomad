@@ -1,0 +1,6 @@
+{
+    "id": "TC-DISP-02",
+    "status": "Đạt",
+    "actual": "Không có ô trắng ở: Open:0, Map:0, Setting:0, Quest:0, Achievement:không mở được, Upgrade:0, InGame:0, Win:0, Lose:0 | Panel Achievement không mở được qua nút (nút ẩn) ; thời gian thực 24s",
+    "evidence": "Reports/ClientTest/TC-DISP-02/map.png; Reports/ClientTest/TC-DISP-02/setting.png; Reports/ClientTest/TC-DISP-02/upgrade.png; Reports/ClientTest/TC-DISP-02/ingame.png; Reports/ClientTest/TC-DISP-02/win.png; Reports/ClientTest/TC-DISP-02/lose.png; Reports/ClientTest/logs/unity-playmode.log"
+}

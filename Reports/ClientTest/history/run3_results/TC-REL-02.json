@@ -1,0 +1,6 @@
+{
+    "id": "TC-REL-02",
+    "status": "Đạt",
+    "actual": "20 s sau khi vào menu không có lỗi/exception liên quan SDK; không thể mô phỏng 'không mạng' bằng script | internetReachability=ReachableViaLocalAreaNetwork; lỗi 20 s=0; liên quan mạng=0 ; component SDK trong scene: FirebaseAnalystic ; thời gian thực 22s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

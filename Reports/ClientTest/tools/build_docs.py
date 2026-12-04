@@ -99,3 +99,8 @@ with open(os.path.join(OUT, "Traceability.md"), "w", encoding="utf-8") as f:
         cs = [c for c in D.CASES if rid in c["reqs"]]
         f.write("| %s | %s |\n" % (rid, esc("; ".join("%s=%s" % (c["id"], result(c)[0]) for c in cs) or "chưa có ca")))
 print("OK: %d requirements, %d test cases" % (len(D.REQS), len(D.CASES)))
+
+_cn = os.path.join(os.path.dirname(os.path.abspath(__file__)), "changes_note.md")
+if os.path.exists(_cn):
+    with open(os.path.join(OUT, "TestCases.md"), "a", encoding="utf-8") as f:
+        f.write(open(_cn, encoding="utf-8").read())

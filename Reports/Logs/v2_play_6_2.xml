@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 20:54:44Z" end-time="2026-12-04 20:56:17Z" duration="92,2963814">
+  <test-suite type="TestSuite" id="1104" name="CB-A01-20261010" fullname="CB-A01-20261010" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:54:44Z" end-time="2026-12-04 20:56:17Z" duration="92.296381" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1101" name="ClientTest.Tests.dll" fullname="D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Library/ScriptAssemblies/ClientTest.Tests.dll" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:54:44Z" end-time="2026-12-04 20:56:17Z" duration="92.279672" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="25844" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ClientTestGateway" fullname="ClientTestGateway" classname="ClientTestGateway" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 20:54:44Z" end-time="2026-12-04 20:56:17Z" duration="92.268500" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1099" name="PlayRun" fullname="ClientTestGateway.PlayRun" methodname="PlayRun" classname="ClientTestGateway" runstate="Runnable" seed="1353206155" result="Passed" start-time="2026-12-04 20:54:44Z" end-time="2026-12-04 20:56:17Z" duration="92.245740" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="1800000" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[
+IgnoreFailingMessages:true
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+[CT PLAY-L06-a2] trước khi chơi: mapLevelIndices[0]=5
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+[UBH] UbhShotManager Create instance.
+[UBH] UbhTimer Create instance.
+[UBH] UbhObjectPool Create instance.
+[UBH] UbhBulletManager Create instance.
+Start To Orbit Planet(Clone)
+0
+0
+0
+0
+0
+0
+0
+Start To Orbit Planet(Clone)
+0
+0
+0
+0
+0
+0
+100
+100
+100
+0
+0
+0
+0
+100
+100
+100
+100
+100
+Absorbing min satellites. target Index: 1/ Planet(Clone)/ host: Player(Clone)
+100
+100
+Start To Orbit Planet(Clone)
+MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+UnityEngine.Behaviour.get_isActiveAndEnabled () (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+BaseEnemy.TryGetSeparationBody (UnityEngine.Vector2& center, System.Single& radius) (at Assets/Script/Enemy/BaseEnemy.cs:198)
+BaseEnemy.ApplySeparation (UnityEngine.Vector2 desiredVelocity) (at Assets/Script/Enemy/BaseEnemy.cs:144)
+EnemyChaser.BehaviorMoving () (at Assets/Script/Enemy/EnemyChaser/EnemyChaser.cs:28)
+BaseEnemy+<Init>d__20.MoveNext () (at Assets/Script/Enemy/BaseEnemy.cs:95)
+UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+
+MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.
+Your script should either check if it is null or you should not destroy the object.
+UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+UnityEngine.Behaviour.get_isActiveAndEnabled () (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+BaseEnemy.TryGetSeparationBody (UnityEngine.Vector2& center, System.Single& radius) (at Assets/Script/Enemy/BaseEnemy.cs:198)
+BaseEnemy.ApplySeparation (UnityEngine.Vector2 desiredVelocity) (at Assets/Script/Enemy/BaseEnemy.cs:144)
+EnemyChaser.BehaviorMoving () (at Assets/Script/Enemy/EnemyChaser/EnemyChaser.cs:28)
+BaseEnemy+<Init>d__20.MoveNext () (at Assets/Script/Enemy/BaseEnemy.cs:95)
+UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) (at <31f3cd5c2a074982a9d5664e7709cac1>:0)
+
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+Failed to load 'D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Assets/_LuckyCowboy/Fonts/FontLocalize/Baloo2-Bold SDF.asset'. File may be corrupted or was serialized with a newer version of Unity.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Final displayed skill: HP Increase_0
+Final displayed skill: Speed Increase
+100
+100
+Absorbing min satellites. target Index: 1/ Planet(Clone)/ host: Player(Clone)
+100
+0
+0
+0
+0
+0
+0
+100
+100
+800
+100
+100
+100
+100
+100
+100
+100
+100
+Start To Orbit Planet(Clone)
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+Absorbing min satellites. target Index: 1/ Planet(Clone)/ host: Player(Clone)
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+Start To Orbit Planet(Clone)
+100
+100
+Start To Orbit Planet(Clone)
+0
+100
+100
+100
+Start To Orbit Planet(Clone)
+100
+Start To Orbit Planet(Clone)
+100
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Final displayed skill: ATK Increase_0
+Final displayed skill: Speed Increase
+Start To Orbit Planet(Clone)
+Start To Orbit Planet(Clone)
+100
+Start To Orbit Planet(Clone)
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+0
+100
+0
+0
+0
+0
+100
+100
+100
+100
+100
+100
+100
+Absorbing min satellites. target Index: 1/ Planet(Clone)/ host: Player(Clone)
+100
+100
+100
+Absorbing min satellites. target Index: 0/ Planet(Clone)/ host: Player(Clone)
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+Final displayed skill: Asteroid Belt
+Final displayed skill: Solar Flare_0
+Final displayed skill: Orbital Railgun_0
+100
+100
+100
+100
+100
+100
+100
+100
+100
+100
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+Boss stage started!
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+243,0204<color=red>time in win panel!</color>
+[FIXED REWARD] Gốc: 0 | Hệ số: 1 | Kết quả: 155
+155
+[CT] PLAY RESULT {"level":6,"attempt":2,"speed":"x3","outcome":"Thắng","gameSeconds":242.9516143798828,"realSeconds":86.82064819335938,"bossAt":180.0419464111328,"bossFightSeconds":62.90966796875,"maxStarLevel":4,"minHpPct":51.942840576171878,"kills":28,"stardust":1058,"levelUps":3,"maxSatellites":2,"avgFrameMs":17.35429573059082,"worstFrameMs":59.11520004272461,"framesOver100ms":0,"exceptions":2,"bossName":"MiniBoss_2(Clone)","notes":" exceptions[0]=MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.\nYour script should either check if it is null or you should n","sfxSeen":["Click Button","Bullet Shooting","Hit Sound 2","Hit Sound 1","Hit Sound 3","Destroyed Sound","Consume Sound","Entity Destroyed Sound","Big Bang"],"bossMusic":"","dangerZoneFrames":3390,"laserFrames":0,"bossAbilityStarts":7,"cutsceneMaxOrtho":22.0,"bossWarningSeen":true,"arenaSeen":true,"consumePresses":5,"damageBy":"bullet-of:Planet=393, contact:Boss=77, bullet-of:Boss=68, contact:EnemyChaser=53, drain:satellites=44, unattributed:scene-zone=18, near:BulletPlanet1/Default=15, near:BulletPlanet4/Default=4","aliveSnaps":"t10: | t20: | t30: | t40:EnemyChaser=9,EnemyShooter=3 | t50:EnemyChaser=9 | t60:EnemyChaser=9 | t70:EnemyChaser=9,EnemyDeployer=1,EnemyShooter=1 | t80:EnemyChaser=9,EnemyDeployer=1 | t90:EnemyChaser=9,EnemyDeployer=1 | t100:EnemyChaser=9,EnemyDeployer=1 | t110:EnemyChaser=10,EnemyDeployer=2 | t120:EnemyChaser=10,EnemyDeployer=2 | t130:EnemyChaser=10,EnemyDeployer=2 | t140:EnemyDeployer=3,EnemyChaser=11,EnemyShooter=1 | t150:EnemyChaser=11,EnemyDeployer=2 | t160:EnemyChaser=11 | t170:EnemyChaser=11 | t180:Boss=1 | t190:Boss=1 | t200:Boss=1 | t210:Boss=1 | t220:Boss=1 | t230:Boss=1 | t240:Boss=1"}
+Saving results to: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

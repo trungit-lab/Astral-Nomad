@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Passed" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 19:37:29Z" end-time="2026-12-04 19:37:46Z" duration="16,5517552">
+  <test-suite type="TestSuite" id="1009" name="CB-A01-20261010" fullname="CB-A01-20261010" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-04 19:37:29Z" end-time="2026-12-04 19:37:46Z" duration="16.551755" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1006" name="ClientTest.Tests.dll" fullname="D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Library/ScriptAssemblies/ClientTest.Tests.dll" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-04 19:37:29Z" end-time="2026-12-04 19:37:46Z" duration="16.537149" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="28148" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ClientTestGateway" fullname="ClientTestGateway" classname="ClientTestGateway" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-04 19:37:29Z" end-time="2026-12-04 19:37:46Z" duration="16.528269" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="ParameterizedMethod" id="1004" name="Case" fullname="ClientTestGateway.Case" classname="ClientTestGateway" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-04 19:37:29Z" end-time="2026-12-04 19:37:46Z" duration="16.518473" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="1800000" />
+          </properties>
+          <test-case id="1002" name="Case(&quot;TC_BOOT_01&quot;)" fullname="ClientTestGateway.Case(&quot;TC_BOOT_01&quot;)" methodname="Case" classname="ClientTestGateway" runstate="Runnable" seed="1627732381" result="Passed" start-time="2026-12-04 19:37:29Z" end-time="2026-12-04 19:37:44Z" duration="14.771017" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-BOOT-01
+Property (_MainTex) already exists. Use SetTexture instead.
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+Save file not found, let's create a new one!
+IsNew Day: True
+[CT TC-BOOT-01] OpenPanel hiện sau 10,0 s thêm kể từ khi scene Main nạp xong
+[CT TC-BOOT-01] panels= cached= scene OpenPanel objs=OpenPanel+
+[CT TC-BOOT-01] state=Menu openPanel=False music=none playing=False
+[CT] ===== END TC-BOOT-01 => Không đạt | state/panel/exception sai | OpenPanel hiện sau 10,0 s thêm kể từ khi scene Main nạp xong ; panels= cached= scene OpenPanel objs=OpenPanel+ ; state=Menu openPanel=False music=none playing=False ; exception trong ca: 1 (đầu tiên: Property (_MainTex) already exists. Use SetTexture instead. | ) ; thời gian thực 15s
+]]></output>
+          </test-case>
+          <test-case id="1003" name="Case(&quot;TC_BOOT_02&quot;)" fullname="ClientTestGateway.Case(&quot;TC_BOOT_02&quot;)" methodname="Case" classname="ClientTestGateway" runstate="Runnable" seed="461819457" result="Passed" start-time="2026-12-04 19:37:44Z" end-time="2026-12-04 19:37:46Z" duration="1.729008" asserts="0">
+            <properties>
+              <property name="retryIteration" value="0" />
+              <property name="repeatIteration" value="0" />
+            </properties>
+            <output><![CDATA[
+IgnoreFailingMessages:true
+[CT] ===== BEGIN TC-BOOT-02
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+Save file not found, let's create a new one!
+IsNew Day: True
+[CT] ===== END TC-BOOT-02 => Đạt | File data.ss tạo mới, mapIndex=0, level=0, 9 nâng cấp Lv1, tiền 0 | thời gian thực 2s
+Saving results to: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010\TestResults.xml
+]]></output>
+          </test-case>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

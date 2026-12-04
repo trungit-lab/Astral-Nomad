@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-05",
+    "status": "Đạt",
+    "actual": "Không có Image trắng không sprite đang hiện (Image1: Image1:inactive,Image1:inactive,Image1:inactive) | Image1=Image1:inactive,Image1:inactive,Image1:inactive ; thời gian thực 6s",
+    "evidence": "Reports/ClientTest/TC-COMB-05/levelup_blank_scan.png; Reports/ClientTest/logs/unity-playmode.log"
+}

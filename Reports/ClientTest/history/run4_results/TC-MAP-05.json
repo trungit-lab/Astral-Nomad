@@ -1,0 +1,6 @@
+{
+    "id": "TC-MAP-05",
+    "status": "Đạt",
+    "actual": "Level 1,4 cùng MiniBoss 1; 5,9 cùng MiniBoss 2; 10 Solar Eater: 1=MiniBoss_1 4=MiniBoss_1 5=MiniBoss_2 9=MiniBoss_2 10=SolarEaterBosses | 1=MiniBoss_1 4=MiniBoss_1 5=MiniBoss_2 9=MiniBoss_2 10=SolarEaterBosses ; thời gian thực 11s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

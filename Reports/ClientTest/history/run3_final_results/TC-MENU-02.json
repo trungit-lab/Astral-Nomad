@@ -1,0 +1,6 @@
+{
+    "id": "TC-MENU-02",
+    "status": "Đạt",
+    "actual": "MapPanel hiện, OpenPanel ẩn | thời gian thực 2s",
+    "evidence": "Reports/ClientTest/TC-MENU-02/map.png; Reports/ClientTest/logs/unity-playmode.log"
+}

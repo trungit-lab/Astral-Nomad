@@ -1,0 +1,6 @@
+{
+    "id": "TC-MAP-04",
+    "status": "Đạt",
+    "actual": "Số level mở = tiến độ + 1: 0→1, 4→5, 9→10 | thời gian thực 6s",
+    "evidence": "Reports/ClientTest/TC-MAP-04/map_level4.png; Reports/ClientTest/logs/unity-playmode.log"
+}

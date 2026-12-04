@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-04 21:13:12Z" end-time="2026-12-04 21:13:53Z" duration="41,3257954">
+  <test-suite type="TestSuite" id="1104" name="CB-A01-20261010" fullname="CB-A01-20261010" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 21:13:12Z" end-time="2026-12-04 21:13:53Z" duration="41.325795" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1101" name="ClientTest.Tests.dll" fullname="D:/Unity/UIOracleIsolation/2026-10-10-A01/.claude/worktrees/client-test-2bc71a/Library/ScriptAssemblies/ClientTest.Tests.dll" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 21:13:12Z" end-time="2026-12-04 21:13:53Z" duration="41.310736" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="29332" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestFixture" id="1001" name="ClientTestGateway" fullname="ClientTestGateway" classname="ClientTestGateway" runstate="Runnable" testcasecount="98" result="Passed" start-time="2026-12-04 21:13:12Z" end-time="2026-12-04 21:13:53Z" duration="41.300558" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-case id="1100" name="BossRun" fullname="ClientTestGateway.BossRun" methodname="BossRun" classname="ClientTestGateway" runstate="Runnable" seed="513846675" result="Passed" start-time="2026-12-04 21:13:12Z" end-time="2026-12-04 21:13:53Z" duration="41.277540" asserts="0">
+          <properties>
+            <property name="_JOINTYPE" value="UnityCombinatorial" />
+            <property name="Timeout" value="1800000" />
+            <property name="retryIteration" value="0" />
+            <property name="repeatIteration" value="0" />
+          </properties>
+          <output><![CDATA[
+IgnoreFailingMessages:true
+Loading from: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010/data.ss
+IsNew Day: True
+0
+0
+0
+0
+0
+0
+0
+0
+[UBH] UbhShotManager Create instance.
+[UBH] UbhTimer Create instance.
+[UBH] UbhObjectPool Create instance.
+0
+0
+0
+0
+0
+[UBH] UbhBulletManager Create instance.
+Shooting with Starting Spiral
+Boss stage started!
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+Shooting with Starting Spiral
+106,1656<color=red>time in win panel!</color>
+[FIXED REWARD] Gốc: 0 | Hệ số: 1 | Kết quả: 10
+10
+[CT] BOSS RESULT {"level":1,"attempt":0,"speed":"x3","outcome":"Thắng","gameSeconds":106.11380767822266,"realSeconds":34.90163040161133,"bossAt":1.4913499355316163,"bossFightSeconds":104.6224594116211,"maxStarLevel":1,"minHpPct":60.0,"kills":0,"stardust":4,"levelUps":0,"maxSatellites":0,"avgFrameMs":16.679502487182618,"worstFrameMs":35.67799758911133,"framesOver100ms":0,"exceptions":0,"bossName":"MiniBoss_1(Clone)","notes":"boss=MiniBoss_1(Clone) baseHp=600 bossHpMinPct=1,3 enrageAt=55,7 survivedAfterBoss=104,6 exceptions=0","sfxSeen":["Bullet Shooting","Hit Sound 2","Hit Sound 3","Hit Sound 1","Entity Destroyed Sound","Big Bang"],"bossMusic":"","dangerZoneFrames":0,"laserFrames":0,"bossAbilityStarts":11,"cutsceneMaxOrtho":22.0,"bossWarningSeen":true,"arenaSeen":true,"consumePresses":0,"damageBy":"contact:Boss=40","aliveSnaps":"t10:Boss=1 | t20:Boss=1 | t30:Boss=1 | t40:Boss=1 | t50:Boss=1 | t60:Boss=1 | t70:Boss=1 | t80:Boss=1 | t90:Boss=1 | t100:Boss=1"}
+Saving results to: C:/Users/trung/AppData/LocalLow/SVPlanetOracleIsolation/CB-A01-20261010\TestResults.xml
+]]></output>
+        </test-case>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

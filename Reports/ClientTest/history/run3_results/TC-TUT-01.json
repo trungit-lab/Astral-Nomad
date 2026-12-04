@@ -1,0 +1,6 @@
+{
+    "id": "TC-TUT-01",
+    "status": "Đạt",
+    "actual": "Cờ bỏ qua tutorial BẬT → tutorial KHÔNG chạy: vào MapPanel (Normal) | isIgnoreTutorial=True tutorialCompleted(prefs)=False currentGameStageType=Normal mapPanel=True matchStarted=False ; thời gian thực 2s",
+    "evidence": "Reports/ClientTest/TC-TUT-01/after_play.png; Reports/ClientTest/logs/unity-playmode.log"
+}
