@@ -10,6 +10,7 @@ Thư mục: `D:\Unity\UIOracleIsolation\2026-10-10-A01-claude`, nhánh `claude/w
   - `Assets/Data/Stage/*`
   - `Assets/Data/CharStats/**` (chỉ số Star và boss thực tế nằm ở đây; `Assets/Data/Character/**` chỉ trỏ tới chúng và không cần đổi)
   - `Assets/Prefabs/System/StageManager.prefab`
+  - `Assets/Scenes/Main.unity`: chỉ khối override `listMaps` của StageManager (size 5 → 10 và 5 dòng `data[5..9]`). Scene đang override danh sách này, nên chỉ sửa prefab thì game vẫn chỉ thấy 5 bộ stage.
   - `StageSystem.cs`, `BaseBoss.cs`
   - Các file nêu trong mục F của plan
   - `Reports/*`

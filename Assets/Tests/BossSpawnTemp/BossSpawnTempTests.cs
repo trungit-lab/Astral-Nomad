@@ -152,6 +152,40 @@ public class BossSpawnTempTests
     // Step B: the boss pool is removed before the boss phase; SpawnUnit must rebuild it instead of dying.
     [UnityTest, Timeout(600000)] public IEnumerator Chapter1_Level01_BossPoolMissing_StillSpawns() { yield return Run(0, true); }
 
+    // Step E: levels 1-10 each start with their own DataStage-n.
+    [UnityTest, Timeout(600000)]
+    public IEnumerator Chapter1_AllLevels_LoadOwnStage()
+    {
+        LogAssert.ignoreFailingMessages = true;
+        var loaded = new List<string>();
+        for (int level = 0; level < 10; level++)
+        {
+            var gameData = T("GameData");
+            Set(gameData, "InGame", false);
+            Set(gameData, "selectedLvIndex", 0);
+            Set(gameData, "selectedMapIndex", 0);
+            SceneManager.LoadScene("Main", LoadSceneMode.Single);
+            for (int i = 0; i < 30; i++) yield return null;
+            var stage = Get(T("StageSystem"), "instance");
+            Assert.AreEqual(10, ((IList)Get(stage, "listMaps")).Count, "StageSystem.listMaps.Count");
+            var mapPanel = CallGeneric(Get(T("HUDSystem"), "Instance"), "Show", T("MapPanel"));
+            yield return null;
+            yield return null;
+            Set(mapPanel, "selectedMapIndex", 0);
+            Set(gameData, "selectedMapIndex", 0);
+            Call(((IList)Get(mapPanel, "levelItems"))[level], "PlayBtnOnClick");
+            yield return null;
+            var data = Get(stage, "stageData") as UnityEngine.Object;
+            var states = (IList)Get(data, "states");
+            loaded.Add($"level {level + 1}: {data.name} bossPhaseTrigger={Get(states[states.Count - 1], "timeToTrigger")}");
+            Assert.AreEqual($"DataStage-{level + 1}", data.name);
+            Time.timeScale = 1f;
+        }
+        var dir = Path.Combine(Application.dataPath, "../Reports/Logs");
+        Directory.CreateDirectory(dir);
+        File.WriteAllLines(Path.Combine(dir, "bossprobe_all_levels.txt"), loaded);
+    }
+
     IEnumerator Run(int levelIndex, bool dropBossPool = false)
     {
         LogAssert.ignoreFailingMessages = true;
@@ -199,6 +233,10 @@ public class BossSpawnTempTests
         var bossTrigger = (float)Get(states[states.Count - 1], "timeToTrigger");
         var bossInfo = ((IDictionary)Get(Get(T("SpawnPlanets"), "instance"), "CharacterInfos"))[Enum.ToObject(T("CharacterType"), 20)] as UnityEngine.Object;
         Note($"level={levelIndex + 1} selectedLvIndex={Get(gameData, "selectedLvIndex")} stageData={stageData.name} phases={states.Count} bossPhaseTrigger={bossTrigger} bossInfo={(bossInfo ? bossInfo.name : "NULL")} isGameRunning={Get(stageType, "isGameRunning")} gameState={Get(gm, "gameCurrentState")}");
+
+        // Step E: every chapter 1 level has its own stage data.
+        Assert.AreEqual(10, ((IList)Get(stage, "listMaps")).Count, "StageSystem.listMaps.Count");
+        Assert.AreEqual($"DataStage-{levelIndex + 1}", stageData.name, "stage data for this level");
 
         var player = Get(gm, "Player");
         var bossType = T("BaseBoss");
@@ -265,6 +303,12 @@ public class BossSpawnTempTests
             if (!running && bossAt < 0f)
             {
                 Note($"isGameRunning turned false at gameTimer={timer:F1} playerDead={Get(player, "isDead")} gameState={Get(gm, "gameCurrentState")}");
+                break;
+            }
+            if (!running && bossAt >= 0f)
+            {
+                // The test keeps the player at full HP, so ramming can kill the boss and end the stage.
+                Note($"game stopped after the boss appeared: gameState={Get(gm, "gameCurrentState")} (real {real:F1}s)");
                 break;
             }
             if (bossAt >= 0f && timer >= afterBossUntil) break;

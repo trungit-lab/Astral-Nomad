@@ -64,21 +64,9 @@ public class StageSystem : FastSingleton<StageSystem>
         if (SaveManager.Instance.save.mapLevelIndices != null && SaveManager.Instance.save.mapLevelIndices.Count >0)
             currentMapIndex = GameData.selectedLvIndex;
 
-        switch (currentMapIndex)
-        {
-            case 0: return 0;
-            case 1: return 1;
-            case 2: return 2;
-            case 3: return 3;
-            case 4:
-            case 5:
-            case 6:
-            case 7:
-            case 8:
-            case 9:
-            case 10:
-                return 4;
-        }
+        // Level n plays listMaps[n]; when that stage is missing, fall back to the last one.
+        if (listMaps != null && listMaps.Count > 0)
+            return Mathf.Clamp(currentMapIndex, 0, listMaps.Count - 1);
 
         return currentMapIndex;
     }

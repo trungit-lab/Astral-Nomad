@@ -91,6 +91,7 @@ Mỗi bước là một commit riêng. Bước nào lỗi thì chỉ cần rever
   - Boss ở 180 s.
   - Level 10 có phase cuối là boss Solar Eater, với các phase trước ngắn hơn (boss ở 150 s).
 - Thêm 5 asset vào `listMaps` trong `StageManager.prefab`.
+- Thêm cùng 5 asset đó vào khối override `listMaps` của StageManager trong `Assets/Scenes/Main.unity` (size 5 → 10, thêm `data[5..9]`). Scene đang override danh sách này, nên chỉ sửa prefab là chưa đủ.
 - Sửa `GetTutorialStageIndex` cho level *n* dùng `listMaps[n]`. Nếu thiếu thì dùng bộ cuối cùng, để không vỡ khi chưa có data.
 - Chapter 2 và 3 vẫn dùng chung bộ của chapter 1. Đây là giới hạn đã biết, ghi lại để làm sau.
 
