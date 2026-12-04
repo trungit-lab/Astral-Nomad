@@ -149,7 +149,10 @@ public class BossSpawnTempTests
     [UnityTest, Timeout(600000)] public IEnumerator Chapter1_Level05_BossAppears() { yield return Run(4); }
     [UnityTest, Timeout(600000)] public IEnumerator Chapter1_Level10_BossAppears() { yield return Run(9); }
 
-    IEnumerator Run(int levelIndex)
+    // Step B: the boss pool is removed before the boss phase; SpawnUnit must rebuild it instead of dying.
+    [UnityTest, Timeout(600000)] public IEnumerator Chapter1_Level01_BossPoolMissing_StillSpawns() { yield return Run(0, true); }
+
+    IEnumerator Run(int levelIndex, bool dropBossPool = false)
     {
         LogAssert.ignoreFailingMessages = true;
         var gameData = T("GameData");
@@ -183,6 +186,13 @@ public class BossSpawnTempTests
         // Exceptions before this point come from unloading the previous scene, not from this run.
         var sceneLoadExceptions = _exceptions.Distinct().ToList();
         _exceptions.Clear();
+        if (dropBossPool)
+        {
+            var pools = (IDictionary)Get(Get(T("ObjectPool"), "Instance"), "poolDictionary");
+            var bossKey = Enum.ToObject(T("CharacterType"), 20);
+            Note($"dropping boss pool (had it: {pools.Contains(bossKey)})");
+            pools.Remove(bossKey);
+        }
 
         var stageData = Get(stage, "stageData") as UnityEngine.Object;
         var states = (IList)Get(stageData, "states");
@@ -271,7 +281,7 @@ public class BossSpawnTempTests
         foreach (var e in sceneLoadExceptions.Take(20)) sb.AppendLine(e);
         var dir = Path.Combine(Application.dataPath, "../Reports/Logs");
         Directory.CreateDirectory(dir);
-        File.WriteAllText(Path.Combine(dir, $"bossprobe_level{levelIndex + 1:D2}.txt"), sb.ToString());
+        File.WriteAllText(Path.Combine(dir, $"bossprobe_level{levelIndex + 1:D2}{(dropBossPool ? "_nopool" : "")}.txt"), sb.ToString());
 
         Time.timeScale = 1f;
         Assert.GreaterOrEqual(bossAt, 0f, "Boss never appeared. See Reports/Logs/bossprobe_level*.txt");
