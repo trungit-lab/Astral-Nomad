@@ -5,6 +5,24 @@ Cách quét: đọc mọi scene, prefab, asset, material và animation của gam
 
 Tổng cộng: 46 file có 182 tham chiếu hỏng, trỏ tới 25 asset không còn tồn tại.
 
+## 0. Cái nào thực sự hiện trong game (kiểm tra bổ sung)
+
+Lần theo tham chiếu từ các gốc của bản build: scene `Main.unity`, thư mục `Resources` và Addressables. Kết quả: 30 trên 46 file có nằm trong bản build. Nhưng nằm trong bản build chưa chắc đã hiện ra, vì code gán lại sprite khi chạy:
+
+- **Sprite hành tinh bị xoá: gần như không hiện, đúng như bạn thấy.** `Character.cs:163` gán `spriteRenderer.sprite = stats.sprite` từ data từng cấp. Mọi stage đều bắt đầu với người chơi là `Star` (`startPlayerCharacterType: 5`). Star, Planet và Asteroid lấy ảnh mới trong `Sprites/Remake/Ingame` (`Star1–5`, `Planet1–5`, `Asteroid`). Các loại Asteroid, LifePlanet, GasGiant, NeutronStar, BlackHole đều được đánh dấu "Not In Use" trong enum `CharacterType`. Vì vậy ảnh cũ trong prefab bị ghi đè, xoá đi không gây lỗi.
+- **Còn dùng ảnh cũ ở hai chỗ:**
+  - Ảnh người chơi ở menu (`SetImagePlayer.playerImages` trong `Main.unity`). Nếu sprite rỗng, code tự ẩn ảnh mà không báo lỗi.
+  - Các nút trong `ListButtons.prefab`, nút Cheat, và `GodSpawn` (chỉ dùng khi cheat).
+- **Boss DeathStar, MiniBoss 1–3 và cả ba boss Spine:** khi chạy, sprite gốc đều bị thay bằng `Planet5.png` (trường `stats.sprite` của boss). DeathStar và các MiniBoss vì vậy hiện bằng ảnh hành tinh, tức là chưa có art riêng.
+- **Những thứ có khả năng hiện ra thật:**
+  - Font TMP thiếu: chữ sẽ rơi về LiberationSans.
+  - `Image1` trong `UI_LevelUp_*`: đang bật, màu trắng, không có sprite, nên sẽ hiện ô trắng nếu bảng Level Up xuất hiện.
+  - Material laser của Solar Eater.
+  - `Fx_DangerZone.prefab.meta` còn dấu xung đột merge.
+
+  Cần chạy thử trong Unity để xác nhận từng mục.
+- **Không dùng trong build:** Black Hole 2–4, LifeEvoDone, Victory, các prefab `_WorkSpace/.../LevelUp/*_Skill`, toàn bộ `Snek_VFX`, `UISoftMask.asset`, `BuildScriptVirtualMode.asset`.
+
 ## 1. Khôi phục được từ commit cũ
 
 Commit `2ea78c2d` ("update", 2026-10-21) đã xoá cả thư mục `Assets/Sprites/Planets`, dù game vẫn đang dùng các ảnh này. Toàn bộ 11 ảnh và file `.meta` (giữ nguyên GUID) vẫn còn trong commit `b339eaa8` (2026-10-13). Chỉ cần khôi phục lại là mọi tham chiếu tự nối lại, không phải gán tay.
@@ -70,8 +88,10 @@ Hai file `.meta` vẫn còn nguyên dấu `<<<<<<<<` / `>>>>>>>>` từ một l�
 
 ## Thứ tự xử lý đề xuất
 
-1. Khôi phục `Assets/Sprites/Planets` từ `b339eaa8` (mục 1).
-2. Sửa 2 file `.meta` còn xung đột (mục 2).
-3. Gán lại font TMP và làm lại material laser (mục 3, mức Cao).
-4. Mở `Main.unity` hoặc chạy Unity CLI để kiểm tra lại, rồi quét lại bằng cách trong báo cáo này.
-5. Lên danh sách đặt vẽ art cho DeathStar, 3 MiniBoss và tàu người chơi (mục 4 và 5).
+Sprite hành tinh bị xoá có chủ ý và gần như không hiện trong game (xem mục 0), nên không cần khôi phục. Chỉ cần dọn các tham chiếu thừa cho sạch.
+
+1. Sửa 2 file `.meta` còn xung đột (mục 2).
+2. Chạy thử để xác nhận font TMP, ô trắng trong bảng Level Up và tia laser của Solar Eater. Sửa những gì thực sự hiện sai.
+3. Gán ảnh mới cho ảnh người chơi ở menu (`SetImagePlayer`) và `ListButtons`, hoặc bỏ các tham chiếu cũ.
+4. Lên danh sách đặt vẽ art cho DeathStar, 3 MiniBoss và tàu người chơi. Các boss này hiện đang mượn `Planet5.png` (mục 4 và 5).
+5. Dọn các asset không dùng trong build (cuối mục 0).
