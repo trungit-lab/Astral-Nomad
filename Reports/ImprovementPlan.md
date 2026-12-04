@@ -102,6 +102,11 @@ Mỗi bước là một commit riêng. Bước nào lỗi thì chỉ cần rever
 
 Chi tiết các mục này nằm trong `Reports/MissingArt_Report.md`.
 
+Kết quả khi làm (2026-12-06):
+- 2 file `.meta`: bỏ dấu xung đột và **giữ GUID đứng đầu** (`9b51973e…` cho `Fx_DangerZone.prefab`, `7b7b93fd…` cho `Consume2.png`). Đây là GUID Unity đang thực sự dùng (log import: "Attempting to extract it via string matching"), và `Main.unity` đã lưu instance `Fx_DangerZone` theo `9b51973e…` (33 tham chiếu). Đổi sang `41d5c355…` như báo cáo art gợi ý sẽ làm mất instance đó, nên không làm.
+- Font TMP: 32 chữ trong `Main.unity` và 5 chữ trong `Prefabs/UI/ListButtons.prefab` trỏ font thiếu `d1e55c77…` được gán sang `bahnschrift-Condensed SDF` (font và material mặc định của nó), là font tuỳ biến đang dùng sẵn trong scene.
+- `Image1` trong `UI_LevelUp_*`: GameObject đang tắt (`m_IsActive: 0`) ở cả 4 prefab, không script hay animation nào bật lên, nên không hiện ô trắng. Không sửa.
+
 ## 4. Ngoài phạm vi trước hạn Chủ nhật
 - Dùng `damageMultiplier` để tăng độ khó theo phase. Việc này phải sửa công thức sát thương, rủi ro cao.
 - Stage riêng cho chapter 2 và 3.

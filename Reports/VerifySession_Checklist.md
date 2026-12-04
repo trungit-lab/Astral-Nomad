@@ -12,7 +12,7 @@ Thư mục: `D:\Unity\UIOracleIsolation\2026-10-10-A01-claude`, nhánh `claude/w
   - `Assets/Prefabs/System/StageManager.prefab`
   - `Assets/Scenes/Main.unity`: chỉ khối override `listMaps` của StageManager (size 5 → 10 và 5 dòng `data[5..9]`). Scene đang override danh sách này, nên chỉ sửa prefab thì game vẫn chỉ thấy 5 bộ stage.
   - `StageSystem.cs`, `BaseBoss.cs`
-  - Các file nêu trong mục F của plan
+  - Các file của mục F: `Fx_DangerZone.prefab.meta` và `Consume2.png.meta` (chỉ bỏ dấu xung đột, giữ GUID đứng đầu `9b51973e…` và `7b7b93fd…` mà Unity đang dùng); `Assets/Scenes/Main.unity` và `Assets/Prefabs/UI/ListButtons.prefab` (chỉ các cặp dòng `m_fontAsset` / `m_sharedMaterial` chuyển từ font thiếu `d1e55c77…` sang `bahnschrift-Condensed SDF` `825d7ec4…`)
   - `Reports/*`
 
   Có file ngoài danh sách này thì ghi lại.
