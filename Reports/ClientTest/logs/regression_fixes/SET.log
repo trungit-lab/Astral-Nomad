@@ -1,0 +1,19 @@
+[CT] ===== BEGIN TC-SET-01
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+[CT] ===== END TC-SET-01 => Đạt | Tắt nhạc: -80 dB, lưu qua reload, bật lại về -3,1 dB | dB: bật=-3,1 tắt=-80,0 sau reload=-80,0 bật lại=-3,1 ; thời gian thực 8s
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+[CT] ===== BEGIN TC-SET-02
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+[CT] ===== END TC-SET-02 => Đạt | Tắt SFX: không phát, -80 dB, lưu qua reload; bật lại phát được | thời gian thực 7s
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+[CT] ===== BEGIN TC-SET-03
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+[CT] ===== END TC-SET-03 => Đạt | Đổi EN↔ES đúng, lưu qua reload và áp ngay khi vào menu | locales=3 khởi đầu=en-US sau ES=es-ES lưu=2 sau reload (menu)=es-ES sau mở Setting=es-ES sau EN=en-US lưu=1 ; thời gian thực 7s
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+[CT] ===== BEGIN TC-SET-04
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+[CT] ===== END TC-SET-04 => Đạt | LanguageCount=0: exception=0, panel mở=True | LanguageCount=3: exception=0, panel mở=True | locales=3 ; thời gian thực 5s
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)

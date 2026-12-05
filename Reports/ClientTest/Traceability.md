@@ -63,7 +63,7 @@ Bao phủ thiết kế: **43/43** yêu cầu có ít nhất một test case.
 | R09 | TC-MAP-06=Đạt; TC-REG-E=Đạt |
 | R10 | TC-MAP-05=Đạt |
 | R11 | TC-MAP-07=Đạt; TC-MAP-08=Đạt; TC-MAP-09=Đạt; TC-MAP-10=Đạt; TC-PLAY-E2E=Không đạt |
-| R12 | TC-STATE-01=Đạt; TC-STATE-02=Đạt; TC-STATE-03=Không đạt; TC-STATE-04=Đạt; TC-STATE-05=Đạt; TC-STATE-06=Đạt; TC-STATE-07=Đạt; TC-STATE-08=Đạt; TC-STATE-09=Đạt |
+| R12 | TC-STATE-01=Đạt; TC-STATE-02=Đạt; TC-STATE-03=Đạt; TC-STATE-04=Đạt; TC-STATE-05=Đạt; TC-STATE-06=Đạt; TC-STATE-07=Đạt; TC-STATE-08=Đạt; TC-STATE-09=Đạt |
 | R13 | TC-STATE-10=Đạt; TC-STATE-11=Đạt; TC-STATE-12=Đạt |
 | R14 | TC-PLAY-L01=Không đạt; TC-PLAY-L02=Không đạt; TC-PLAY-L03=Đạt; TC-PLAY-L04=Không đạt; TC-PLAY-L05=Không đạt; TC-PLAY-L06=Không đạt; TC-PLAY-L07=Không đạt; TC-PLAY-L08=Không đạt; TC-PLAY-L09=Không đạt; TC-PLAY-L10=Không đạt; TC-PLAY-E2E=Không đạt; TC-REG-C=Đạt |
 | R15 | TC-PLAY-L01=Không đạt; TC-PLAY-L02=Không đạt; TC-PLAY-L03=Đạt; TC-PLAY-L04=Không đạt; TC-PLAY-L05=Không đạt; TC-PLAY-L06=Không đạt; TC-PLAY-L07=Không đạt; TC-PLAY-L08=Không đạt; TC-PLAY-L09=Không đạt; TC-PLAY-L10=Không đạt; TC-PLAY-E2E=Không đạt; TC-COMB-10=Đạt; TC-REG-A=Đạt |
@@ -75,23 +75,23 @@ Bao phủ thiết kế: **43/43** yêu cầu có ít nhất một test case.
 | R21 | TC-COMB-02=Đạt; TC-COMB-03=Đạt; TC-REG-D=Đạt |
 | R22 | TC-COMB-04=Đạt; TC-COMB-05=Đạt; TC-COMB-06=Đạt |
 | R23 | TC-COMB-07=Đạt; TC-COMB-08=Không test được |
-| R24 | TC-STATE-04=Đạt; TC-STATE-05=Đạt; TC-PLAY-L01=Không đạt; TC-PLAY-L02=Không đạt; TC-PLAY-L03=Đạt; TC-PLAY-L04=Không đạt; TC-PLAY-L05=Không đạt; TC-PLAY-L06=Không đạt; TC-PLAY-L07=Không đạt; TC-PLAY-L08=Không đạt; TC-PLAY-L09=Không đạt; TC-PLAY-L10=Không đạt; TC-PLAY-E2E=Không đạt; TC-COMB-14=Đạt; TC-COMB-15=Không đạt; TC-COMB-17=Đạt |
+| R24 | TC-STATE-04=Đạt; TC-STATE-05=Đạt; TC-PLAY-L01=Không đạt; TC-PLAY-L02=Không đạt; TC-PLAY-L03=Đạt; TC-PLAY-L04=Không đạt; TC-PLAY-L05=Không đạt; TC-PLAY-L06=Không đạt; TC-PLAY-L07=Không đạt; TC-PLAY-L08=Không đạt; TC-PLAY-L09=Không đạt; TC-PLAY-L10=Không đạt; TC-PLAY-E2E=Không đạt; TC-COMB-14=Đạt; TC-COMB-15=Đạt; TC-COMB-17=Đạt |
 | R25 | TC-STATE-06=Đạt; TC-STATE-07=Đạt; TC-STATE-08=Đạt; TC-STATE-09=Đạt; TC-COMB-16=Đạt |
-| R26 | TC-STATE-03=Không đạt; TC-PAUSE-01=Không đạt; TC-PAUSE-03=Không đạt |
+| R26 | TC-STATE-03=Đạt; TC-PAUSE-01=Đạt; TC-PAUSE-03=Đạt |
 | R27 | TC-PAUSE-02=Đạt |
 | R28 | TC-UPG-01=Đạt; TC-UPG-02=Đạt; TC-UPG-03=Đạt; TC-UPG-04=Đạt |
 | R29 | TC-UPG-05=Đạt |
 | R30 | TC-QUEST-01=Đạt; TC-QUEST-02=Đạt; TC-QUEST-03=Đạt; TC-QUEST-04=Đạt; TC-QUEST-06=Đạt |
-| R31 | TC-QUEST-05=Không đạt |
+| R31 | TC-QUEST-05=Đạt |
 | R32 | TC-MENU-04=Không đạt; TC-ACH-01=Không đạt; TC-ACH-02=Không test được |
-| R33 | TC-SET-01=Đạt; TC-SET-02=Đạt; TC-SET-04=Không đạt |
-| R34 | TC-SET-03=Đạt; TC-SET-04=Không đạt |
+| R33 | TC-SET-01=Đạt; TC-SET-02=Đạt; TC-SET-04=Đạt |
+| R34 | TC-SET-03=Đạt; TC-SET-04=Đạt |
 | R35 | TC-SAVE-01=Đạt; TC-SAVE-02=Đạt; TC-SAVE-03=Đạt; TC-SAVE-04=Đạt; TC-SAVE-05=Đạt |
 | R36 | TC-SAVE-06=Đạt |
 | R37 | TC-AUDIO-01=Không đạt; TC-AUDIO-02=Không đạt; TC-AUDIO-03=Không đạt; TC-AUDIO-04=Đạt; TC-AUDIO-05=Không đạt |
-| R38 | TC-DISP-01=Không đạt; TC-DISP-02=Đạt; TC-DISP-03=Không đạt; TC-DISP-04=Đạt; TC-DISP-05=Không test được; TC-REG-F=Không đạt |
+| R38 | TC-DISP-01=Không đạt; TC-DISP-02=Đạt; TC-DISP-03=Không đạt; TC-DISP-04=Đạt; TC-DISP-05=Không test được; TC-REG-F=Đạt |
 | R39 | TC-REL-01=Đạt |
 | R40 | TC-REL-02=Đạt |
-| R41 | TC-BUILD-01=Không đạt; TC-BUILD-02=Bị chặn |
+| R41 | TC-BUILD-01=Đạt; TC-BUILD-02=Đạt |
 | R42 | TC-PLAY-L01=Không đạt; TC-PLAY-L02=Không đạt; TC-PLAY-L03=Đạt; TC-PLAY-L04=Không đạt; TC-PLAY-L05=Không đạt; TC-PLAY-L06=Không đạt; TC-PLAY-L07=Không đạt; TC-PLAY-L08=Không đạt; TC-PLAY-L09=Không đạt; TC-PLAY-L10=Không đạt; TC-PERF-01=Đạt; TC-PERF-02=Đạt |
-| R43 | TC-REG-A=Đạt; TC-REG-B=Đạt; TC-REG-C=Đạt; TC-REG-D=Đạt; TC-REG-E=Đạt; TC-REG-F=Không đạt |
+| R43 | TC-REG-A=Đạt; TC-REG-B=Đạt; TC-REG-C=Đạt; TC-REG-D=Đạt; TC-REG-E=Đạt; TC-REG-F=Đạt |

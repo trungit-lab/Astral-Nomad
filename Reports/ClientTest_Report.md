@@ -4,7 +4,7 @@ Ngày chạy: 2026-12-05. Nhánh `claude/client-test-2bc71a` (đã merge `claude
 
 ## 1. Tóm tắt
 
-- **109 test case** đã chạy: **76 Đạt, 27 Không đạt, 2 Bị chặn, 4 Không test được** (70% đạt). Tài liệu: `TestPlan.md`, `Requirements.md`, `TestCases.md`/`.csv`, `Traceability.md` trong `Reports/ClientTest/`.
+- **109 test case** đã chạy: **85 Đạt, 19 Không đạt, 1 Bị chặn, 4 Không test được** (78% đạt; số liệu sau khi sửa lỗi, mục 15; lần chạy đầu: 76/27/2/4). Tài liệu: `TestPlan.md`, `Requirements.md`, `TestCases.md`/`.csv`, `Traceability.md` trong `Reports/ClientTest/`.
 - Có **13 lỗi game (BUG-01…BUG-13)** và 3 phát hiện về cân bằng/độ khó (F-01…F-03). Nghiêm trọng nhất: **không build được bản player** (BUG-01), **game không có nhạc nào** vì 5 mục âm thanh nền không gán clip (BUG-02), **thưởng khi thua cộng gấp đôi số hiển thị** (BUG-04), **Pause→Continue kẹt trạng thái Pause** (BUG-03).
 - Các sửa A–F của phiên sửa **đều giữ được trong chơi thật**: boss ra đúng 180 s (level 1–9) và 150 s (level 10), `listMaps` = 10, DataStage-1..10 nạp đúng, 5 mục cân bằng Star/boss đúng bảng, pha nổi giận kích hoạt (boss L1 xuống dưới 50% máu lúc 55,7 s sau khi vào phase boss), không còn NullReference ở `SpawnUnit`.
 - **Chơi thật bằng bot (21 lần, 10 level):** bot v2 thắng level 1–9 (16/18 lần) nhưng **thua cả 2 lần ở level 10 (Solar Eater)**; chưa lần nào đi hết chapter 1. Chi tiết mục 4.
@@ -325,3 +325,24 @@ Không có thay đổi nào ở bộ test trong lần này (cùng mã nguồn tr
 ### 14.5 Dọn dẹp lần này
 
 Các tệp Unity tự sửa đã hoàn nguyên, bộ test tạm đã xoá khỏi `Assets`, save khôi phục về bản sao lưu gốc (SHA256 `cb07be7d…`); chỉ commit `Reports/`.
+
+## 15. Kiểm tra sau 6 bản sửa (6a51caed → fe115e94) và `ba305afa`
+
+Merge `claude/workspace` vào nhánh test (cafc8a93), chạy lại các ca liên quan và 3 lần chơi tự nhiên (bot v2, ×3: L2, L5, L10, lần 6), cùng ca TC-REG-F, build Windows và chạy bản build 125 s. Kỳ vọng không đổi; bộ test không đổi. Dữ liệu: `results/regression_fixes/`, `logs/regression_fixes/`, `logs/player_2min.log`, `logs/build_windows_after_ba305afa.log`.
+
+| Lỗi | Ca chạy lại | Trước | Sau | Bằng chứng |
+|---|---|---|---|---|
+| BUG-01 (Chặn) | TC-BUILD-01, TC-BUILD-02 | Không đạt / Bị chặn | **Đạt / Đạt** | Build Windows64 "Result: Success"; ClientTest.exe chạy 125 s, log 1,7 KB không Exception/Error |
+| BUG-10 | TC-REG-F | Không đạt | **Đạt** | 0 `.meta` còn dấu xung đột, 0 TMP thiếu font, Fx_DangerZone có 1 instance |
+| BUG-05 | 3 lần chơi tự nhiên (L2, L5, L10) | 1–13 exception/lần | **0 / 0 / 0** (không còn khung `ApplySeparation`, không có MissingReferenceException nào) | `logs/regression_fixes/play_*_6.log` |
+| BUG-09 | TC-SET-04 | Không đạt | **Đạt** | LanguageCount 0 và 3: 0 exception, panel mở |
+| BUG-04 | TC-COMB-15 (TC-COMB-14 giữ Đạt) | Không đạt | **Đạt** | mass 20: cộng 1, hiển thị 1; mass 100: cộng 5, hiển thị 5 |
+| BUG-07 | TC-QUEST-05 | Không đạt | **Đạt** | sang ngày mới: tiến độ 0, cờ đã nhận được xoá |
+| BUG-03 | TC-STATE-03, TC-PAUSE-01, TC-PAUSE-03 | Không đạt | **Đạt** | 5 vòng Pause/Continue: state InGame; sau Continue timeScale = 1,2 (tốc độ riêng của game, khớp lưu ý của phiên sửa) |
+| BUG-08 | TC-STATE-09 | Đạt 1/3 lần chạy trước | **Đạt** 1 lần | Một lần đạt không chứng minh hết lỗi ngẫu nhiên; phiên sửa tự kiểm 6 lần nạp lại scene đều vào level 2 |
+
+Các ca không thay đổi trạng thái: TC-COMB-01, TC-PAUSE-02 (boss vẫn ra ở 180,3 s sau 2 lần Pause), TC-STATE-01/02/05, TC-QUEST-02/03, TC-SET-01. Ba lần chơi tự nhiên: L2 thắng (boss 180,3 s), L5 thắng (180,1 s), L10 thua (150,3 s, như cũ); số liệu chơi không bị ảnh hưởng bởi lần sửa.
+
+**Giới hạn:** (1) TC-PLAY-Lxx và TC-REG-A giữ kết quả của hai lần chạy chính thức trước khi sửa nên vẫn "Không đạt" do exception BUG-05; chưa chạy lại đủ 20 lần, chỉ 3 lần lần 6 (đều 0 exception). (2) BUG-08 gặp ngẫu nhiên, chỉ 1 lần chạy lại. (3) Thay đổi hành vi sau BUG-03: logic chỉ chạy khi state = InGame (LogicSpawnAlien, AddSatellites, TutorialLogic) nay hoạt động lại sau Pause; trong 3 lần chơi và TC-PAUSE-02 không thấy bất thường (boss vẫn ra đúng giờ), nhưng chưa có ca đo riêng.
+
+**Còn tồn đọng:** BUG-02 (nhạc), BUG-06 (nút Thành tựu ẩn), BUG-11 (`FX_bullet_Boss` material), BUG-12 (font), BUG-13 (Fx_DangerZone) — chưa sửa, đang chờ chủ dự án.

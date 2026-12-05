@@ -1,6 +1,6 @@
 {
     "id": "TC-QUEST-05",
-    "status": "Không đạt",
-    "actual": "tiến độ=0 cờ đã nhận còn=True → nhiệm vụ 'ngày' không đặt lại đầy đủ | sau sang ngày mới: AbsorbStardust=0, cờ đã nhận còn=True, nút claim tương tác=False ; thời gian thực 3s",
+    "status": "Đạt",
+    "actual": "Sang ngày mới: tiến độ về 0 và cờ đã nhận được xoá | sau sang ngày mới: AbsorbStardust=0, cờ đã nhận còn=False, nút claim tương tác=False ; thời gian thực 3s",
     "evidence": "Reports/ClientTest/TC-QUEST-05/new_day.png; Reports/ClientTest/logs/unity-playmode.log"
 }

@@ -15,3 +15,5 @@ Chỉ có **cách tìm/thao tác đối tượng** và **hai tiêu chí** đư�
 | 8 | Bot | Bot v1 → v2: bấm nút **Consume** (qua nút UI thật) khi máu dưới 55% | Bot v1 không bao giờ hồi máu nên thua trong ~1 phút ở mọi level (xem `Reports/ClientTest/history/bot_v1/`). Người chơi thật dùng nút này. Số liệu v1 giữ nguyên trong lịch sử, không bị thay thế. |
 
 Quy tắc áp dụng cho TC-PLAY-Lxx: "Đạt khi ít nhất 1/2 lần thắng **và** không exception". Kết quả cuối dùng bot v2, hai lần chạy chính thức mỗi level (lần 1 và lần 2). L1 lần 3 (bot v1, có đo nguồn sát thương) là lần chạy bổ sung, không thay thế.
+
+| 9 | TC-BUILD-01/02, TC-PLAY-Lxx (không đổi) | Sau 6 commit sửa của phiên sửa (6a51caed…fe115e94, ba305afa), các ca đã chạy lại: BUILD-01/02 từ "Không đạt/Bị chặn" thành "Đạt" vì code đã đổi (build thành công, chạy 125 s không lỗi); SET-04, COMB-15, QUEST-05, STATE-03, PAUSE-01, PAUSE-03 thành "Đạt". | Kỳ vọng **không đổi**; chỉ kết quả của game đổi sau khi sửa lỗi. TC-PLAY-Lxx giữ nguyên kết quả của hai lần chạy chính thức trước khi sửa (exception BUG-05); các lần chạy sau sửa nằm ở `results/regression_fixes/`. Kết quả cũ giữ trong mục 3.1/14 của báo cáo và lịch sử git. |

@@ -1,0 +1,5 @@
+[CT] ===== BEGIN TC-SET-04
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)
+[CT] ===== END TC-SET-04 => Đạt | LanguageCount=0: exception=0, panel mở=True | LanguageCount=3: exception=0, panel mở=True | locales=3 ; thời gian thực 7s
+UnityEngine.TestTools.EnumerableTestMethodCommand/<ExecuteEnumerableAndRecordExceptions>d__4:MoveNext () (at D:/Unity/UIOracleIsolation/2026-10-10-A01/OfflinePackages/com.unity.test-framework@0b7a23ab2e1d/UnityEngine.TestRunner/NUnitExtensions/Commands/EnumerableTestMethodCommand.cs:79)

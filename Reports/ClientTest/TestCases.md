@@ -12,22 +12,22 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Tutorial (TUT) | 2 | 1 | 0 | 1 | 0 | 0 |
 | Menu chính (MENU) | 7 | 5 | 2 | 0 | 0 | 0 |
 | Chọn chapter / level (MAP) | 10 | 10 | 0 | 0 | 0 | 0 |
-| Chuyển trạng thái (STATE) | 12 | 11 | 1 | 0 | 0 | 0 |
+| Chuyển trạng thái (STATE) | 12 | 12 | 0 | 0 | 0 | 0 |
 | Chơi chapter 1 (bot) (PLAY) | 11 | 1 | 10 | 0 | 0 | 0 |
-| Trong trận (COMB) | 17 | 14 | 1 | 0 | 2 | 0 |
-| Tạm dừng / Tiếp tục (PAUSE) | 3 | 1 | 2 | 0 | 0 | 0 |
+| Trong trận (COMB) | 17 | 15 | 0 | 0 | 2 | 0 |
+| Tạm dừng / Tiếp tục (PAUSE) | 3 | 3 | 0 | 0 | 0 | 0 |
 | Nâng cấp vĩnh viễn (UPG) | 5 | 5 | 0 | 0 | 0 | 0 |
-| Nhiệm vụ (QUEST) | 6 | 5 | 1 | 0 | 0 | 0 |
+| Nhiệm vụ (QUEST) | 6 | 6 | 0 | 0 | 0 | 0 |
 | Thành tựu (ACH) | 2 | 0 | 1 | 0 | 1 | 0 |
-| Cài đặt (SET) | 4 | 3 | 1 | 0 | 0 | 0 |
+| Cài đặt (SET) | 4 | 4 | 0 | 0 | 0 | 0 |
 | Lưu / Tải (SAVE) | 6 | 6 | 0 | 0 | 0 | 0 |
 | Âm thanh (AUDIO) | 5 | 1 | 4 | 0 | 0 | 0 |
 | Hiển thị (DISP) | 5 | 2 | 2 | 0 | 1 | 0 |
 | Bản phát hành (REL) | 2 | 2 | 0 | 0 | 0 | 0 |
-| Build Windows (BUILD) | 2 | 0 | 1 | 1 | 0 | 0 |
+| Build Windows (BUILD) | 2 | 2 | 0 | 0 | 0 | 0 |
 | Hiệu năng (PERF) | 2 | 2 | 0 | 0 | 0 | 0 |
-| Hồi quy A–F (REG) | 6 | 5 | 1 | 0 | 0 | 0 |
-| **Tổng** | **109** | **76** | **27** | **2** | **4** | **0** |
+| Hồi quy A–F (REG) | 6 | 6 | 0 | 0 | 0 | 0 |
+| **Tổng** | **109** | **85** | **19** | **1** | **4** | **0** |
 
 ## Khởi động (BOOT)
 
@@ -386,7 +386,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | level 1 |
 | Các bước | 1) Play → level 1. 2) Đọc state, player.active, StageSystem.isGameRunning. |
 | Kết quả mong đợi | state = InGame; Player active; isGameRunning = true; InGamePanel hiện. |
-| Kết quả thực tế | InGame, Player active, isGameRunning, InGamePanel hiện \| thời gian thực 2s |
+| Kết quả thực tế | InGame, Player active, isGameRunning, InGamePanel hiện \| thời gian thực 4s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/TC-STATE-01/ingame.png; Reports/ClientTest/logs/unity-playmode.log |
@@ -402,7 +402,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | — |
 | Các bước | 1) Bấm nút Setting trong InGamePanel. 2) Đọc state, timeScale, gameTimer sau 1 s thực. |
 | Kết quả mong đợi | state = Pause; timeScale = 0; gameTimer đứng yên. |
-| Kết quả thực tế | Pause: state=Pause, timeScale=0, gameTimer đứng yên (2,44) \| thời gian thực 6s |
+| Kết quả thực tế | Pause: state=Pause, timeScale=0, gameTimer đứng yên (2,42) \| thời gian thực 6s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/TC-STATE-02/paused.png; Reports/ClientTest/logs/unity-playmode.log |
@@ -418,8 +418,8 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | — |
 | Các bước | 1) Bấm Continue. 2) Chờ 1 s thực. 3) Đọc state, timeScale, gameTimer. |
 | Kết quả mong đợi | state = InGame; timeScale > 0; gameTimer tăng. |
-| Kết quả thực tế | Sau Continue: state=Pause (mong đợi InGame), timeScale=1,2, gameTimer tăng \| state=Pause timeScale=1,2 gameTimer 3,08→4,30 player.canControl=True ; thời gian thực 7s |
-| Trạng thái | **Không đạt** |
+| Kết quả thực tế | Continue: state=InGame, timeScale>0, gameTimer tăng \| state=InGame timeScale=1,2 gameTimer 3,04→4,24 player.canControl=True ; thời gian thực 7s |
+| Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/TC-STATE-03/continued.png; Reports/ClientTest/logs/unity-playmode.log |
 
@@ -450,7 +450,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | GameOver |
 | Các bước | 1) Người chơi chết (TakeDamage đúng bằng HP). 2) Đọc LosePanel, state. |
 | Kết quả mong đợi | state = GameOver; LosePanel hiển thị; InGamePanel ẩn. |
-| Kết quả thực tế | GameOver, LosePanel hiện, InGamePanel ẩn \| thời gian thực 6s |
+| Kết quả thực tế | GameOver, LosePanel hiện, InGamePanel ẩn \| thời gian thực 5s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/TC-STATE-05/lose.png; Reports/ClientTest/logs/unity-playmode.log |
@@ -758,7 +758,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | 20 giây đầu |
 | Các bước | 1) Bot di chuyển tới stardust gần nhất 20 s. 2) So Δ(CollectStardust), Δ(quest AbsorbStardust), Δ(mass). |
 | Kết quả mong đợi | Ba đại lượng bằng nhau (MassGainAmplification = 0): mỗi mảnh đếm đúng một lần. |
-| Kết quả thực tế | Nhặt 59 mảnh: Δquest=Δmass=59 (bộ đếm stage bị đặt lại khi sang phase, Δstage=10) \| Δquest=59 Δstage=10 Δmass=59 MassGainAmp=0 phase=1 ; exception trong ca: 1 (đầu tiên: MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.<br>Your script should either check if it is ) ; thời gian thực 21s |
+| Kết quả thực tế | Nhặt 134 mảnh: Δquest=Δmass=134 (bộ đếm stage bị đặt lại khi sang phase, Δstage=13) \| Δquest=134 Δstage=13 Δmass=134 MassGainAmp=0 phase=2 ; thời gian thực 26s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/TC-COMB-01/after.png; Reports/ClientTest/logs/unity-playmode.log |
@@ -966,7 +966,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | mass 9, 10, 11 |
 | Các bước | 1) Đặt mass → Win. 2) So tiền trước/sau và số hiển thị. |
 | Kết quả mong đợi | Thưởng = ⌊mass/10⌋ cộng đúng một lần; số hiển thị khớp. |
-| Kết quả thực tế | mass 9: cộng 0, hiển thị 0, mong đợi 0 \| mass 10: cộng 1, hiển thị 1, mong đợi 1 \| mass 11: cộng 1, hiển thị 1, mong đợi 1 \| mass 100: cộng 10, hiển thị 10, mong đợi 10 \| thời gian thực 21s |
+| Kết quả thực tế | mass 9: cộng 0, hiển thị 0, mong đợi 0 \| mass 10: cộng 1, hiển thị 1, mong đợi 1 \| mass 11: cộng 1, hiển thị 1, mong đợi 1 \| mass 100: cộng 10, hiển thị 10, mong đợi 10 \| thời gian thực 23s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/TC-COMB-14/win_reward.png; Reports/ClientTest/logs/unity-playmode.log |
@@ -982,8 +982,8 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | mass 19, 20, 100 |
 | Các bước | 1) Đặt mass → người chơi chết. 2) So tiền trước/sau và số hiển thị. |
 | Kết quả mong đợi | Thưởng = ⌊mass/20⌋ cộng một lần; số hiển thị khớp tiền thực nhận. |
-| Kết quả thực tế | mass 19: cộng 0, hiển thị 0, mong đợi 0 \| mass 20: cộng 2, hiển thị 1, mong đợi 1 \| mass 100: cộng 10, hiển thị 5, mong đợi 5 \| thời gian thực 16s |
-| Trạng thái | **Không đạt** |
+| Kết quả thực tế | mass 19: cộng 0, hiển thị 0, mong đợi 0 \| mass 20: cộng 1, hiển thị 1, mong đợi 1 \| mass 100: cộng 5, hiển thị 5, mong đợi 5 \| thời gian thực 18s |
+| Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/TC-COMB-15/lose_reward.png; Reports/ClientTest/logs/unity-playmode.log |
 
@@ -998,7 +998,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | — |
 | Các bước | 1) Chờ 2 s. 2) Đọc localScale và nút; bấm Replay/Map qua EventSystem. |
 | Kết quả mong đợi | Nút có localScale ≠ 0, nhìn thấy; bấm được. |
-| Kết quả thực tế | Nút Replay/Map hiện (scale 1/1) \| scale replay=1 map=1 exceptions=0 ; thời gian thực 5s |
+| Kết quả thực tế | Nút Replay/Map hiện (scale 1/1) \| scale replay=1 map=1 exceptions=0 ; thời gian thực 6s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/TC-COMB-16/lose_buttons.png; Reports/ClientTest/logs/unity-playmode.log |
@@ -1032,8 +1032,8 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | 5 vòng |
 | Các bước | 1) Mỗi vòng: Pause (1 s thực) rồi Continue (1 s thực). 2) Đọc gameTimer, timeScale, state. |
 | Kết quả mong đợi | Pause: gameTimer đứng; Continue: gameTimer tăng; timeScale ≥ 1; state InGame. |
-| Kết quả thực tế | đồng hồ đúng; gameCurrentState kẹt ở Pause sau Continue (Pause); timeScale ≥ 1 \| #1 frozen=True advance=True state=Pause timeScale=1,2 ; #2 frozen=True advance=True state=Pause timeScale=1,2 ; #3 frozen=True advance=True state=Pause timeScale=1,2 ; #4 frozen=True advance=True state=Pause timeScale=1,2 ; #5 frozen=True advance=True state=Pause timeScale=1,2 ; thời gian thực 22s |
-| Trạng thái | **Không đạt** |
+| Kết quả thực tế | 5 vòng Pause/Continue: đồng hồ dừng/chạy đúng, state InGame, timeScale ≥ 1 \| #1 frozen=True advance=True state=InGame timeScale=3 ; #2 frozen=True advance=True state=InGame timeScale=3 ; #3 frozen=True advance=True state=InGame timeScale=3 ; #4 frozen=True advance=True state=InGame timeScale=3 ; #5 frozen=True advance=True state=InGame timeScale=3 ; thời gian thực 23s |
+| Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/TC-PAUSE-01/after_cycles.png; Reports/ClientTest/logs/unity-playmode.log |
 
@@ -1048,7 +1048,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | Pause ở ~60 s và ~120 s |
 | Các bước | 1) Chơi, Pause/Continue 2 lần. 2) Đo gameTimer lúc boss xuất hiện. |
 | Kết quả mong đợi | Boss ra ở gameTimer ≈ 180 s (±3 s) dù đã Pause. |
-| Kết quả thực tế | Sau 2 lần Pause/Continue boss ra ở gameTimer 180,0 s \| pause 2 lần; thua=False; bossAt=180,0; gameTimer=180,0 ; exception trong ca: 2 (đầu tiên: MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.<br>Your script should either check if it is ) ; thời gian thực 127s |
+| Kết quả thực tế | Sau 2 lần Pause/Continue boss ra ở gameTimer 180,3 s \| pause 2 lần; thua=False; bossAt=180,3; gameTimer=180,3 ; thời gian thực 68s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/logs/unity-playmode.log |
@@ -1064,8 +1064,8 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | — |
 | Các bước | 1) Pause → Continue. 2) Đọc gameCurrentState; kiểm tra các nơi phụ thuộc state. |
 | Kết quả mong đợi | gameCurrentState = InGame (lỗi 'kẹt Pause' của Codex không còn). |
-| Kết quả thực tế | gameCurrentState = Pause sau Continue (mong đợi InGame): lỗi 'kẹt Pause' còn tồn tại ở mức trạng thái; timeScale=1,2, gameTimer vẫn chạy \| canControl=True isGameRunning=True timeScale=1,2 ; exception trong ca: 1 (đầu tiên: MissingReferenceException: The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.<br>Your script should either check i) ; thời gian thực 6s |
-| Trạng thái | **Không đạt** |
+| Kết quả thực tế | gameCurrentState = InGame sau Continue \| canControl=True isGameRunning=True timeScale=1,2 ; thời gian thực 6s |
+| Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/logs/unity-playmode.log |
 
@@ -1082,7 +1082,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | — |
 | Các bước | 1) Mở UpgradePanel. 2) Đếm UpgradeCard và so với 9 asset UpgradeInfo. |
 | Kết quả mong đợi | Đủ 9 thẻ, mỗi thẻ có tiêu đề/giá. |
-| Kết quả thực tế | 9 thẻ, 9 loại khác nhau \| thời gian thực 3s |
+| Kết quả thực tế | 9 thẻ, 9 loại khác nhau \| thời gian thực 4s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/TC-UPG-01/upgrade_panel.png; Reports/ClientTest/logs/unity-playmode.log |
@@ -1164,7 +1164,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | — |
 | Các bước | 1) Mở QuestPanel. 2) Đếm mục. |
 | Kết quả mong đợi | 6 nhiệm vụ và 1 nhiệm vụ lớn. |
-| Kết quả thực tế | 6 nhiệm vụ + QuestAll (cấu hình 7 mục) \| thời gian thực 3s |
+| Kết quả thực tế | 6 nhiệm vụ + QuestAll (cấu hình 7 mục) \| thời gian thực 4s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/TC-QUEST-01/quests.png; Reports/ClientTest/logs/unity-playmode.log |
@@ -1180,7 +1180,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | — |
 | Các bước | 1) Chơi 20 s. 2) Đọc quest AbsorbStardust trước/sau. |
 | Kết quả mong đợi | Bộ đếm tăng bằng số mảnh nhặt. |
-| Kết quả thực tế | AbsorbStardust tăng 76 sau 20 s chơi \| thời gian thực 22s |
+| Kết quả thực tế | AbsorbStardust tăng 101 sau 20 s chơi \| thời gian thực 22s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/logs/unity-playmode.log |
@@ -1196,7 +1196,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | 4 tổ hợp |
 | Các bước | 1) Đặt tiến độ và cờ đã nhận theo từng tổ hợp. 2) Mở QuestPanel. 3) Bấm Claim (qua EventSystem). 4) So tiền. |
 | Kết quả mong đợi | Chỉ (xong, chưa nhận) nhận được 1000; 3 tổ hợp còn lại không đổi tiền. |
-| Kết quả thực tế | xong=False đã nhận=False: nút không bấm được, tiền +0 (mong đợi +0) \| xong=False đã nhận=True: nút không bấm được, tiền +0 (mong đợi +0) \| xong=True đã nhận=False: nút bấm được, tiền +1000 (mong đợi +1000) \| xong=True đã nhận=True: nút không bấm được, tiền +0 (mong đợi +0) \| exception trong ca: 1 (đầu tiên: MissingReferenceException: The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.<br>Your script should either check i) ; thời gian thực 13s |
+| Kết quả thực tế | xong=False đã nhận=False: nút không bấm được, tiền +0 (mong đợi +0) \| xong=False đã nhận=True: nút không bấm được, tiền +0 (mong đợi +0) \| xong=True đã nhận=False: nút bấm được, tiền +1000 (mong đợi +1000) \| xong=True đã nhận=True: nút không bấm được, tiền +0 (mong đợi +0) \| thời gian thực 13s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/logs/unity-playmode.log |
@@ -1228,8 +1228,8 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | Hôm qua / hôm nay |
 | Các bước | 1) Đặt tiến độ, loginDay = hôm qua. 2) Nạp lại. 3) Đọc tiến độ, cờ đã nhận. |
 | Kết quả mong đợi | Nhiệm vụ ngày về 0 và có thể nhận lại; ghi nhận hành vi thực tế. |
-| Kết quả thực tế | tiến độ=0 cờ đã nhận còn=True → nhiệm vụ 'ngày' không đặt lại đầy đủ \| sau sang ngày mới: AbsorbStardust=0, cờ đã nhận còn=True, nút claim tương tác=False ; thời gian thực 3s |
-| Trạng thái | **Không đạt** |
+| Kết quả thực tế | Sang ngày mới: tiến độ về 0 và cờ đã nhận được xoá \| sau sang ngày mới: AbsorbStardust=0, cờ đã nhận còn=False, nút claim tương tác=False ; thời gian thực 3s |
+| Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/TC-QUEST-05/new_day.png; Reports/ClientTest/logs/unity-playmode.log |
 
@@ -1296,7 +1296,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | Music on→off→on |
 | Các bước | 1) Bấm nút Music. 2) Đọc MusicEnabled, mixer 'Music'. 3) Nạp lại scene, đọc lại. |
 | Kết quả mong đợi | Tắt: mixer -80 dB và PlayerPrefs musicOn=0; giữ nguyên sau nạp lại. |
-| Kết quả thực tế | Tắt nhạc: -80 dB, lưu qua reload, bật lại về -3,1 dB \| dB: bật=-3,1 tắt=-80,0 sau reload=-80,0 bật lại=-3,1 ; thời gian thực 7s |
+| Kết quả thực tế | Tắt nhạc: -80 dB, lưu qua reload, bật lại về -3,1 dB \| dB: bật=-3,1 tắt=-80,0 sau reload=-80,0 bật lại=-3,1 ; thời gian thực 8s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/TC-SET-01/setting.png; Reports/ClientTest/logs/unity-playmode.log |
@@ -1344,8 +1344,8 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | LanguageCount = 0 và 3 (biên danh sách) |
 | Các bước | 1) Đặt LanguageCount rồi nạp Main/SettingPanel. |
 | Kết quả mong đợi | Không exception, dùng Locale hợp lệ. (Ghi nhận nếu IndexOutOfRange.) |
-| Kết quả thực tế | LanguageCount=0: exception=0, panel mở=True \| LanguageCount=3: exception=1 (ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than th), panel mở=True \| locales=3 ; exception trong ca: 1 (đầu tiên: ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.<br>Parameter name: index \| System.Collections.) ; thời gian thực 5s |
-| Trạng thái | **Không đạt** |
+| Kết quả thực tế | LanguageCount=0: exception=0, panel mở=True \| LanguageCount=3: exception=0, panel mở=True \| locales=3 ; thời gian thực 5s |
+| Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/logs/unity-playmode.log |
 
@@ -1378,7 +1378,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | — |
 | Các bước | 1) Đặt tiền và nâng cấp qua UI. 2) Nạp lại. 3) Đọc. |
 | Kết quả mong đợi | Giá trị còn nguyên. |
-| Kết quả thực tế | Sau reload: tiền 4950, Speed Lv2, giá trị chỉ số 105 \| thời gian thực 5s |
+| Kết quả thực tế | Sau reload: tiền 4950, Speed Lv2, giá trị chỉ số 105 \| thời gian thực 6s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/logs/unity-playmode.log |
@@ -1394,7 +1394,7 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | — |
 | Các bước | 1) Nạp lại. 2) Đọc questSavedData. |
 | Kết quả mong đợi | Tiến độ và danh sách đã nhận còn nguyên. |
-| Kết quả thực tế | Tiến độ 107 lưu qua reload; nhận thưởng rồi reload vẫn là đã nhận \| thời gian thực 8s |
+| Kết quả thực tế | Tiến độ 107 lưu qua reload; nhận thưởng rồi reload vẫn là đã nhận \| thời gian thực 9s |
 | Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/logs/unity-playmode.log |
@@ -1658,10 +1658,10 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | -buildWindows64Player |
 | Các bước | 1) Chạy Unity batchmode build. |
 | Kết quả mong đợi | Build thành công, có file .exe. |
-| Kết quả thực tế | Build Windows64 thất bại (exit 3, BuildResult=Failed): CS0234 `using UnityEditor.U2D.Aseprite;` ở Assets/Script/GameManager.cs:5 và Assets/Script/UI/LosePanel.cs:6 — namespace chỉ có trong Editor nên mọi bản build player đều hỏng. Không sửa game theo yêu cầu của brief. |
-| Trạng thái | **Không đạt** |
+| Kết quả thực tế | Lần chạy đầu (trước ba305afa) Build Windows64 thất bại: CS0234 `using UnityEditor.U2D.Aseprite;` ở GameManager.cs:5 và LosePanel.cs:6 (xem BUG-01). Sau khi merge ba305afa (bỏ using), BuildPipeline.BuildPlayer Windows64 trả "Build Finished, Result: Success" (exit 0), có ClientTest.exe. |
+| Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
-| Bằng chứng | Reports/ClientTest/logs/build_windows.log |
+| Bằng chứng | Reports/ClientTest/logs/build_windows_after_ba305afa.log; Reports/ClientTest/logs/build_windows.log (lần thất bại) |
 
 ### TC-BUILD-02 — Chạy bản build 2 phút không crash
 
@@ -1674,10 +1674,10 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | -logFile |
 | Các bước | 1) Chạy .exe 120 s. 2) Đọc log. |
 | Kết quả mong đợi | Không crash; log không có exception ở menu. |
-| Kết quả thực tế | Không có file .exe vì TC-BUILD-01 thất bại, nên không chạy được 2 phút trên bản build. Các ca khác chạy trong Editor (PlayMode). |
-| Trạng thái | **Bị chặn** |
+| Kết quả thực tế | Chạy ClientTest.exe (800x450, cửa sổ) 125 s: tiến trình vẫn sống, log player 1,7 KB không có Exception/Error. Lần chạy đầu là Bị chặn vì build hỏng (BUG-01). |
+| Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
-| Bằng chứng | Reports/ClientTest/logs/build_windows.log |
+| Bằng chứng | Reports/ClientTest/logs/player_2min.log |
 
 ## Hiệu năng (PERF)
 
@@ -1806,8 +1806,8 @@ Trạng thái hợp lệ: Đạt / Không đạt / Bị chặn / Không test đ�
 | Dữ liệu test | Assets/**/*.meta |
 | Các bước | 1) Quét '<<<<<<<' trong .meta. 2) Kiểm tra Fx_DangerZone nạp được. 3) Xem TC-DISP-01. |
 | Kết quả mong đợi | Không còn .meta xung đột; font hợp lệ. |
-| Kết quả thực tế | meta xung đột: Assets\Sprites\Remake\Ingame\Consume2.png.meta; Fx_DangerZone=1; TMP null=0 \| Fx_DangerZone instance trong scene=1; TMP font null=0 ; thời gian thực 2s |
-| Trạng thái | **Không đạt** |
+| Kết quả thực tế | 0 .meta còn dấu xung đột; Fx_DangerZone có 1 instance; 0 TMP thiếu font \| Fx_DangerZone instance trong scene=1; TMP font null=0 ; thời gian thực 18s |
+| Trạng thái | **Đạt** |
 | Tự động/Thủ công | Tự động |
 | Bằng chứng | Reports/ClientTest/logs/unity-playmode.log |
 
@@ -1828,3 +1828,5 @@ Chỉ có **cách tìm/thao tác đối tượng** và **hai tiêu chí** đư�
 | 8 | Bot | Bot v1 → v2: bấm nút **Consume** (qua nút UI thật) khi máu dưới 55% | Bot v1 không bao giờ hồi máu nên thua trong ~1 phút ở mọi level (xem `Reports/ClientTest/history/bot_v1/`). Người chơi thật dùng nút này. Số liệu v1 giữ nguyên trong lịch sử, không bị thay thế. |
 
 Quy tắc áp dụng cho TC-PLAY-Lxx: "Đạt khi ít nhất 1/2 lần thắng **và** không exception". Kết quả cuối dùng bot v2, hai lần chạy chính thức mỗi level (lần 1 và lần 2). L1 lần 3 (bot v1, có đo nguồn sát thương) là lần chạy bổ sung, không thay thế.
+
+| 9 | TC-BUILD-01/02, TC-PLAY-Lxx (không đổi) | Sau 6 commit sửa của phiên sửa (6a51caed…fe115e94, ba305afa), các ca đã chạy lại: BUILD-01/02 từ "Không đạt/Bị chặn" thành "Đạt" vì code đã đổi (build thành công, chạy 125 s không lỗi); SET-04, COMB-15, QUEST-05, STATE-03, PAUSE-01, PAUSE-03 thành "Đạt". | Kỳ vọng **không đổi**; chỉ kết quả của game đổi sau khi sửa lỗi. TC-PLAY-Lxx giữ nguyên kết quả của hai lần chạy chính thức trước khi sửa (exception BUG-05); các lần chạy sau sửa nằm ở `results/regression_fixes/`. Kết quả cũ giữ trong mục 3.1/14 của báo cáo và lịch sử git. |
