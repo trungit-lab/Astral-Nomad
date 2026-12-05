@@ -47,6 +47,9 @@ public class QuestSystem : SingletonMono< QuestSystem>
             if (questDataEntity.questType.IsDailyQuest() == false)
                 continue;
 
+            // A new day also makes the daily quest claimable again.
+            _questSavedData.lstClaimedQuestIds.RemoveAll(id => id == questDataEntity.questId);
+
             foreach (var r in questDataEntity.requirements)
             {
                 // Reset daily quest 
