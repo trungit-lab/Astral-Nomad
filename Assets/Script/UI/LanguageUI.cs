@@ -34,6 +34,13 @@ public class LanguageUI : MonoBehaviour
     
     private void SetLanguage(int languageIndex)
     {
+        // A damaged save can hold an index with no locale; fall back to the default (1).
+        int count = LocalizationSettings.AvailableLocales.Locales.Count;
+        if (languageIndex < 0 || languageIndex >= count)
+            languageIndex = count > 1 ? 1 : 0;
+        if (languageIndex >= count)
+            return;
+
         LocalizationSettings.SelectedLocale = LocalizationSettings.AvailableLocales.Locales[languageIndex];
 
         SaveManager.Instance.save.LanguageCount = languageIndex;

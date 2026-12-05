@@ -28,7 +28,7 @@ public class SettingPanel : Panel
     {
         base.Start();
 
-        int savedLanguageIndex = SaveManager.Instance.save.LanguageCount;
+        int savedLanguageIndex = ValidLanguageIndex(SaveManager.Instance.save.LanguageCount);
         SetLanguage(savedLanguageIndex);
         SetupLanguageUI(savedLanguageIndex);
 
@@ -98,8 +98,21 @@ public class SettingPanel : Panel
         }
     }
 
+    // A damaged save can hold an index with no locale; fall back to the default (1).
+    private static int ValidLanguageIndex(int languageIndex)
+    {
+        int count = LocalizationSettings.AvailableLocales.Locales.Count;
+        if (languageIndex >= 0 && languageIndex < count)
+            return languageIndex;
+        return count > 1 ? 1 : 0;
+    }
+
     private void SetLanguage(int languageIndex)
     {
+        languageIndex = ValidLanguageIndex(languageIndex);
+        if (languageIndex >= LocalizationSettings.AvailableLocales.Locales.Count)
+            return;
+
         LocalizationSettings.SelectedLocale = LocalizationSettings.AvailableLocales.Locales[languageIndex];
 
         SaveManager.Instance.save.LanguageCount = languageIndex;
