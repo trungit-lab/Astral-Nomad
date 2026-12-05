@@ -141,7 +141,8 @@ public abstract class BaseEnemy : MonoBehaviour
         float maxOverlap = 0f;
         foreach (var neighbor in _separationNeighbors)
         {
-            if (!neighbor.TryGetSeparationBody(out var neighborCenter, out var neighborRadius))
+            // A cached neighbour may have been destroyed since the last refresh.
+            if (!neighbor || !neighbor.TryGetSeparationBody(out var neighborCenter, out var neighborRadius))
                 continue;
 
             Vector2 offset = center - neighborCenter;
@@ -182,7 +183,7 @@ public abstract class BaseEnemy : MonoBehaviour
         _separationNeighbors.Clear();
         foreach (var enemy in ActiveEnemies)
         {
-            if (enemy == this || !enemy.TryGetSeparationBody(out var neighborCenter, out var neighborRadius))
+            if (!enemy || enemy == this || !enemy.TryGetSeparationBody(out var neighborCenter, out var neighborRadius))
                 continue;
 
             float searchDistance = radius + neighborRadius + SeparationPadding + NeighborSearchPadding;
@@ -195,7 +196,7 @@ public abstract class BaseEnemy : MonoBehaviour
     {
         center = Vector2.zero;
         radius = 0f;
-        if (!_participateInSeparation || !isActiveAndEnabled || _character.isDead)
+        if (!_participateInSeparation || !isActiveAndEnabled || !_character || _character.isDead)
             return false;
 
         var collider = _character.circleCollider2D;
