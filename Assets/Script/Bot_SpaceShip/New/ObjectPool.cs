@@ -76,6 +76,9 @@ public class ObjectPool : MonoBehaviour
         if (false == poolDictionary.TryGetValue(type, out List<Character> lstObjectPool))
             return null;
 
+        // Pooled characters can be destroyed elsewhere (e.g. by bullets); drop them so they are never touched again.
+        lstObjectPool.RemoveAll(c => !c);
+
         Character character = lstObjectPool.Find(c => !c.gameObject.activeSelf);
 
         if (!character)
@@ -90,6 +93,8 @@ public class ObjectPool : MonoBehaviour
                 var tr = transform;
 
                 character = Instantiate(prefab, tr);
+                // Keep the spare instances inactive; only the returned one is activated below.
+                character.gameObject.SetActive(false);
                 lstObjectPool.Add(character);
             }
 
@@ -152,6 +157,9 @@ public class ObjectPool : MonoBehaviour
         {
             if (kvp.Key != type)
             {
+                // Skip characters that were destroyed outside the pool, otherwise the boss spawn aborts here.
+                kvp.Value.RemoveAll(c => !c);
+
                 foreach (Character character in kvp.Value)
                 {
 
@@ -168,6 +176,8 @@ public class ObjectPool : MonoBehaviour
     {
         foreach (var kvp in poolDictionary)
         {
+            kvp.Value.RemoveAll(c => !c);
+
             foreach (Character character in kvp.Value)
             {
                 character.gameObject.SetActive(true);
