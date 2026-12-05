@@ -2,7 +2,6 @@ using NQTrung;
 using Solar;
 using System;
 using System.Collections;
-using UnityEditor.U2D.Aseprite;
 using UnityEngine;
 using UnityEngine.Serialization;
 
