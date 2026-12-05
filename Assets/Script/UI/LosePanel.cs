@@ -159,8 +159,8 @@ public class LosePanel : Panel
         //}
 
 
-        SaveManager.Instance.save.ownedDarkMatter += finalDisplayReward;
-        SaveManager.Instance.Save();
+        // The reward is credited once, by CollectedResourcesManager.SaveCollectedCurrency(false)
+        // (TotalMass / 20, the number shown here). Adding it here as well paid it twice.
     }
 
     private void OnReplay()

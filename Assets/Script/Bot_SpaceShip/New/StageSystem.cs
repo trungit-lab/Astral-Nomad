@@ -48,12 +48,25 @@ public class StageSystem : FastSingleton<StageSystem>
 
     private void Start()
     {
-        tutorialStageData.stageSystem = instance;
-        tutorialStageData.player = player;
-        _tutorialStageSystem = new TutorialStageSystem(tutorialStageData);
+        // GameManager.Start may already have called StartGame (Next / Replay reload).
+        if (_tutorialStageSystem != null)
+            return;
+
+        EnsureTutorialStageSystem();
 
         var gameStage = _tutorialStageSystem.IsCompleted ? GameStageTypes.Normal : GameStageTypes.Tutorial;
         InitGame(gameStage, GetTutorialStageIndex());
+    }
+
+    // Unity does not order Start() between objects, so StartGame can run before Start.
+    private void EnsureTutorialStageSystem()
+    {
+        if (_tutorialStageSystem != null)
+            return;
+
+        tutorialStageData.stageSystem = instance;
+        tutorialStageData.player = player;
+        _tutorialStageSystem = new TutorialStageSystem(tutorialStageData);
     }
 
     private int GetTutorialStageIndex()
@@ -224,6 +237,7 @@ public class StageSystem : FastSingleton<StageSystem>
 
     public void StartGame()
     {
+        EnsureTutorialStageSystem();
         var gameStage = _tutorialStageSystem.IsCompleted ? GameStageTypes.Normal : GameStageTypes.Tutorial;
         InitGame(gameStage, GetTutorialStageIndex());
         gameTimer = 0f;

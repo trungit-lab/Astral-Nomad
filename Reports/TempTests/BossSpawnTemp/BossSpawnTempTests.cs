@@ -186,6 +186,143 @@ public class BossSpawnTempTests
         File.WriteAllLines(Path.Combine(dir, "bossprobe_all_levels.txt"), loaded);
     }
 
+    // ---- Client-test bug fixes (BUG-03/04/07/08/09) ----
+
+    IEnumerator LoadMain(bool inGame, int level)
+    {
+        var gameData = T("GameData");
+        Set(gameData, "InGame", inGame);
+        Set(gameData, "selectedLvIndex", level);
+        Set(gameData, "selectedMapIndex", 0);
+        SceneManager.LoadScene("Main", LoadSceneMode.Single);
+        for (int i = 0; i < 30; i++) yield return null;
+    }
+
+    void WriteFixLog(string name)
+    {
+        var dir = Path.Combine(Application.dataPath, "../Reports/Logs");
+        Directory.CreateDirectory(dir);
+        File.WriteAllLines(Path.Combine(dir, name), _log.Concat(new[] { "--- exceptions ---" }).Concat(_exceptions.Distinct()));
+    }
+
+    // BUG-08: Next / Replay reload the scene with GameData.InGame = true.
+    [UnityTest, Timeout(300000)]
+    public IEnumerator Fix_Bug08_ReloadIntoLevel_StartsWithoutException()
+    {
+        LogAssert.ignoreFailingMessages = true;
+        yield return LoadMain(false, 0);
+        for (int round = 0; round < 6; round++)
+        {
+            _exceptions.Clear();
+            yield return LoadMain(true, 1);
+            var stage = Get(T("StageSystem"), "instance");
+            var gm = Get(T("GameManager"), "instance");
+            var data = Get(stage, "stageData") as UnityEngine.Object;
+            Note($"round {round}: running={Get(T("StageSystem"), "isGameRunning")} state={Get(gm, "gameCurrentState")} stage={(data ? data.name : "null")} tutorialSystem={(Get(stage, "_tutorialStageSystem") != null)} exceptions={_exceptions.Count}");
+            var nre = _exceptions.Where(e => e.Contains("NullReferenceException")).ToList();
+            WriteFixLog("fixcheck_bug08.txt");
+            Assert.IsEmpty(nre, string.Join("\n", nre));
+            Assert.IsTrue((bool)Get(T("StageSystem"), "isGameRunning"), "isGameRunning");
+            Assert.AreEqual("InGame", Get(gm, "gameCurrentState").ToString());
+            Assert.AreEqual("DataStage-2", data.name);
+        }
+
+        // The failing order, forced: StartGame before StageSystem.Start has built the tutorial system.
+        yield return LoadMain(false, 0);
+        _exceptions.Clear();
+        var st = Get(T("StageSystem"), "instance");
+        Set(st, "_tutorialStageSystem", null);
+        Call(Get(T("GameManager"), "instance"), "StartGame");
+        yield return null;
+        Note($"forced order: running={Get(T("StageSystem"), "isGameRunning")} tutorialSystem={(Get(st, "_tutorialStageSystem") != null)} exceptions={_exceptions.Count}");
+        WriteFixLog("fixcheck_bug08.txt");
+        Assert.IsTrue((bool)Get(T("StageSystem"), "isGameRunning"), "isGameRunning (forced order)");
+        Assert.IsEmpty(_exceptions.Where(e => e.Contains("NullReferenceException")).ToList());
+    }
+
+    // BUG-03 + BUG-09 + BUG-04 in one match.
+    [UnityTest, Timeout(300000)]
+    public IEnumerator Fix_Bug03_09_04_PauseLanguageLoseReward()
+    {
+        LogAssert.ignoreFailingMessages = true;
+        yield return LoadMain(true, 0);
+        var gm = Get(T("GameManager"), "instance");
+        var hud = Get(T("HUDSystem"), "Instance");
+        var save = Get(Get(T("SaveManager"), "Instance"), "save");
+        _exceptions.Clear();
+
+        Set(save, "LanguageCount", 3); // BUG-09: no locale at this index
+        for (int round = 0; round < 3; round++)
+        {
+            var inGamePanel = CallGeneric(hud, "GetActivePanel", T("InGamePanel"));
+            Assert.NotNull(inGamePanel, "InGamePanel");
+            Call(inGamePanel, "OnSettingBtn");
+            yield return null;
+            yield return null;
+            Note($"round {round} paused: state={Get(gm, "gameCurrentState")} timeScale={Time.timeScale} LanguageCount={Get(save, "LanguageCount")}");
+            Assert.AreEqual("Pause", Get(gm, "gameCurrentState").ToString());
+            Assert.AreEqual(0f, Time.timeScale);
+            var setting = CallGeneric(hud, "GetActivePanel", T("SettingPanel"));
+            Assert.NotNull(setting, "SettingPanel");
+            Call(setting, "OnContinuesClick");
+            yield return null;
+            Note($"round {round} resumed: state={Get(gm, "gameCurrentState")} timeScale={Time.timeScale}");
+            Assert.AreEqual("InGame", Get(gm, "gameCurrentState").ToString());
+            Assert.Greater(Time.timeScale, 0f); // the game runs at its own speed (1.2)
+        }
+        Assert.AreEqual(1, (int)Get(save, "LanguageCount"), "LanguageCount falls back to 1");
+        WriteFixLog("fixcheck_bug03_09_04.txt");
+        Assert.IsEmpty(_exceptions.Where(e => e.Contains("ArgumentOutOfRange")).ToList());
+
+        // BUG-04: lose with mass 100 -> shown 5, credited 5.
+        var player = Get(gm, "Player");
+        ((Rigidbody2D)Get(player, "rb")).mass = 100f;
+        int before = (int)Get(save, "ownedDarkMatter");
+        Call(gm, "ChangeGameState", Enum.Parse(T("GameState"), "GameOver"));
+        for (int i = 0; i < 5; i++) yield return null;
+        int after = (int)Get(save, "ownedDarkMatter");
+        var lose = CallGeneric(hud, "GetActivePanel", T("LosePanel"));
+        string shown = lose != null ? (string)Get(Get(lose, "darkMatterCount"), "text") : "no panel";
+        Note($"lose: before={before} after={after} credited={after - before} shown={shown}");
+        WriteFixLog("fixcheck_bug03_09_04.txt");
+        Assert.AreEqual("5", shown);
+        Assert.AreEqual(5, after - before);
+    }
+
+    // BUG-07: a new day clears the claimed flag of daily quests.
+    [UnityTest, Timeout(300000)]
+    public IEnumerator Fix_Bug07_NewDay_ClearsDailyClaimedFlags()
+    {
+        LogAssert.ignoreFailingMessages = true;
+        yield return LoadMain(false, 0);
+        var qs = Get(T("QuestSystem"), "instance");
+        var save = Get(Get(T("SaveManager"), "Instance"), "save");
+        var claimed = (IList)Get(Get(qs, "_questSavedData"), "lstClaimedQuestIds");
+        var daily = new List<string>(); var other = new List<string>();
+        foreach (var q in (IEnumerable)Get(Get(qs, "configData"), "listQuests"))
+        {
+            var id = (string)Get(q, "questId");
+            bool isDaily = (Convert.ToInt32(Get(q, "questType")) & Convert.ToInt32(Enum.Parse(T("QuestTypes"), "Daily"))) != 0;
+            (isDaily ? daily : other).Add(id);
+            if (!claimed.Contains(id)) claimed.Add(id);
+        }
+        Set(save, "loginDay", DateTime.Today.AddDays(-1));
+        _exceptions.Clear();
+        Call(qs, "Init");
+        var now = ((IList)Get(Get(qs, "_questSavedData"), "lstClaimedQuestIds")).Cast<string>().ToList();
+        Note($"daily={string.Join(",", daily)} other={string.Join(",", other)} claimedAfterNewDay={string.Join(",", now)}");
+        WriteFixLog("fixcheck_bug07.txt");
+        Assert.IsNotEmpty(daily, "there are daily quests");
+        foreach (var id in daily) Assert.IsFalse(now.Contains(id), "daily quest still claimed: " + id);
+        foreach (var id in other) Assert.IsTrue(now.Contains(id), "non-daily quest lost its flag: " + id);
+        // Same day again: flags set today must stay.
+        claimed = (IList)Get(Get(qs, "_questSavedData"), "lstClaimedQuestIds");
+        claimed.Add(daily[0]);
+        Call(qs, "Init");
+        Assert.IsTrue(((IList)Get(Get(qs, "_questSavedData"), "lstClaimedQuestIds")).Contains(daily[0]), "same-day claim kept");
+        Assert.IsEmpty(_exceptions);
+    }
+
     IEnumerator Run(int levelIndex, bool dropBossPool = false)
     {
         LogAssert.ignoreFailingMessages = true;
