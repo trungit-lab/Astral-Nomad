@@ -281,3 +281,47 @@ Ngoại lệ: TC-REG-F không đạt vì `Consume2.png.meta` còn dấu xung đ�
 - Unity tự ghi lại các tệp ngoài phạm vi (31 `.meta` Facebook SDK, whirlyblendmodes ×3, Boss_*_Atlas/Material ×6, `google-services-desktop.json.meta`, `LiberationSans SDF - Fallback.asset`, `TheWorld.prefab`, `ProjectSettings.asset`, `UnityConnectSettings.asset`, xoá `Thumbs.db.meta`). `git diff --stat` cho thấy phần lớn là đổi ký tự xuống dòng (LF/CRLF) do Unity ghi lại, không phải thay đổi nội dung có chủ đích; **tất cả đã được hoàn nguyên và không đưa vào commit**. Không có thay đổi `TheWorld.prefab`/`ProjectSettings` nào không giải thích được được giữ lại.
 - Bộ test tạm (`Assets/Tests`, `InitTestScene*`) đã xoá; bản sao ở `Reports/ClientTest/source/`. `git status` sạch ở Assets/ProjectSettings/Packages.
 - Save người dùng (`data.ss`) đã khôi phục từ bản sao lưu (so sánh byte khớp); `TestResults.xml` do bộ test sinh ra đã xoá; khoá registry không tồn tại.
+
+## 14. Hồi quy sau 210de235
+
+Nhánh test đã merge `claude/workspace` (gồm `ba305afa`: bỏ `using UnityEditor.U2D.Aseprite` và dấu xung đột Consume2.png.meta; `210de235`: ObjectPool bỏ qua Character đã Destroy, SpawnFromPool không để 3 instance thừa active, Player giảm 1% tốc độ mỗi vệ tinh). Chạy lại ngày 2026-12-05 bằng cùng bộ test và bot v2: (a) 3 kịch bản boss tách riêng **có can thiệp trạng thái** (L1/L5/L10) và (b) chơi tự nhiên tới boss, mỗi level 1 lần (lần 5; L1 tốc độ gốc, L5 và L10 ×3), boss ra qua `NextStage` thật sau khi đã có địch bị Destroy. Dữ liệu: `Reports/ClientTest/results/regression_210de235/`, log lọc: `logs/regression_210de235/`, kết quả cũ giữ ở `history/before_210de235/` (ảnh `BOSS-L*` trong thư mục ca là ảnh mới; ảnh cũ nằm trong commit 165044dc).
+
+### 14.1 Kết quả từng lần (sau 210de235)
+
+| Lần chạy | Boss xuất hiện | Cutscene (zoom) | HandleBossStage (cảnh báo / arena / DoAbility) | MissingReferenceException (tổng) | trong `ObjectPool.*` | trong `BaseEnemy.ApplySeparation` (BUG-05) | Kết quả |
+|---|---|---|---|---:|---:|---:|---|
+| Kịch bản boss L1 | có (MiniBoss_1) | có (22) | có / có / 13 lần | 0 | 0 | 0 | Thắng, trụ 118,0 s, boss thấp nhất 1,4% HP, nổi giận lúc 55,6 s |
+| Kịch bản boss L5 | có (MiniBoss_2) | có (22) | có / có / 4 lần | 0 | 0 | 0 | Thua sau 49,6 s, boss còn 73,2% |
+| Kịch bản boss L10 | có (SolarEaterBoss) | có (22) | có / không (chết sau 11,4 s) / 0 | 0 | 0 | 0 | Thua sau 11,4 s, boss còn 97,7% |
+| Tự nhiên L1 (tốc độ gốc) | có, ở 180,0 s | có (22) | có / có / 0 | 1 | 0 | 1 | Thắng (đánh boss 13,8 s) |
+| Tự nhiên L5 (×3) | có, ở 180,1 s | có (22) | có / có / 8 lần | 4 | 0 | 4 | Thắng (đánh boss 60,6 s) |
+| Tự nhiên L10 (×3) | có, ở 150,2 s | có (22) | có / có / 10 lần, laser 328 lần quét | 7 | 0 | 7 | Thua (HP thấp nhất 0,6%, boss không bị hạ) |
+
+Cách đếm: từ log Editor của từng lần chạy (`r5_*.log`), đếm khung stack `ObjectPool.DisableAllExcept/EnableAll/SpawnFromPool` trong exception (0 ở cả 6 lần) và khung `BaseEnemy.ApplySeparation` (1/4/7 ở 3 lần chơi tự nhiên; 0 ở 3 kịch bản boss). Mọi MissingReferenceException còn lại đều là `EnemyShooter` đã huỷ, cùng stack `TryGetSeparationBody (BaseEnemy.cs:198)` ← `ApplySeparation (BaseEnemy.cs:144)`. Không có exception nào khác, không có lỗi biên dịch.
+
+### 14.2 So sánh với lần trước (trước 210de235)
+
+| Chỉ tiêu | Trước (bot v2, lần 1/2 hoặc kịch bản cũ) | Sau (lần 5 / kịch bản mới) | Nhận xét |
+|---|---|---|---|
+| Exception trong `ObjectPool` / `StageSystem.SpawnUnit` khi boss ra | 0 ở 24 lần chạy v2 (và 0 trong 3 kịch bản boss) | 0 ở 6 lần | **Không tái hiện được lỗi `ObjectPool.cs:161` ở bản trước, nên chưa thể xác nhận bằng test này rằng 210de235 đã sửa nó**; chỉ xác nhận không còn xuất hiện (và không có hồi quy). |
+| Boss xuất hiện / cutscene / arena | boss luôn ra (REG-A đạt); cutscene zoom 22; arena thường có | giống hệt (arena không tạo ở kịch bản L10 vì chết sau ~11 s, như lần trước) | Không đổi. |
+| Thời điểm boss | 180,0–180,3 s (L1–9), 150,2/150,3 s (L10) | 180,0 / 180,1 / 150,2 s | Không đổi. |
+| `ApplySeparation` (BUG-05) | L1 lần 2: 2; L5: 4 và 2; L10: 10 và 3 | L1: 1; L5: 4; L10: 7 | **BUG-05 vẫn còn**, đúng dự kiến vì 210de235 không đụng `BaseEnemy`. Số lượng nằm trong khoảng cũ. |
+| Kết quả chơi tự nhiên | L1: thua rồi thắng; L5: thắng 2/2; L10: thua 2/2 | L1 thắng; L5 thắng; L10 thua | Không đổi về xu hướng (mỗi mốc chỉ 1 lần, không đủ để so thống kê). |
+| Kịch bản boss | L1 thắng (trụ 104,6 s); L5 thua (40,3 s, boss 74,7%); L10 thua (12,4 s, boss 97,8%) | L1 thắng (118,0 s); L5 thua (49,6 s, boss 73,2%); L10 thua (11,4 s, boss 97,7%) | Tương đương; chênh lệch nằm trong dao động giữa các lần chạy. Không đổi kỳ vọng nào. |
+| Số vệ tinh tối đa / frame trung bình | 2 / 16,7–17,3 ms | 2 / 16,7–17,5 ms | Không đổi. |
+
+### 14.3 Về các thay đổi của 210de235
+
+- **Không còn thừa địch active sau khi boss ra:** ở cả 3 lần chơi tự nhiên, số địch còn sống ghi mỗi 10 s ngay sau khi boss ra chỉ còn `Boss=1` (L1 giây 190; L5 giây 190; L10 giây 160) — không thấy 3 instance thừa nào bị bật. Đây là đo gián tiếp (chỉ đếm theo loại địch, mỗi 10 s), không kiểm tra từng instance trong pool.
+- **Chưa kiểm được "Player giảm 1% tốc độ mỗi vệ tinh":** bộ test không đo tốc độ người chơi nên không có số liệu về thay đổi này; vệ tinh tối đa vẫn là 2 và bot vẫn thắng/thua ở các mốc như cũ. Nếu cần xác nhận thì phải thêm một ca đo vận tốc.
+- **Không phát hiện lỗi mới do 210de235:** không có exception mới, số lượng địch theo loại và nhịp sinh địch (L5/L10: Shooter, Chaser, Deployer tăng dần) giống lần trước, thời điểm boss không đổi.
+- BUG-01 (`using UnityEditor.U2D.Aseprite`) và BUG-10 (dấu xung đột `Consume2.png.meta`) đã được `ba305afa` xử lý trong mã; project mở và biên dịch bình thường ở lần chạy này (mọi lần chạy PlayMode vào được). **Chưa chạy lại build player** (TC-BUILD-01/02) và chưa chạy lại TC-REG-F trong lần này, nên hai ca đó vẫn giữ kết quả cũ trong `TestCases.md` cho tới khi chạy lại.
+
+### 14.4 Lỗi của bộ test so với lỗi game
+
+Không có thay đổi nào ở bộ test trong lần này (cùng mã nguồn trong `source/`, cùng bot v2); không có lỗi của bộ test phát sinh. Toàn bộ phát hiện mới ở mục này đều là hiện trạng của game (BUG-05 còn nguyên).
+
+### 14.5 Dọn dẹp lần này
+
+Các tệp Unity tự sửa đã hoàn nguyên, bộ test tạm đã xoá khỏi `Assets`, save khôi phục về bản sao lưu gốc (SHA256 `cb07be7d…`); chỉ commit `Reports/`.
