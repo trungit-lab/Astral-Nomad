@@ -1,6 +1,6 @@
 {
     "id": "TC-SAVE-03",
     "status": "Đạt",
-    "actual": "Tiến độ 107 lưu qua reload; nhận thưởng rồi reload vẫn là đã nhận | thời gian thực 8s",
+    "actual": "Tiến độ 107 lưu qua reload; nhận thưởng rồi reload vẫn là đã nhận | thời gian thực 9s",
     "evidence": "Reports/ClientTest/logs/unity-playmode.log"
 }

@@ -1,6 +1,6 @@
 {
     "id": "TC-COMB-15",
     "status": "Không đạt",
-    "actual": "mass 19: cộng 0, hiển thị 0, mong đợi 0 | mass 20: cộng 2, hiển thị 1, mong đợi 1 | mass 100: cộng 10, hiển thị 5, mong đợi 5 | thời gian thực 16s",
+    "actual": "mass 19: cộng 0, hiển thị 0, mong đợi 0 | mass 20: cộng 2, hiển thị 1, mong đợi 1 | mass 100: cộng 10, hiển thị 5, mong đợi 5 | thời gian thực 17s",
     "evidence": "Reports/ClientTest/TC-COMB-15/lose_reward.png; Reports/ClientTest/logs/unity-playmode.log"
 }

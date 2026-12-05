@@ -1,6 +1,6 @@
 {
     "id": "TC-QUEST-03",
     "status": "Đạt",
-    "actual": "xong=False đã nhận=False: nút không bấm được, tiền +0 (mong đợi +0) | xong=False đã nhận=True: nút không bấm được, tiền +0 (mong đợi +0) | xong=True đã nhận=False: nút bấm được, tiền +1000 (mong đợi +1000) | xong=True đã nhận=True: nút không bấm được, tiền +0 (mong đợi +0) | exception trong ca: 1 (đầu tiên: MissingReferenceException: The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.\nYour script should either check i) ; thời gian thực 13s",
+    "actual": "xong=False đã nhận=False: nút không bấm được, tiền +0 (mong đợi +0) | xong=False đã nhận=True: nút không bấm được, tiền +0 (mong đợi +0) | xong=True đã nhận=False: nút bấm được, tiền +1000 (mong đợi +1000) | xong=True đã nhận=True: nút không bấm được, tiền +0 (mong đợi +0) | exception trong ca: 2 (đầu tiên: MissingReferenceException: The object of type 'ListPlanetUI' has been destroyed but you are still trying to access it.\nYour script should either check if it is ) ; thời gian thực 13s",
     "evidence": "Reports/ClientTest/logs/unity-playmode.log"
 }
