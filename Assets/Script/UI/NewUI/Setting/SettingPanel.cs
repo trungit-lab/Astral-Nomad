@@ -51,6 +51,8 @@ public class SettingPanel : Panel
     private void OnDisable()
     {
         UpdateTimeExt.PauseGame(false);
+        if (GameManager.instance)
+            GameManager.instance.ResumeFromPause();
     }
 
     public void OnSaveClick()
