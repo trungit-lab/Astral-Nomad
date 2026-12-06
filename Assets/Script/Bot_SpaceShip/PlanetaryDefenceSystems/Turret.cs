@@ -1,5 +1,4 @@
-﻿using DG.Tweening;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 
 public class Turret : MonoBehaviour
@@ -14,6 +13,7 @@ public class Turret : MonoBehaviour
     [SerializeField] private GameObject GunMiniCam;
     public Transform gun;
     public Transform baseGun;
+    [SerializeField] float rotateSharpness = 9.2f; // ~4.6 / 0.5s (old tween duration)
     Vector3 correctPos;
     float timeShoot;
 
@@ -38,21 +38,24 @@ public class Turret : MonoBehaviour
             {
                 Shoot(directionGun);
             }
-            DOTween.To(() => gun.up, x => gun.up = x, directionGun, 0.5f);
-            if (GunMiniCam != null)
-                DOTween.To(() => GunMiniCam.transform.up, x => GunMiniCam.transform.up = x, directionGun, 0.5f);
-
+            RotateTowards(directionGun);
         }
         else
         {
-            DOTween.To(() => gun.up, x => gun.up = x, correctPos, 0.5f);
-            if (GunMiniCam != null)
-                DOTween.To(() => GunMiniCam.transform.up, x => GunMiniCam.transform.up = x, correctPos, 0.5f);
+            RotateTowards(correctPos);
         }
 
     }
 
 
+
+    private void RotateTowards(Vector3 dir)
+    {
+        float t = 1f - Mathf.Exp(-rotateSharpness * Time.deltaTime);
+        gun.up = Vector3.Slerp(gun.up, dir, t);
+        if (GunMiniCam != null)
+            GunMiniCam.transform.up = Vector3.Slerp(GunMiniCam.transform.up, dir, t);
+    }
 
     public void Shoot(Vector3 dir)
     {

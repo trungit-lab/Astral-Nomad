@@ -70,9 +70,10 @@ public class SaveManager : MonoBehaviour
         save.lastSaveDate = DateTime.Now;
 
         // Open a file on our system, and write to it
-        FileStream file = new FileStream(Application.persistentDataPath + saveFileName, FileMode.OpenOrCreate, FileAccess.Write);
-        formatter.Serialize(file, save);
-        file.Close();
+        using (FileStream file = new FileStream(Application.persistentDataPath + saveFileName, FileMode.Create, FileAccess.Write))
+        {
+            formatter.Serialize(file, save);
+        }
 
         OnSave?.Invoke(save);
     }

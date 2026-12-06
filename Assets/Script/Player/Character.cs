@@ -221,7 +221,10 @@ public class Character : MonoBehaviour
         currentHp = Mathf.Max(0, currentHp);
         onHpChanged?.Invoke(currentHp, maxHp);//Kích hoạt sự kiện để UI cập nhật
         if (playHitSound)
-            UpdatePlanetsUI();
+        {
+            if (isPlayer) UpdatePlanetsUI();
+            else if (host != null && host.isPlayer) host.UpdatePlanetsUI();
+        }
         if (currentHp <= 0 && !isDead)
         {
             isDead = true;
@@ -369,7 +372,7 @@ public class Character : MonoBehaviour
     {
         if (collision.gameObject.CompareTag(Tags.Player) || collision.gameObject.CompareTag(Tags.Planet))
         {
-            contactPoint = collision.contacts[0].point;
+            contactPoint = collision.GetContact(0).point;
             Character character = collision.gameObject.GetComponent<Character>();
             if (character == null)
                 return;
@@ -404,7 +407,7 @@ public class Character : MonoBehaviour
         if (character == host || listSatellites.Contains(character))
             return;
 
-        contactPoint = collision.contacts[0].point;
+        contactPoint = collision.GetContact(0).point;
 
         HandleCollision(character);
         collisionTimer = collisionCooldown;
@@ -966,12 +969,13 @@ public class Character : MonoBehaviour
     public void UpdatePlanetsUI(int newExp = 0)
     {
         var panel = HUDSystem.Instance.GetActivePanel<InGamePanel>();
+        if (panel == null) return;
 
         if(listSatellites != null && listSatellites.Count > 0)
         {
             for (int i = 0; i < listSatellites.Count; i++)
             {
-                listSatellites[i].TryGetComponent<LevelPlanet>(out var planet);
+                if (!listSatellites[i].TryGetComponent<LevelPlanet>(out var planet) || planet == null) continue;
                 planet.AddExp(newExp);
                 panel.UpdatePlanetsUI(i, listSatellites[i].currentHp, listSatellites[i].maxHp, planet.currentExp, planet.maxExp);
             }

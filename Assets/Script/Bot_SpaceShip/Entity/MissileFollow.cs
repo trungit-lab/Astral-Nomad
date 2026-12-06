@@ -10,11 +10,24 @@ public class MissileFollow : MonoBehaviour
     private GameObject target;
     private float elapsedTime;
 
-    void Start()
+    private Rigidbody2D rb;
+
+    void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+    }
+
+    void OnEnable()
     {
         elapsedTime = 0f;
+        target = null;
         Invoke(nameof(StopChasing), chaseTime);
         SetRandomDirection();
+    }
+
+    void OnDisable()
+    {
+        CancelInvoke();
     }
 
     void Update()
@@ -31,11 +44,11 @@ public class MissileFollow : MonoBehaviour
         {
             Vector2 direction = (Vector2)target.transform.position - (Vector2)transform.position;
             transform.up = direction.normalized;
-            GetComponent<Rigidbody2D>().linearVelocity = transform.up * MoveSpeed;
+            rb.linearVelocity = transform.up * MoveSpeed;
         }
         else
         {
-            GetComponent<Rigidbody2D>().linearVelocity = randomDirection * MoveSpeed;
+            rb.linearVelocity = randomDirection * MoveSpeed;
             transform.up = randomDirection.normalized;
             if (Random.Range(0f, 1f) < 0.01f)
             {

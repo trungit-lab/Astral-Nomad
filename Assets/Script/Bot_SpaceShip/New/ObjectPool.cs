@@ -91,6 +91,9 @@ public class ObjectPool : MonoBehaviour
 
                 character = Instantiate(prefab, tr);
                 lstObjectPool.Add(character);
+
+                if (i < 3)
+                    character.gameObject.SetActive(false);
             }
 
             poolDictionary[type] = lstObjectPool;

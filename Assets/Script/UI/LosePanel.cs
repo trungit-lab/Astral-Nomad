@@ -3,7 +3,6 @@ using Solar;
 using System.Collections;
 using System.Linq;
 using TMPro;
-using UnityEditor.U2D.Aseprite;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -86,8 +85,6 @@ public class LosePanel : Panel
         titleImageRect.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack);
 
         darkMatterIconRect.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack);
-
-        mainMenuBtnRect.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack);
 
         replayBtnRect.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack); // Hiệu ứng nút Replay
 

@@ -144,14 +144,19 @@ public class ShootTarget : MonoBehaviour
         {
             a = PoolingBulletEntity.Instance.GetEnemyBulletFromPool(firePoint.position, firePoint.rotation);
 
+            if (a == null) return;
+
             if (a.TryGetComponent<BulletEnemy>(out var enemyBullet))
             {
-                enemyBullet.InitEnemyBullet(
-                    hostAlien,
-                    hostAlien.VisualIndex
-                );
+                if (hostAlien != null)
+                {
+                    enemyBullet.InitEnemyBullet(
+                        hostAlien,
+                        hostAlien.VisualIndex
+                    );
+                }
+                enemyBullet.useRigidbodyMovement = true;
             }
-            enemyBullet.useRigidbodyMovement = true;
         }
 
 

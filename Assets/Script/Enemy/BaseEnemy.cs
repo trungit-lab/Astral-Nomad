@@ -26,6 +26,18 @@ public abstract class BaseEnemy : MonoBehaviour
     private const float DirectionEpsilonSquared = 0.000001f;
 
     private static readonly List<BaseEnemy> ActiveEnemies = new();
+    private static Vector2[] _snapCenters = new Vector2[64];
+    private static float[] _snapRadii = new float[64];
+    private static bool[] _snapValid = new bool[64];
+    private static int _snapFrame = -1;
+    private int _activeIndex = -1;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStatics()
+    {
+        ActiveEnemies.Clear();
+        _snapFrame = -1;
+    }
     private readonly List<BaseEnemy> _separationNeighbors = new();
     private float _nextNeighborRefresh;
 
@@ -47,15 +59,28 @@ public abstract class BaseEnemy : MonoBehaviour
 
     private void OnEnable()
     {
-        ActiveEnemies.Add(this);
+        if (_participateInSeparation && _activeIndex < 0)
+        {
+            _activeIndex = ActiveEnemies.Count;
+            ActiveEnemies.Add(this);
+            _snapFrame = -1;
+        }
         _nextNeighborRefresh = Time.time + (GetInstanceID() & 15) * (NeighborRefreshInterval / 16f);
         if (_initCoroutine == null) _initCoroutine = StartCoroutine(Init());
-        Debug.Log(_character.currentHp);
     }
 
     private void OnDisable()
     {
-        ActiveEnemies.Remove(this);
+        if (_activeIndex >= 0)
+        {
+            int last = ActiveEnemies.Count - 1;
+            var moved = ActiveEnemies[last];
+            ActiveEnemies[_activeIndex] = moved;
+            moved._activeIndex = _activeIndex;
+            ActiveEnemies.RemoveAt(last);
+            _activeIndex = -1;
+            _snapFrame = -1;
+        }
         _separationNeighbors.Clear();
         if (_initCoroutine != null) StopCoroutine(_initCoroutine);
         _initCoroutine = null;
@@ -141,7 +166,7 @@ public abstract class BaseEnemy : MonoBehaviour
         float maxOverlap = 0f;
         foreach (var neighbor in _separationNeighbors)
         {
-            if (!neighbor.TryGetSeparationBody(out var neighborCenter, out var neighborRadius))
+            if (!TryGetSnapshot(neighbor, out var neighborCenter, out var neighborRadius))
                 continue;
 
             Vector2 offset = center - neighborCenter;
@@ -182,13 +207,43 @@ public abstract class BaseEnemy : MonoBehaviour
         _separationNeighbors.Clear();
         foreach (var enemy in ActiveEnemies)
         {
-            if (enemy == this || !enemy.TryGetSeparationBody(out var neighborCenter, out var neighborRadius))
+            if (enemy == this || !TryGetSnapshot(enemy, out var neighborCenter, out var neighborRadius))
                 continue;
 
             float searchDistance = radius + neighborRadius + SeparationPadding + NeighborSearchPadding;
             if ((center - neighborCenter).sqrMagnitude <= searchDistance * searchDistance)
                 _separationNeighbors.Add(enemy);
         }
+    }
+
+    // Snapshot every active enemy's body once per frame so the pair loops avoid collider.bounds calls.
+    private static bool TryGetSnapshot(BaseEnemy enemy, out Vector2 center, out float radius)
+    {
+        int count = ActiveEnemies.Count;
+        if (_snapFrame != Time.frameCount)
+        {
+            _snapFrame = Time.frameCount;
+            if (_snapCenters.Length < count)
+            {
+                int size = Mathf.Max(count, _snapCenters.Length * 2);
+                _snapCenters = new Vector2[size];
+                _snapRadii = new float[size];
+                _snapValid = new bool[size];
+            }
+            for (int i = 0; i < count; i++)
+                _snapValid[i] = ActiveEnemies[i].TryGetSeparationBody(out _snapCenters[i], out _snapRadii[i]);
+        }
+
+        int index = enemy._activeIndex;
+        if (index < 0 || index >= count || !_snapValid[index])
+        {
+            center = Vector2.zero;
+            radius = 0f;
+            return false;
+        }
+        center = _snapCenters[index];
+        radius = _snapRadii[index];
+        return true;
     }
 
     private bool TryGetSeparationBody(out Vector2 center, out float radius)

@@ -63,6 +63,7 @@ public class InGamePanel : Panel
     private Canvas canvas;
     protected override void Awake()
     {
+        base.Awake();
         player = GameManager.instance.Player;
     }
     protected override void Start()
@@ -73,11 +74,11 @@ public class InGamePanel : Panel
         currentTime = 0;
         consumeBtn.onClick.AddListener(OnCosumeBtn);
         settingBtn.onClick.AddListener(OnSettingBtn);
-        player.onSatteliteChange += UpdateListPlanet;
-        if(player !=null)
+        if (player != null)
+        {
+            player.onSatteliteChange += UpdateListPlanet;
             player.onHpChanged += HealthBarUpdate;
-        else
-            player.onHpChanged -= HealthBarUpdate;
+        }
         if(StageSystem.instance.currentGameStageType == GameStageTypes.Tutorial)
         {
             highlightBtn.gameObject.SetActive(true);
@@ -99,6 +100,15 @@ public class InGamePanel : Panel
     private void OnEnable()
     {
         SetShieldUI(false);
+    }
+
+    private void OnDestroy()
+    {
+        if (player != null)
+        {
+            player.onSatteliteChange -= UpdateListPlanet;
+            player.onHpChanged -= HealthBarUpdate;
+        }
     }
 
 

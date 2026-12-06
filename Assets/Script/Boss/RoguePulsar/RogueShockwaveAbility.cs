@@ -16,7 +16,7 @@ public class RogueShockwaveAbility : MonoBehaviour, IBossAbility
     private Character _owner;
     private Player _player;
     private RogueGravityBoss _rogueGravityBoss;
-    private readonly List<Tower> _disabledTowers = new List<Tower>();
+    private readonly HashSet<Tower> _disabledTowers = new HashSet<Tower>();
     private bool _isActive = false;
 
     private void Awake()
@@ -46,10 +46,11 @@ public class RogueShockwaveAbility : MonoBehaviour, IBossAbility
 
     public IEnumerator DoAction()
     {
-        _owner.canRotate = false;
-        _rogueGravityBoss.ChangeState(AnimationState.Attack_1, false);
         if (_player == null || _rangeCollider == null)
             yield break;
+
+        _owner.canRotate = false;
+        _rogueGravityBoss.ChangeState(AnimationState.Attack_1, false);
 
         _disabledTowers.Clear();
         if (shockwaveVfxPrefab != null)
@@ -79,6 +80,14 @@ public class RogueShockwaveAbility : MonoBehaviour, IBossAbility
             });
         }
         
+    }
+
+    private void OnDisable()
+    {
+        if (shockwaveVfxPrefab != null)
+            shockwaveVfxPrefab.transform.DOKill();
+        if (_owner != null)
+            _owner.canRotate = true;
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -141,7 +150,7 @@ public class RogueShockwaveAbility : MonoBehaviour, IBossAbility
 
     private void DisableTower(Tower tower)
     {
-        if (tower == null || !tower.gameObject.activeSelf)
+        if (tower == null || !tower.gameObject.activeSelf || _disabledTowers.Contains(tower))
             return;
 
         tower.StopAllCoroutines();

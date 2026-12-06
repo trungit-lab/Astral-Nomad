@@ -103,6 +103,10 @@ public class WinPanel : Panel
         int maxLevelCount = GetMaxLevelCountForMap(currentMapIdx);
 
         // Nếu vượt quá số level của Map hiện tại, chuyển sang Map tiếp theo
+        if (save.mapLevelIndices == null)
+            save.mapLevelIndices = new System.Collections.Generic.List<int>();
+        while (save.mapLevelIndices.Count <= currentMapIdx)
+            save.mapLevelIndices.Add(0);
         if (nextLvIdx > save.mapLevelIndices[currentMapIdx])
             save.mapLevelIndices[currentMapIdx]++;
         if (nextLvIdx >= maxLevelCount && currentMapIdx < GameManager.instance.chapterDataConfig.chapterDataList.Count && currentMapIdx == save.mapIndex)
