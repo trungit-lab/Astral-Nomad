@@ -43,6 +43,7 @@ public class AirSpacePool : MonoBehaviour
                 continue;
 
             air.SetActive(true);
+            break;
         }
 
         if (!air)

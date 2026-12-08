@@ -127,7 +127,12 @@ public class TutorialStageSystem
             for (int i = 0; i < stepData.logicSteps.Count; i++)
             {
                 Logs.Info($"Run TutorialStep...#{_tutorialStep}/{stepData.logicSteps[i]}");
-                yield return _tutorialStepLogics[stepData.logicSteps[i]].Run(stepData);
+                if (!_tutorialStepLogics.TryGetValue(stepData.logicSteps[i], out var logic))
+                {
+                    Debug.LogWarning($"No tutorial logic registered for {stepData.logicSteps[i]} at step #{_tutorialStep}, skipping.");
+                    continue;
+                }
+                yield return logic.Run(stepData);
             }
     }
 

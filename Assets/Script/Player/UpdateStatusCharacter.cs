@@ -58,21 +58,24 @@ public class UpdateStatusCharacter : MonoBehaviour
 
     private void OnEnable()
     {
-        if(owner != null && owner.isPlayer) GameManager.instance.OnGainExp += () => OnChangeMass((int)owner.rb.mass);
+        if(owner != null && owner.isPlayer) GameManager.instance.OnGainExp += HandleGainExp;
+    }
+
+    private void HandleGainExp()
+    {
+        OnChangeMass((int)owner.rb.mass);
     }
 
     private void OnDisable()
     {
-        if (owner != null && owner.isActiveAndEnabled && owner.isPlayer)
+        if (_levelUpCoroutine != null)
         {
-            if (_levelUpCoroutine != null)
-            {
-                StopCoroutine(_levelUpCoroutine);
-                _levelUpCoroutine = null;
-            }
-
-            GameManager.instance.OnGainExp -= () => OnChangeMass((int)owner.rb.mass);
+            StopCoroutine(_levelUpCoroutine);
+            _levelUpCoroutine = null;
         }
+
+        if (GameManager.instance != null)
+            GameManager.instance.OnGainExp -= HandleGainExp;
     }
 
     //private void Update()
@@ -170,7 +173,7 @@ public class UpdateStatusCharacter : MonoBehaviour
 
                 if (owner.isPlayer && owner.isActiveAndEnabled && _levelUpCoroutine == null)
                 {
-                    StartCoroutine(OnOffVfxLvlup(2));
+                    _levelUpCoroutine = StartCoroutine(OnOffVfxLvlup(2));
                 }
                     
                 owner.UpdateNewStat(newLevel, listLevelStats[newLevel]);
@@ -350,6 +353,7 @@ public class UpdateStatusCharacter : MonoBehaviour
         vfxLevelup.SetActive(true);
         yield return new WaitForSeconds(time);
         vfxLevelup.SetActive(false);
+        _levelUpCoroutine = null;
 
         if (owner.isPlayer && !owner.isDead)
             LevelBattleSystem.instance.ShowNextLevelUp();

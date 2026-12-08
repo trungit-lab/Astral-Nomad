@@ -8,6 +8,9 @@ public class NotifUI : MonoBehaviour
     [SerializeField] private GameObject Bg;
 
     private CanvasGroup bgCanvasGroup;
+    private bool fadedIn;
+    private bool fadedOut;
+    private string lastText;
 
     private void Awake()
     {
@@ -22,17 +25,35 @@ public class NotifUI : MonoBehaviour
     {
         if (GameManager.instance.currentGameMode == GameMode.Survival)
         {
-            BgFadeIn();
+            bool isGameOver = GameManager.instance.gameCurrentState == GameState.GameOver;
+            if (!isGameOver)
+            {
+                fadedOut = false;
+                if (!fadedIn)
+                {
+                    fadedIn = true;
+                    BgFadeIn();
+                }
+            }
 
             float timeRemaining = GameManager.instance.timePlay;
             int minutes = Mathf.FloorToInt(timeRemaining / 60);
             int seconds = Mathf.FloorToInt(timeRemaining % 60);
             int tickTack = Mathf.FloorToInt((timeRemaining % 1) * 100);
 
-            Info.text = $"{minutes}:{seconds}:{tickTack:00}";
+            string newText = $"{minutes}:{seconds}:{tickTack:00}";
+            if (newText != lastText)
+            {
+                lastText = newText;
+                Info.text = newText;
+            }
 
-            if (GameManager.instance.gameCurrentState == GameState.GameOver)
+            if (isGameOver && !fadedOut)
+            {
+                fadedOut = true;
+                fadedIn = false;
                 BgFadeOut();
+            }
         }
     }
 

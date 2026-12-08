@@ -18,15 +18,18 @@ public class ArrowFindNearest : MonoBehaviour
 
     private void Update()
     {
-        foreach (var arrow in questPointers)
+        playerScreenPos = mainCamera.WorldToScreenPoint(Player.transform.position);
+
+        for (int i = questPointers.Count - 1; i >= 0; i--)
         {
+            var arrow = questPointers[i];
             if (arrow.TargetGameObject == null)
             {
-                RemovePoint(arrow.TargetGameObject);
+                Destroy(arrow.PointerGameObject);
+                questPointers.RemoveAt(i);
                 continue;
             }
 
-            playerScreenPos = mainCamera.WorldToScreenPoint(Player.transform.position);
             targetPosScreenPoint = mainCamera.WorldToScreenPoint(arrow.TargetGameObject.transform.position);
 
             bool isOffScreen = targetPosScreenPoint.x <= borderSize || targetPosScreenPoint.x >= Screen.width - borderSize

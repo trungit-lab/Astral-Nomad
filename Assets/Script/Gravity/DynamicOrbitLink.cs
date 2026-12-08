@@ -13,7 +13,7 @@ public class DynamicOrbitLink : MonoBehaviour
     private Player _player;
     private Collider2D _collider;
 
-    private readonly List<int> _listAbsorbQueue = new List<int>();
+    private readonly HashSet<int> _listAbsorbQueue = new HashSet<int>();
 
     public void Init(Character owner)
     {
@@ -47,7 +47,7 @@ public class DynamicOrbitLink : MonoBehaviour
             // || target.stats == null
             || target.stats.canBeAbsorbed == false
             || _listAbsorbQueue.Contains(id) // in queue
-            || target.listSatellites.Contains(target) // Current in lst satellites
+            || _player.listSatellites.Contains(target) // Current in lst satellites
             || target.isCapturing
             || target.isCapture
             || _player.listSatellites.Count >= _player.TotalUnit)

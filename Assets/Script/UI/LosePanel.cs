@@ -86,8 +86,6 @@ public class LosePanel : Panel
 
         darkMatterIconRect.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack);
 
-        mainMenuBtnRect.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack);
-
         replayBtnRect.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack); // Hiệu ứng nút Replay
 
         onmapBtnRect.DOScale(Vector3.one, 0.3f).SetEase(Ease.OutBack); // Hiệu ứng nút Replay

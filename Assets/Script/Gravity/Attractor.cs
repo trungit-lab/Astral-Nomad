@@ -28,7 +28,8 @@ public class Attractor : MonoBehaviour
             return;
         }
         
-        owner.tf.SetParent(null);
+        if (owner.tf.parent != null)
+            owner.tf.SetParent(null);
 
         //if (owner.generalityType == GeneralityType.BlackHole)
         //    G = 2f;
@@ -65,10 +66,13 @@ public class Attractor : MonoBehaviour
         }
 
 
+        if (owner.characterType != CharacterType.BlackHole)
+            return;
+
         if (collision.CompareTag(Tags.AirSpace1) || collision.CompareTag(Tags.Alien))
         {
             ShootTarget target = collision.gameObject.GetComponent<ShootTarget>();
-            if (target != null && owner.characterType == CharacterType.BlackHole)
+            if (target != null)
                 AttractAirPlant(owner, target);
         }
 
@@ -76,7 +80,7 @@ public class Attractor : MonoBehaviour
         if (collision.CompareTag(Tags.Bullet))
         {
             Missile missile = collision.gameObject.GetComponent<Missile>();
-            if (missile != null && owner.characterType == CharacterType.BlackHole)
+            if (missile != null)
                 AttractBullet(owner, missile);
         }
     }
@@ -99,14 +103,13 @@ public class Attractor : MonoBehaviour
             //    return;
 
             direction = attractor.tf.position - target.tf.position;
-            distance = direction.magnitude;
-
-            if ((attractor.characterType <= CharacterType.Planet && distance <= 0.3f))
+            if ((attractor.characterType <= CharacterType.Planet && direction.sqrMagnitude <= 0.09f))
                 //|| (attractor.generalityType > GeneralityType.Planet && distance <= 1.3f))
             {
                 return;
             }
 
+            distance = Mathf.Max(direction.magnitude, 0.01f);
             //forceMagnitude = (G * GameManager.instance.status.coefficientGravitational * coefficient) / Mathf.Pow(distance, 2);
             forceMagnitude = (G * GameManager.instance.status.coefficientGravitational) / Mathf.Pow(distance, 2);
             force = direction.normalized * forceMagnitude;
@@ -126,7 +129,7 @@ public class Attractor : MonoBehaviour
     private void AttractAirPlant(Character attractor, ShootTarget airPlanet)
     {
         direction = attractor.tf.position - airPlanet.transform.position;
-        distance = direction.magnitude;
+        distance = Mathf.Max(direction.magnitude, 0.01f);
 
         forceMagnitude = (G * 4) / Mathf.Pow(distance, 2);
         force = direction.normalized * forceMagnitude;
@@ -148,7 +151,7 @@ public class Attractor : MonoBehaviour
     private void AttractBullet(Character attractor, Missile missile)
     {
         direction = attractor.tf.position - missile.transform.position;
-        distance = direction.magnitude;
+        distance = Mathf.Max(direction.magnitude, 0.01f);
 
         forceMagnitude = (G * 4) / Mathf.Pow(distance, 2);
         force = direction.normalized * forceMagnitude;
