@@ -15572,8 +15572,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Gigante Gaseoso
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: d1e55c777dd1b9d4c87d55ee71b97f18, type: 2}
-  m_sharedMaterial: {fileID: -3986184150030228979, guid: d1e55c777dd1b9d4c87d55ee71b97f18, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 825d7ec4f9ed4f4439ae6d1a628166f9, type: 2}
+  m_sharedMaterial: {fileID: 2215417428074999890, guid: 825d7ec4f9ed4f4439ae6d1a628166f9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -21724,8 +21724,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Planeta con Vida
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: d1e55c777dd1b9d4c87d55ee71b97f18, type: 2}
-  m_sharedMaterial: {fileID: -3986184150030228979, guid: d1e55c777dd1b9d4c87d55ee71b97f18, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 825d7ec4f9ed4f4439ae6d1a628166f9, type: 2}
+  m_sharedMaterial: {fileID: 2215417428074999890, guid: 825d7ec4f9ed4f4439ae6d1a628166f9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -22354,8 +22354,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: asteroid
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: d1e55c777dd1b9d4c87d55ee71b97f18, type: 2}
-  m_sharedMaterial: {fileID: -3986184150030228979, guid: d1e55c777dd1b9d4c87d55ee71b97f18, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 825d7ec4f9ed4f4439ae6d1a628166f9, type: 2}
+  m_sharedMaterial: {fileID: 2215417428074999890, guid: 825d7ec4f9ed4f4439ae6d1a628166f9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -37414,8 +37414,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Planet
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: d1e55c777dd1b9d4c87d55ee71b97f18, type: 2}
-  m_sharedMaterial: {fileID: -3986184150030228979, guid: d1e55c777dd1b9d4c87d55ee71b97f18, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 825d7ec4f9ed4f4439ae6d1a628166f9, type: 2}
+  m_sharedMaterial: {fileID: 2215417428074999890, guid: 825d7ec4f9ed4f4439ae6d1a628166f9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -43679,8 +43679,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: meteoroid
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: d1e55c777dd1b9d4c87d55ee71b97f18, type: 2}
-  m_sharedMaterial: {fileID: -3986184150030228979, guid: d1e55c777dd1b9d4c87d55ee71b97f18, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 825d7ec4f9ed4f4439ae6d1a628166f9, type: 2}
+  m_sharedMaterial: {fileID: 2215417428074999890, guid: 825d7ec4f9ed4f4439ae6d1a628166f9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

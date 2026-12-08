@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: LeviathanStat
   m_EditorClassIdentifier: 
   objectName: The Void Leviathan
-  baseHp: 2000
+  baseHp: 1500
   baseCollisionDamage: 20
   hardness: 1
   massRequired: 100000

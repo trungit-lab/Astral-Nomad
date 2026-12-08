@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: RoguePulsarStat
   m_EditorClassIdentifier: 
   objectName: The Rogue Pulsar
-  baseHp: 2000
+  baseHp: 1500
   baseCollisionDamage: 10
   hardness: 1
   massRequired: 100000

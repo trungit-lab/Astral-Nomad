@@ -24,8 +24,8 @@ MonoBehaviour:
   sprite: {fileID: 21300000, guid: 1d5dd73f23c62494d887e28a2046090b, type: 3}
   rotationSpeed: 90
   collisionRadius: 1.09
-  bulletDamage: 10
-  bulletRate: 1
+  bulletDamage: 28
+  bulletRate: 0.714
   bulletRange: 5
   bulletSpeed: 10
   bulletTime: 20

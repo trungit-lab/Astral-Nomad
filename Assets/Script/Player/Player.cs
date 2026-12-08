@@ -61,6 +61,8 @@ public class Player : Character
     private int controllabilityFactor = 100;
     private float satelliteHealthLossTimer;
     private const float SatelliteHealthLossInterval = 2f;
+    // Each carried satellite slows the player by 1% (never below 0).
+    private const float SpeedPenaltyPerSatellite = 0.01f;
 
     public readonly Dictionary<CharacterType, int> killCounter = new Dictionary<CharacterType, int>(2);
 
@@ -173,6 +175,18 @@ public class Player : Character
 
     }
 
+    private float GetSatelliteSpeedMultiplier()
+    {
+        int count = 0;
+        foreach (var satellite in listSatellites)
+        {
+            if (satellite != null && satellite.isActiveAndEnabled && !satellite.isDead)
+                count++;
+        }
+
+        return Mathf.Max(0f, 1f - SpeedPenaltyPerSatellite * count);
+    }
+
     private void UpdateSatelliteHealthLoss()
     {
         int healthLoss = 0;
@@ -220,7 +234,7 @@ public class Player : Character
         if (inputDirection.magnitude > 0.1f) // If the player is providing input  
         {
             // Smoothly adjust direction instead of instantly snapping to input 
-            velocity = Vector2.Lerp(velocity, inputDirection * maxSpeed, driveForce * Time.fixedDeltaTime);
+            velocity = Vector2.Lerp(velocity, inputDirection * (maxSpeed * GetSatelliteSpeedMultiplier()), driveForce * Time.fixedDeltaTime);
         } else
         {
             // Apply gradual deceleration (momentum effect)

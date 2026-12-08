@@ -54,7 +54,7 @@ MonoBehaviour:
       spawnRate: 6
       maxNumber: 3
     damageMultiplier: 1
-  - timeToTrigger: 80
+  - timeToTrigger: 60
     stageWinCondition:
       _serializedList: []
     units:
@@ -75,7 +75,7 @@ MonoBehaviour:
       spawnRate: 8
       maxNumber: 3
     damageMultiplier: 1
-  - timeToTrigger: 110
+  - timeToTrigger: 100
     stageWinCondition:
       _serializedList: []
     units:
@@ -96,7 +96,7 @@ MonoBehaviour:
       spawnRate: 5
       maxNumber: 3
     damageMultiplier: 1
-  - timeToTrigger: 180
+  - timeToTrigger: 140
     stageWinCondition:
       _serializedList: []
     units:
@@ -117,7 +117,7 @@ MonoBehaviour:
       spawnRate: 8
       maxNumber: 3
     damageMultiplier: 1
-  - timeToTrigger: 210
+  - timeToTrigger: 180
     stageWinCondition:
       _serializedList:
       - Key: 2

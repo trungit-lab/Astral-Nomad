@@ -48,12 +48,25 @@ public class StageSystem : FastSingleton<StageSystem>
 
     private void Start()
     {
-        tutorialStageData.stageSystem = instance;
-        tutorialStageData.player = player;
-        _tutorialStageSystem = new TutorialStageSystem(tutorialStageData);
+        // GameManager.Start may already have called StartGame (Next / Replay reload).
+        if (_tutorialStageSystem != null)
+            return;
+
+        EnsureTutorialStageSystem();
 
         var gameStage = _tutorialStageSystem.IsCompleted ? GameStageTypes.Normal : GameStageTypes.Tutorial;
         InitGame(gameStage, GetTutorialStageIndex());
+    }
+
+    // Unity does not order Start() between objects, so StartGame can run before Start.
+    private void EnsureTutorialStageSystem()
+    {
+        if (_tutorialStageSystem != null)
+            return;
+
+        tutorialStageData.stageSystem = instance;
+        tutorialStageData.player = player;
+        _tutorialStageSystem = new TutorialStageSystem(tutorialStageData);
     }
 
     private int GetTutorialStageIndex()
@@ -64,21 +77,9 @@ public class StageSystem : FastSingleton<StageSystem>
         if (SaveManager.Instance.save.mapLevelIndices != null && SaveManager.Instance.save.mapLevelIndices.Count >0)
             currentMapIndex = GameData.selectedLvIndex;
 
-        switch (currentMapIndex)
-        {
-            case 0: return 0;
-            case 1: return 1;
-            case 2: return 2;
-            case 3: return 3;
-            case 4:
-            case 5:
-            case 6:
-            case 7:
-            case 8:
-            case 9:
-            case 10:
-                return 4;
-        }
+        // Level n plays listMaps[n]; when that stage is missing, fall back to the last one.
+        if (listMaps != null && listMaps.Count > 0)
+            return Mathf.Clamp(currentMapIndex, 0, listMaps.Count - 1);
 
         return currentMapIndex;
     }
@@ -236,6 +237,7 @@ public class StageSystem : FastSingleton<StageSystem>
 
     public void StartGame()
     {
+        EnsureTutorialStageSystem();
         var gameStage = _tutorialStageSystem.IsCompleted ? GameStageTypes.Normal : GameStageTypes.Tutorial;
         InitGame(gameStage, GetTutorialStageIndex());
         gameTimer = 0f;
@@ -297,6 +299,23 @@ public class StageSystem : FastSingleton<StageSystem>
 
         Vector3 spawnPosition = (Vector2)player.tf.position + offset;
         Character c = ObjectPool.Instance.SpawnFromPool(characterType, spawnPosition, Quaternion.identity);
+
+        if (c == null)
+        {
+            // The pool is missing or has no prefab (e.g. boss data was set after the pools were built).
+            // Report it and rebuild the boss pool once instead of letting the spawn coroutine die silently.
+            SpawnPlanets.instance.CharacterInfos.TryGetValue(characterType, out var info);
+            Logs.Error($"SpawnUnit: cannot spawn {characterType} (info: {(info ? info.name : "null")}, prefab: {(info && info.characterPrefab ? info.characterPrefab.name : "null")})");
+
+            if (characterType == CharacterType.Boss)
+            {
+                ObjectPool.Instance.InitializePools(characterType, 1);
+                c = ObjectPool.Instance.SpawnFromPool(characterType, spawnPosition, Quaternion.identity);
+            }
+
+            if (c == null)
+                return;
+        }
 
         c.Init(characterType);
 

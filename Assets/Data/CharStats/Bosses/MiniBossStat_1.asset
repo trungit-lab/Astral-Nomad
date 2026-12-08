@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: MiniBossStat_1
   m_EditorClassIdentifier: 
   objectName: MiniBoss_1
-  baseHp: 1000
+  baseHp: 600
   baseCollisionDamage: 10
   hardness: 1
   massRequired: 100000

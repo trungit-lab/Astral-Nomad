@@ -2,7 +2,6 @@ using NQTrung;
 using Solar;
 using System;
 using System.Collections;
-using UnityEditor.U2D.Aseprite;
 using UnityEngine;
 using UnityEngine.Serialization;
 
@@ -57,8 +56,20 @@ public class GameManager : SingletonMono<GameManager>
         _player.gameObject.SetActive(false);
     }
 
+    private GameState _stateBeforePause = GameState.InGame;
+
+    // Leaves Pause and returns to the state the game was paused from.
+    public void ResumeFromPause()
+    {
+        if (gameCurrentState == GameState.Pause)
+            gameCurrentState = _stateBeforePause;
+    }
+
     public void ChangeGameState(GameState gameState)
     {
+        if (gameState == GameState.Pause && gameCurrentState != GameState.Pause)
+            _stateBeforePause = gameCurrentState;
+
         gameCurrentState = gameState;
         
         if (gameState == GameState.Win)
