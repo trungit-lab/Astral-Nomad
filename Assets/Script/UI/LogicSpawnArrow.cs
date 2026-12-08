@@ -39,7 +39,7 @@ public class LogicSpawnArrow : MonoBehaviour
             SeachForAsteroid = true;
             scaleAttempt = 0;
             targetLocked = false;
-            TutorialLogic.instance.FindPlanet = true;
+            if (TutorialLogic.instance != null) TutorialLogic.instance.FindPlanet = true;
         }
 
         if (SaveManager.Instance.save.countPress == 7 && !SeachForAsteroid2)
@@ -47,7 +47,7 @@ public class LogicSpawnArrow : MonoBehaviour
             SeachForAsteroid2 = true;
             scaleAttempt = 0;
             targetLocked = false;
-            TutorialLogic.instance.FindPlanet = true;
+            if (TutorialLogic.instance != null) TutorialLogic.instance.FindPlanet = true;
         }
 
         //if (TutorialLogic.instance.FindPlanet && !targetLocked)
@@ -145,7 +145,7 @@ public class LogicSpawnArrow : MonoBehaviour
         {
             targetLocked = false;
             circleCollider.radius = 0;
-            TutorialLogic.instance.FindPlanet = true;
+            if (TutorialLogic.instance != null) TutorialLogic.instance.FindPlanet = true;
         }
     }
 

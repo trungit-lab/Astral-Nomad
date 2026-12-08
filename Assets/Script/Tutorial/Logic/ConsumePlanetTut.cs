@@ -3,34 +3,49 @@ using NQTrung;
 public class ConsumePlanetTut : BaseLogicTut
 {
     private bool _onConsume = false;
+    private int _lastSatelliteCount;
+    private Player _player;
 
     public override IEnumerator Run(StepData stepData)
     {
         var stageData = StageData;
+        _player = stageData.player;
 
         // wait
-        while (stageData.player.listSatellites.Count < stepData.minSatelliteRequired)
+        while (_player.listSatellites.Count < stepData.minSatelliteRequired)
         {
             yield return null;
         }
 
         _onConsume = false;
-        stageData.player.onSatteliteChange += OnConsume;
-        
-        stageData.inGamePanel.consumeBtn.gameObject.SetActive(true);
+        _lastSatelliteCount = _player.listSatellites.Count;
 
-        while (false == _onConsume)
+        var consumeBtn = stageData.inGamePanel.consumeBtn;
+        // InGamePanel registers its absorb listener first, so by the time this runs
+        // the satellite has already been removed if the consume actually happened.
+        consumeBtn.onClick.AddListener(OnConsumeClicked);
+        consumeBtn.gameObject.SetActive(true);
+
+        try
         {
-            yield return null;
+            while (false == _onConsume)
+            {
+                _lastSatelliteCount = _player.listSatellites.Count;
+                yield return null;
+            }
+        }
+        finally
+        {
+            consumeBtn.onClick.RemoveListener(OnConsumeClicked);
         }
 
         Logs.Info("ConsumePlanetTut Done");
-        stageData.inGamePanel.consumeBtn.gameObject.SetActive(false);
-        
+        consumeBtn.gameObject.SetActive(false);
     }
 
-    private void OnConsume()
+    private void OnConsumeClicked()
     {
-        _onConsume = true;
+        if (_player.listSatellites.Count < _lastSatelliteCount)
+            _onConsume = true;
     }
 }

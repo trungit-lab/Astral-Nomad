@@ -13,7 +13,12 @@ public abstract class BaseLogicTut : ITutorialStepLogic
         var dir = Random.insideUnitCircle.normalized * radius;
 
         Vector3 spawnPosition = (Vector2)StageData.player.tf.position + dir;
-        Character c = ObjectPool.Instance.SpawnFromPool(CharacterType.Planet, spawnPosition, Quaternion.identity);
+        Character c = ObjectPool.Instance.SpawnFromPool(charType, spawnPosition, Quaternion.identity);
+        if (c == null)
+        {
+            Debug.LogError($"[Tutorial] Cannot spawn {charType}: no prefab/pool for this type");
+            return null;
+        }
 
         c.Init(charType);
 
