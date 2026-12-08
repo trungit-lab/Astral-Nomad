@@ -59,8 +59,9 @@ public class TutorialStageSystem
     /// </summary>
     private void PrepareTutorial()
     {
+        // resume from the saved step; fall back to the first step if the save is invalid
         _tutorialStep = TutorialStep;
-        if (!IsCompleted) _tutorialStep = 0;
+        if (_tutorialStep < 0 || _tutorialStep >= _stageData.configData.steps.Length) _tutorialStep = 0;
 
         _inGamePanel = HUDSystem.Instance.Show<InGamePanel>();
         _inGamePanel.joystick.gameObject.SetActive(false);

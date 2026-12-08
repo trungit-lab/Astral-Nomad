@@ -70,7 +70,7 @@ public class SettingUI : FastSingleton<SettingUI>
         OnButtonPress(SettingBt, () =>
         {
             UISetting.SetActive(true);
-            TutorialLogic.instance.Set0InOther = true;
+            if (TutorialLogic.instance != null) TutorialLogic.instance.Set0InOther = true;
             Time.timeScale = 0;
         });
     }
@@ -78,7 +78,7 @@ public class SettingUI : FastSingleton<SettingUI>
     public void BackHomeBtFeature()
     {
         AudioManager.instance.PlaySoundBt(gameObject);
-        TutorialLogic.instance.Set0InOther = false;
+        if (TutorialLogic.instance != null) TutorialLogic.instance.Set0InOther = false;
         Time.timeScale = 1;
         UISetting.SetActive(false);
     }
