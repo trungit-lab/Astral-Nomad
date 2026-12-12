@@ -55,6 +55,24 @@ public class Player : Character
     [SerializeField]
     private UnityEngine.Object _lineRendererPrefab;
 
+    // Orbit ring drawn for each satellite (centered on the player, passing through the satellite),
+    // tinted by the satellite's tier (LevelStatIndex). Index 0 = tier 1.
+    [SerializeField]
+    private Color[] _satelliteTierColors =
+    {
+        new Color(0.85f, 0.85f, 0.85f, 1f), // Tier 1 - white/gray
+        new Color(0.35f, 0.90f, 0.40f, 1f), // Tier 2 - green
+        new Color(0.30f, 0.60f, 1.00f, 1f), // Tier 3 - blue
+        new Color(0.75f, 0.40f, 1.00f, 1f), // Tier 4 - purple
+        new Color(1.00f, 0.75f, 0.20f, 1f), // Tier 5 - gold
+    };
+
+    [SerializeField, Range(16, 128)]
+    private int _orbitRingSegments = 64;
+
+    private Vector3[] _orbitRingUnitCircle;
+    private Vector3[] _orbitRingBuffer;
+
     public float maxSpeedInput = 3f;
 
     private int _lineCount = 0;
@@ -155,7 +173,8 @@ public class Player : Character
                 _lineRendererPrefab.Use(out var go);
 
                 var lineRenderer = go.GetComponent<LineRenderer>();
-                lineRenderer.positionCount = 2;
+                lineRenderer.useWorldSpace = true;
+                lineRenderer.loop = true;
 
                 _lstRenderLines.Add(lineRenderer);
                 lineCount++;
@@ -166,13 +185,54 @@ public class Player : Character
         if (satellitesCount == 0)
             return;
 
+        EnsureOrbitRingBuffers();
+
+        var center = tf.position;
         for (int i = 0; i < satellitesCount; i++)
         {
-            _lstRenderLines[i].SetPosition(0, tf.position);
-            _lstRenderLines[i].SetPosition(1, listSatellites[i].tf.position);
+            var satellite = listSatellites[i];
+            var ring = _lstRenderLines[i];
+
+            if (satellite == null)
+            {
+                ring.positionCount = 0;
+                continue;
+            }
+
+            var radius = Vector2.Distance(center, satellite.tf.position);
+            for (int p = 0; p < _orbitRingBuffer.Length; p++)
+                _orbitRingBuffer[p] = center + _orbitRingUnitCircle[p] * radius;
+
+            ring.positionCount = _orbitRingBuffer.Length;
+            ring.SetPositions(_orbitRingBuffer);
+
+            var color = GetSatelliteTierColor(satellite.LevelStatIndex);
+            ring.startColor = color;
+            ring.endColor = color;
         }
+    }
 
+    private void EnsureOrbitRingBuffers()
+    {
+        int segments = Mathf.Max(16, _orbitRingSegments);
+        if (_orbitRingUnitCircle != null && _orbitRingUnitCircle.Length == segments)
+            return;
 
+        _orbitRingUnitCircle = new Vector3[segments];
+        _orbitRingBuffer = new Vector3[segments];
+        for (int i = 0; i < segments; i++)
+        {
+            float angle = 2f * Mathf.PI * i / segments;
+            _orbitRingUnitCircle[i] = new Vector3(Mathf.Cos(angle), Mathf.Sin(angle), 0f);
+        }
+    }
+
+    private Color GetSatelliteTierColor(int tierIndex)
+    {
+        if (_satelliteTierColors == null || _satelliteTierColors.Length == 0)
+            return Color.white;
+
+        return _satelliteTierColors[Mathf.Clamp(tierIndex, 0, _satelliteTierColors.Length - 1)];
     }
 
     private float GetSatelliteSpeedMultiplier()
