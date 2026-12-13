@@ -1,0 +1,6 @@
+{
+    "id": "TC-DISP-03",
+    "status": "Không đạt",
+    "actual": "Renderer hồng: pink=FX_bullet_Boss/null-material | thời gian thực 0s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

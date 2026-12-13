@@ -1,0 +1,6 @@
+{
+    "id": "TC-PAUSE-01",
+    "status": "Không đạt",
+    "actual": "đồng hồ đúng; gameCurrentState kẹt ở Pause sau Continue (Pause); timeScale ≥ 1 | #1 frozen=True advance=True state=Pause timeScale=1,2 ; #2 frozen=True advance=True state=Pause timeScale=1,2 ; #3 frozen=True advance=True state=Pause timeScale=1,2 ; #4 frozen=True advance=True state=Pause timeScale=1,2 ; #5 frozen=True advance=True state=Pause timeScale=1,2 ; exception trong ca: 1 (đầu tiên: MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.\nYour script should either check if it is ) ; thời gian thực 22s",
+    "evidence": "Reports/ClientTest/TC-PAUSE-01/after_cycles.png; Reports/ClientTest/logs/unity-playmode.log"
+}

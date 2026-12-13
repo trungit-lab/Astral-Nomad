@@ -1,0 +1,6 @@
+{
+    "id": "TC-QUEST-03",
+    "status": "Đạt",
+    "actual": "xong=False đã nhận=False: nút không bấm được, tiền +0 (mong đợi +0) | xong=False đã nhận=True: nút không bấm được, tiền +0 (mong đợi +0) | xong=True đã nhận=False: nút bấm được, tiền +1000 (mong đợi +1000) | xong=True đã nhận=True: nút không bấm được, tiền +0 (mong đợi +0) | thời gian thực 13s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

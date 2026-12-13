@@ -1,0 +1,6 @@
+{
+    "id": "TC-PAUSE-03",
+    "status": "Không đạt",
+    "actual": "gameCurrentState = Pause sau Continue (mong đợi InGame): lỗi 'kẹt Pause' còn tồn tại ở mức trạng thái; timeScale=1,2, gameTimer vẫn chạy | canControl=True isGameRunning=True timeScale=1,2 ; exception trong ca: 1 (đầu tiên: MissingReferenceException: The object of type 'UnityEngine.UI.Image' has been destroyed but you are still trying to access it.\nYour script should either check i) ; thời gian thực 6s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

@@ -1,0 +1,6 @@
+{
+    "id": "TC-AUDIO-04",
+    "status": "Không đạt",
+    "actual": "bắn:có, trúng:có, nổ:có, thắng:KHÔNG, thua:có (ghi nhận bằng nguồn phát isPlaying trong cửa sổ quan sát) | clip SFX đã thấy: Click Button,Bullet Shooting,Hit Sound 2,Hit Sound 1,Destroyed Sound,Hit Sound 3,Defeat Sound ; thời gian thực 37s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

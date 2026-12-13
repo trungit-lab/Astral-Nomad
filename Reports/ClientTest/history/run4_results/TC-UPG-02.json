@@ -1,0 +1,6 @@
+{
+    "id": "TC-UPG-02",
+    "status": "Đạt",
+    "actual": "tiền 49 (giá 50): nút không tương tác, Lv1, còn 49 ✓ | tiền 50 (giá 50): bấm được, Lv2, còn 0 ✓ | tiền 51 (giá 50): bấm được, Lv2, còn 1 ✓ | thời gian thực 11s",
+    "evidence": "Reports/ClientTest/TC-UPG-02/buy_exact.png; Reports/ClientTest/logs/unity-playmode.log"
+}

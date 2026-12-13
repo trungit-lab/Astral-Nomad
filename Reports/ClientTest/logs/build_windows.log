@@ -1,0 +1,5 @@
+Unity 6000.3.9f1 -batchmode -executeMethod ClientBuild.Windows (scenes from EditorBuildSettings, StandaloneWindows64)
+exit code 3 (BuildResult != Succeeded)
+Assets\Script\GameManager.cs(5,19): error CS0234: The type or namespace name 'U2D' does not exist in the namespace 'UnityEditor' (are you missing an assembly reference?)
+Assets\Script\UI\LosePanel.cs(6,19): error CS0234: The type or namespace name 'U2D' does not exist in the namespace 'UnityEditor' (are you missing an assembly reference?)
+[CT-BUILD] result=Failed errors=3 warnings=18 size=0 time=00:00:29.1254684

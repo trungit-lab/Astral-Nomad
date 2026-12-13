@@ -1,0 +1,6 @@
+{
+    "id": "TC-MAP-10",
+    "status": "Đạt",
+    "actual": "Thắng lại level 2 khi đã mở tới 6 → vẫn 5 | thời gian thực 5s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

@@ -1,0 +1,6 @@
+{
+    "id": "TC-AUDIO-04",
+    "status": "Đạt",
+    "actual": "bắn:có, trúng:có, nổ:có, thắng:có, thua:có | clip SFX đã thấy: Click Button,Bullet Shooting,Hit Sound 3,Hit Sound 2,Hit Sound 1,Destroyed Sound,Big Bang,Victory Sound,Defeat Sound ; exception trong ca: 1 (đầu tiên: MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.\nYour script should either check if it is ) ; thời gian thực 45s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

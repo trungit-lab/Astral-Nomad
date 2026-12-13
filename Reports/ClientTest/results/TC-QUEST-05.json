@@ -1,0 +1,6 @@
+{
+    "id": "TC-QUEST-05",
+    "status": "Đạt",
+    "actual": "Sang ngày mới: tiến độ về 0 và cờ đã nhận được xoá | sau sang ngày mới: AbsorbStardust=0, cờ đã nhận còn=False, nút claim tương tác=False ; thời gian thực 3s",
+    "evidence": "Reports/ClientTest/TC-QUEST-05/new_day.png; Reports/ClientTest/logs/unity-playmode.log"
+}

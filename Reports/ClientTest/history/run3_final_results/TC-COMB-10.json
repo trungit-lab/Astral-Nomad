@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-10",
+    "status": "Không đạt",
+    "actual": "ortho=22 warning=True arena=False | ortho tối đa=22 bossWarning=True arena=False ; thời gian thực 0s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

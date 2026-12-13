@@ -1,0 +1,6 @@
+{
+    "id": "TC-PERF-01",
+    "status": "Đạt",
+    "actual": "Menu: trung bình 16,7 ms/frame, tệ nhất 21 ms (Editor, batchmode, targetFrameRate 60) | thời gian thực 13s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

@@ -1,0 +1,6 @@
+{
+    "id": "TC-MENU-07",
+    "status": "Đạt",
+    "actual": "Back về OpenPanel | thời gian thực 3s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

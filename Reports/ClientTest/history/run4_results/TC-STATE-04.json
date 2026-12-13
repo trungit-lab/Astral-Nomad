@@ -1,0 +1,6 @@
+{
+    "id": "TC-STATE-04",
+    "status": "Đạt",
+    "actual": "WinPanel hiện, InGamePanel ẩn, Player ẩn | thời gian thực 5s",
+    "evidence": "Reports/ClientTest/TC-STATE-04/win.png; Reports/ClientTest/logs/unity-playmode.log"
+}

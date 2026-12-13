@@ -1,0 +1,6 @@
+{
+    "id": "TC-REG-F",
+    "status": "Đạt",
+    "actual": "0 .meta còn dấu xung đột; Fx_DangerZone có 1 instance; 0 TMP thiếu font | Fx_DangerZone instance trong scene=1; TMP font null=0 ; thời gian thực 18s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

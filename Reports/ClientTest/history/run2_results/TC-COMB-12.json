@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-12",
+    "status": "Đạt",
+    "actual": "min/max khoảng nghỉ chiêu = 2/3; 50%: [2,01,3,00] bình thường; 50%: [1,00,1,50] giảm nửa; 49%: [1,00,1,47] giảm nửa | thời gian thực 2s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

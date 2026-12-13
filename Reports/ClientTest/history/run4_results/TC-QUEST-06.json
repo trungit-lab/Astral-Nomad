@@ -1,0 +1,6 @@
+{
+    "id": "TC-QUEST-06",
+    "status": "Đạt",
+    "actual": "QuestAll: sau 5 nhận chưa bấm được, sau 6 bấm được; tổng +12000 | thời gian thực 5s",
+    "evidence": "Reports/ClientTest/TC-QUEST-06/quest_all.png; Reports/ClientTest/logs/unity-playmode.log"
+}

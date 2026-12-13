@@ -1,0 +1,6 @@
+{
+    "id": "TC-QUEST-02",
+    "status": "Đạt",
+    "actual": "AbsorbStardust tăng 113 sau 20 s chơi | exception trong ca: 2 (đầu tiên: MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.\nYour script should either check if it is ) ; thời gian thực 20s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

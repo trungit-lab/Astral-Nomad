@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-14",
+    "status": "Đạt",
+    "actual": "mass 9: cộng 0, hiển thị 0, mong đợi 0 | mass 10: cộng 1, hiển thị 1, mong đợi 1 | mass 11: cộng 1, hiển thị 1, mong đợi 1 | mass 100: cộng 10, hiển thị 10, mong đợi 10 | thời gian thực 21s",
+    "evidence": "Reports/ClientTest/TC-COMB-14/win_reward.png; Reports/ClientTest/logs/unity-playmode.log"
+}

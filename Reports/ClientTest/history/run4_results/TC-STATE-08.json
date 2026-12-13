@@ -1,0 +1,6 @@
+{
+    "id": "TC-STATE-08",
+    "status": "Đạt",
+    "actual": "Replay: InGame, DataStage-1 | thời gian thực 6s",
+    "evidence": "Reports/ClientTest/TC-STATE-08/replay.png; Reports/ClientTest/logs/unity-playmode.log"
+}

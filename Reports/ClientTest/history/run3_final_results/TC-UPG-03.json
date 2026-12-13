@@ -1,0 +1,6 @@
+{
+    "id": "TC-UPG-03",
+    "status": "Đạt",
+    "actual": "speed: Lv1→2 trừ 50 ✓ | controllability: Lv1→2 trừ 50 ✓ | massGained: Lv1→2 trừ 50 ✓ | dmgResistance: Lv1→2 trừ 50 ✓ | shieldPower: Lv1→2 trừ 100 ✓ | shieldRecoverRate: Lv1→2 trừ 100 ✓ | technologyBoost: Lv1→2 trừ 100 ✓ | moreUnit: Lv1→2 trừ 5000 ✓ | pointRate: Lv1→2 trừ 100 ✓ | thời gian thực 6s",
+    "evidence": "Reports/ClientTest/TC-UPG-03/after_buy_all.png; Reports/ClientTest/logs/unity-playmode.log"
+}

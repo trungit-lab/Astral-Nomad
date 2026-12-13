@@ -1,0 +1,6 @@
+{
+    "id": "TC-STATE-09",
+    "status": "Đạt",
+    "actual": "Next: vào level 2, DataStage-2 | thời gian thực 6s",
+    "evidence": "Reports/ClientTest/TC-STATE-09/next_level.png; Reports/ClientTest/logs/unity-playmode.log"
+}

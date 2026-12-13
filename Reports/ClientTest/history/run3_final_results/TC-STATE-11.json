@@ -1,0 +1,6 @@
+{
+    "id": "TC-STATE-11",
+    "status": "Đạt",
+    "actual": "LosePanel hiện (levelUpStillOpen=True); sau về Menu timeScale=1,2 | levelUpOpen=True timeScale=0 ; losePanel=True levelUpStillOpen=True timeScaleAtLose=0 timeScaleAfterMenu=1,2 ; thời gian thực 7s",
+    "evidence": "Reports/ClientTest/TC-STATE-11/lose_over_levelup.png; Reports/ClientTest/logs/unity-playmode.log"
+}

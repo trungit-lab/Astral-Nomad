@@ -1,0 +1,6 @@
+{
+    "id": "TC-QUEST-01",
+    "status": "Đạt",
+    "actual": "6 nhiệm vụ + QuestAll (cấu hình 7 mục) | thời gian thực 4s",
+    "evidence": "Reports/ClientTest/TC-QUEST-01/quests.png; Reports/ClientTest/logs/unity-playmode.log"
+}

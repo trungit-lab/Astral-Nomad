@@ -1,0 +1,6 @@
+{
+    "id": "TC-DISP-02",
+    "status": "Không đạt",
+    "actual": "Ngoại lệ trong lúc test: NullReferenceException: Object reference not set to an instance of an object | Map blank: Cloud (1920x2500) ; thời gian thực 11s",
+    "evidence": "Reports/ClientTest/TC-DISP-02/map.png; Reports/ClientTest/TC-DISP-02/setting.png; Reports/ClientTest/logs/unity-playmode.log"
+}

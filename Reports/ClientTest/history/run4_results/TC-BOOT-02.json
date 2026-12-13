@@ -1,0 +1,6 @@
+{
+    "id": "TC-BOOT-02",
+    "status": "Đạt",
+    "actual": "File data.ss tạo mới, mapIndex=0, level=0, 9 nâng cấp Lv1, tiền 0 | thời gian thực 2s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

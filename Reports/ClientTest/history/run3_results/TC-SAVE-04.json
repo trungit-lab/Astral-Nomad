@@ -1,0 +1,6 @@
+{
+    "id": "TC-SAVE-04",
+    "status": "Đạt",
+    "actual": "Save rác → game vào Menu với save mới, đã ghi đè file hợp lệ | exception trong ca: 1 (đầu tiên: IOException: Sharing violation on path C:\\Users\\trung\\AppData\\LocalLow\\SVPlanetOracleIsolation\\CB-A01-20261010\\data.ss | System.IO.FileStream..ctor (System.Stri) ; thời gian thực 3s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

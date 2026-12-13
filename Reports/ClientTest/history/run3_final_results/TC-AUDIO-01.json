@@ -1,0 +1,6 @@
+{
+    "id": "TC-AUDIO-01",
+    "status": "Không đạt",
+    "actual": "isPlaying=False clip=null | thời gian thực 5s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

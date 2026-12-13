@@ -1,0 +1,6 @@
+{
+    "id": "TC-PAUSE-01",
+    "status": "Đạt",
+    "actual": "5 vòng Pause/Continue: đồng hồ dừng/chạy đúng, state InGame, timeScale ≥ 1 | #1 frozen=True advance=True state=InGame timeScale=3 ; #2 frozen=True advance=True state=InGame timeScale=3 ; #3 frozen=True advance=True state=InGame timeScale=3 ; #4 frozen=True advance=True state=InGame timeScale=3 ; #5 frozen=True advance=True state=InGame timeScale=3 ; thời gian thực 23s",
+    "evidence": "Reports/ClientTest/TC-PAUSE-01/after_cycles.png; Reports/ClientTest/logs/unity-playmode.log"
+}

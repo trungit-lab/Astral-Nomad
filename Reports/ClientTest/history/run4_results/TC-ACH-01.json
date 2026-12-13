@@ -1,0 +1,6 @@
+{
+    "id": "TC-ACH-01",
+    "status": "Không đạt",
+    "actual": "hiển thị -1 / định nghĩa 8 (DisplayallAchive có được gọi khi mở panel?) | thời gian thực 8s",
+    "evidence": "Reports/ClientTest/TC-ACH-01/achievements.png; Reports/ClientTest/logs/unity-playmode.log"
+}

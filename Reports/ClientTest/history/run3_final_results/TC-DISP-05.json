@@ -1,0 +1,6 @@
+{
+    "id": "TC-DISP-05",
+    "status": "Không test được",
+    "actual": "Đánh giá bằng mắt trên ảnh chụp (xem báo cáo) — chưa kết luận tự động | thời gian thực 0s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

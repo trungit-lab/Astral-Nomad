@@ -1,0 +1,6 @@
+{
+    "id": "TC-STATE-03",
+    "status": "Không đạt",
+    "actual": "Sau Continue: state=Pause (mong đợi InGame), timeScale=1,2, gameTimer tăng | state=Pause timeScale=1,2 gameTimer 3,04→4,26 player.canControl=True ; thời gian thực 7s",
+    "evidence": "Reports/ClientTest/TC-STATE-03/continued.png; Reports/ClientTest/logs/unity-playmode.log"
+}

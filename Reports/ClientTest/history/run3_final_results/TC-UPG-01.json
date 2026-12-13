@@ -1,0 +1,6 @@
+{
+    "id": "TC-UPG-01",
+    "status": "Đạt",
+    "actual": "9 thẻ, 9 loại khác nhau | thời gian thực 4s",
+    "evidence": "Reports/ClientTest/TC-UPG-01/upgrade_panel.png; Reports/ClientTest/logs/unity-playmode.log"
+}

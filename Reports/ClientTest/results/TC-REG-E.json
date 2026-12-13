@@ -1,0 +1,6 @@
+{
+    "id": "TC-REG-E",
+    "status": "Đạt",
+    "actual": "listMaps = 10, đúng thứ tự DataStage-1..10; phase cuối có Boss (maxNumber 1) và điều kiện KillBoss | thời gian thực 2s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

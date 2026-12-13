@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-04",
+    "status": "Đạt",
+    "actual": "Bảng mở (timeScale 0, 3 thẻ), chọn thẻ → ẩn, timeScale 1, kỹ năng 0→1 | timeScale khi mở=0 số thẻ=3 clickable=True ; thời gian thực 7s",
+    "evidence": "Reports/ClientTest/TC-COMB-04/levelup.png; Reports/ClientTest/TC-COMB-04/after_pick.png; Reports/ClientTest/logs/unity-playmode.log"
+}

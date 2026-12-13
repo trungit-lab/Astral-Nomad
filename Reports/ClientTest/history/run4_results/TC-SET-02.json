@@ -1,0 +1,6 @@
+{
+    "id": "TC-SET-02",
+    "status": "Đạt",
+    "actual": "Tắt SFX: không phát, -80 dB, lưu qua reload; bật lại phát được | thời gian thực 7s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

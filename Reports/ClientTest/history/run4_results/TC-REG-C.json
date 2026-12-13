@@ -1,0 +1,6 @@
+{
+    "id": "TC-REG-C",
+    "status": "Bị chặn",
+    "actual": "Dữ liệu đúng (S1:180 S2:180 S3:180 S4:180 S5:180 S6:180 S7:180 S8:180 S9:180 S10:150) nhưng không đo được mốc 179/181 s vì bot thua/hết giờ trước đó; số đo boss thật xem TC-PLAY | phase boss mỗi bộ: S1:180 S2:180 S3:180 S4:180 S5:180 S6:180 S7:180 S8:180 S9:180 S10:150 ; bot không tới 179 s (Thắng @192 s) ; exception trong ca: 2 (đầu tiên: MissingReferenceException: The object of type 'EnemyShooter' has been destroyed but you are still trying to access it.\nYour script should either check if it is ) ; thời gian thực 71s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

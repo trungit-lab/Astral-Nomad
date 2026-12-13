@@ -1,0 +1,6 @@
+{
+    "id": "TC-BOOT-01",
+    "status": "Đạt",
+    "actual": "Vào Menu, OpenPanel hiện, 0 exception | OpenPanel hiện sau 0,0 s thêm kể từ khi scene Main nạp xong ; panels= cached= scene OpenPanel objs=OpenPanel+ ; state=Menu openPanel=True music=none playing=False ; thời gian thực 3s",
+    "evidence": "Reports/ClientTest/TC-BOOT-01/menu.png; Reports/ClientTest/logs/unity-playmode.log"
+}

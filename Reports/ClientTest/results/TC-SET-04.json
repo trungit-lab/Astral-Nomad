@@ -1,0 +1,6 @@
+{
+    "id": "TC-SET-04",
+    "status": "Đạt",
+    "actual": "LanguageCount=0: exception=0, panel mở=True | LanguageCount=3: exception=0, panel mở=True | locales=3 ; thời gian thực 5s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

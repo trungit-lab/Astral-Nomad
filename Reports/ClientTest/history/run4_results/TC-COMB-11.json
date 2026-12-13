@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-11",
+    "status": "Đạt",
+    "actual": "Boss dùng kỹ năng 1 lần; laser 62 lần quét | abilityStarts=1 laserFrames=62 boss=SolarEaterBoss(Clone) ; thời gian thực 0s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

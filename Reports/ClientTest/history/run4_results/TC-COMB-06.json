@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-06",
+    "status": "Đạt",
+    "actual": "MaxHp 100→105, HP hiện tại 60→63 ≤ tối đa | maxHp 100→105; HP hiện tại 60→63 (buff BuffMaxHP) ; thời gian thực 2s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

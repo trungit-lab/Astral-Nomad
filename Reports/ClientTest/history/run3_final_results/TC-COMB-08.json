@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-08",
+    "status": "Không test được",
+    "actual": "Suy ra từ các lần bot chơi trong bước xử lý kết quả | thời gian thực 0s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

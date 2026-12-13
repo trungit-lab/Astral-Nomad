@@ -1,0 +1,6 @@
+{
+    "id": "TC-MAP-06",
+    "status": "Đạt",
+    "actual": "Level n → DataStage-n (n=1..10), listMaps=10, chỉ số vượt danh sách dùng bộ cuối không lỗi | 1:DataStage-1 2:DataStage-2 3:DataStage-3 4:DataStage-4 5:DataStage-5 6:DataStage-6 7:DataStage-7 8:DataStage-8 9:DataStage-9 10:DataStage-10 ; GetTutorialStageIndex(12)=9 ; thời gian thực 23s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

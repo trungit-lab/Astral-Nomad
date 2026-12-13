@@ -1,0 +1,6 @@
+{
+    "id": "TC-MAP-03",
+    "status": "Đạt",
+    "actual": "Level 1 mở, 2–10 khoá (1000000000); bấm level 2 không vào trận | thời gian thực 3s",
+    "evidence": "Reports/ClientTest/TC-MAP-03/map_locked.png; Reports/ClientTest/logs/unity-playmode.log"
+}

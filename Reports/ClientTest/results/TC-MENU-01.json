@@ -1,0 +1,6 @@
+{
+    "id": "TC-MENU-01",
+    "status": "Không đạt",
+    "actual": "playBtn:ok, questBtn:ok, achieBtn:hidden, upBtn:ok | thời gian thực 2s",
+    "evidence": "Reports/ClientTest/TC-MENU-01/menu.png; Reports/ClientTest/logs/unity-playmode.log"
+}

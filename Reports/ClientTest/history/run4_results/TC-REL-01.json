@@ -1,0 +1,6 @@
+{
+    "id": "TC-REL-01",
+    "status": "Đạt",
+    "actual": "Không lộ nút/bảng cheat | menu: []; upgrade: []; nút cheat tiền/reset hiển thị=False tên nút=[b]DarkMatterCheat,[b]ResetCheat ; thời gian thực 3s",
+    "evidence": "Reports/ClientTest/TC-REL-01/upgrade_cheat_buttons.png; Reports/ClientTest/logs/unity-playmode.log"
+}

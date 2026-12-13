@@ -1,0 +1,6 @@
+{
+    "id": "TC-PAUSE-02",
+    "status": "Đạt",
+    "actual": "Sau 2 lần Pause/Continue boss ra ở gameTimer 180,3 s | pause 2 lần; thua=False; bossAt=180,3; gameTimer=180,3 ; thời gian thực 68s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

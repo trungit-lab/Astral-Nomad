@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-16",
+    "status": "Đạt",
+    "actual": "Nút Replay/Map hiện (scale 1/1) | scale replay=1 map=1 exceptions=0 ; thời gian thực 6s",
+    "evidence": "Reports/ClientTest/TC-COMB-16/lose_buttons.png; Reports/ClientTest/logs/unity-playmode.log"
+}

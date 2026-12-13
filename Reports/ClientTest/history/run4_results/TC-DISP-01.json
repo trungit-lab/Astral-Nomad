@@ -1,0 +1,6 @@
+{
+    "id": "TC-DISP-01",
+    "status": "Không đạt",
+    "actual": "fontNull=0 dùngLiberation=91 | TMP=242 fontNull=0 theo font: LiberationSans SDF=91, bahnschrift-Regular SDF=67, bahnschrift-Condensed SDF=74, FiraSans-BlackItalic SDF=10 ; thời gian thực 2s",
+    "evidence": "Reports/ClientTest/TC-DISP-01/menu_fonts.png; Reports/ClientTest/logs/unity-playmode.log"
+}

@@ -1,0 +1,6 @@
+{
+    "id": "TC-AUDIO-05",
+    "status": "Không đạt",
+    "actual": "Thiếu clip (im lặng): music:IngameBG1, music:IngameBG2, music:MainBG1, music:MainBG2, music:EntityBattle | musicSound=[IngameBG1(no clip),IngameBG2(no clip),MainBG1(no clip),MainBG2(no clip),EntityBattle(no clip)] sfxSound=18 ; thời gian thực 2s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}

@@ -1,0 +1,6 @@
+{
+    "id": "TC-COMB-03",
+    "status": "Đạt",
+    "actual": "750→2, 1500→3, 2999→3, 3000→4 (cấp tối đa) | 750→2 1500→3 2999→3 3000→4 ; thời gian thực 3s",
+    "evidence": "Reports/ClientTest/logs/unity-playmode.log"
+}
