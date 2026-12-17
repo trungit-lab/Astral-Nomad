@@ -1,6 +1,6 @@
 using System;
 using System.IO;
-using System.Runtime.Serialization.Formatters.Binary;
+using Newtonsoft.Json;
 using UnityEngine;
 
 public class SaveManager : MonoBehaviour
@@ -11,8 +11,14 @@ public class SaveManager : MonoBehaviour
 
     // Fields
     public SaveState save;
-    private const string saveFileName = "/data.ss";
-    private BinaryFormatter formatter;
+    private const string saveFileName = "/data.json";
+
+    // Replace: lists/dictionaries created by the SaveState constructor are overwritten by the file's values, not appended to
+    private static readonly JsonSerializerSettings jsonSettings = new JsonSerializerSettings
+    {
+        ObjectCreationHandling = ObjectCreationHandling.Replace,
+        Formatting = Formatting.Indented
+    };
 
     // Actions
     public Action<SaveState> OnLoad;
@@ -20,9 +26,7 @@ public class SaveManager : MonoBehaviour
 
     private void Awake()
     {
-        Environment.SetEnvironmentVariable("MONO_REFLECTION_SERIALIZER", "yes");
         instance = this;
-        formatter = new BinaryFormatter();
 
         // Try and load the previous save state
         Load();
@@ -44,9 +48,9 @@ public class SaveManager : MonoBehaviour
             string filePath = Application.persistentDataPath + saveFileName;
             Debug.Log("Loading from: " + filePath);
 
-            FileStream file = new FileStream(filePath, FileMode.Open, FileAccess.Read);
-            save = (SaveState)formatter.Deserialize(file);
-            file.Close();
+            save = JsonConvert.DeserializeObject<SaveState>(File.ReadAllText(filePath), jsonSettings);
+            if (save == null)
+                throw new InvalidDataException("Empty save file");
 
             HandleObsoleteData();
 
@@ -55,7 +59,8 @@ public class SaveManager : MonoBehaviour
         }
         catch
         {
-            Debug.Log("Save file not found, let's create a new one!");
+            Debug.Log("Save file not found or unreadable, let's create a new one!");
+            save = null;
             Save();
         }
     }
@@ -70,9 +75,7 @@ public class SaveManager : MonoBehaviour
         save.lastSaveDate = DateTime.Now;
 
         // Open a file on our system, and write to it
-        FileStream file = new FileStream(Application.persistentDataPath + saveFileName, FileMode.OpenOrCreate, FileAccess.Write);
-        formatter.Serialize(file, save);
-        file.Close();
+        File.WriteAllText(Application.persistentDataPath + saveFileName, JsonConvert.SerializeObject(save, jsonSettings));
 
         OnSave?.Invoke(save);
     }
