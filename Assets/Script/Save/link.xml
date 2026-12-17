@@ -1,0 +1,9 @@
+<linker>
+  <!-- Newtonsoft.Json creates and fills these by reflection when loading data.json: keep their constructors and property setters from IL2CPP stripping -->
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="SaveState" preserve="all"/>
+    <type fullname="SatelliteData" preserve="all"/>
+    <type fullname="QuestSavedData" preserve="all"/>
+    <type fullname="QuestData" preserve="all"/>
+  </assembly>
+</linker>
