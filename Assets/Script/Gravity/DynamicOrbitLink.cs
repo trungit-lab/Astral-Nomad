@@ -15,6 +15,8 @@ public class DynamicOrbitLink : MonoBehaviour
 
     private readonly List<int> _listAbsorbQueue = new List<int>();
 
+    public bool IsReady => _player != null && _player.stats != null;
+
     public void Init(Character owner)
     {
         _player = GameManager.instance.Player;
@@ -69,13 +71,23 @@ public class DynamicOrbitLink : MonoBehaviour
         BecomeSatellite(absorbTarget);
     }
 
-    private void BecomeSatellite(Character absorbTarget)
+    // Re-links a satellite restored from the save file. Quest and stage counters are not counted again.
+    public bool RestoreSatellite(Character satellite)
+    {
+        if (!IsReady || satellite == null || _player.listSatellites.Count >= _player.TotalUnit)
+            return false;
+
+        satellite.transform.position = _player.transform.position + Vector3.right * 0.5f;
+        return BecomeSatellite(satellite, true);
+    }
+
+    private bool BecomeSatellite(Character absorbTarget, bool fromSave = false)
     {
         var pos = _player.transform.position;
         var dist = Vector2.Distance(absorbTarget.transform.position, pos);
 
         if (dist > _player.stats.absorbRadius || _player.listSatellites.Count >= _player.TotalUnit)
-            return;
+            return false;
 
         absorbTarget.rb.linearVelocity = Vector2.zero;
         absorbTarget.host = _player;
@@ -97,8 +109,11 @@ public class DynamicOrbitLink : MonoBehaviour
         }
 
         _player.UpdatePlanetsUI(0);
-        QuestCounterIds.LinkPlanets.UpdateQuestData(1);
-        StageDataTypes.MaxLinkPlanet.UpdateMaxData(_player.listSatellites.Count);
+        if (!fromSave)
+        {
+            QuestCounterIds.LinkPlanets.UpdateQuestData(1);
+            StageDataTypes.MaxLinkPlanet.UpdateMaxData(_player.listSatellites.Count);
+        }
 
         _player.SortSatellites();
 
@@ -117,6 +132,7 @@ public class DynamicOrbitLink : MonoBehaviour
 
         var tower = absorbTarget.GetComponent<Tower>();
         tower.StartScanAndFire();
+        return true;
     }
 
 }

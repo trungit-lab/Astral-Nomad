@@ -52,7 +52,9 @@ namespace Solar
             _skillNameTxt.text = canUpgrade ? $"{skillName} Lv{level}" : skillName;
 
             _skillDesTxt.text = skillDes;
-            _selectBtn.onClick?.AddListener(() =>
+            // The card is reused from a pool: drop the previous handler so one click applies one upgrade.
+            _selectBtn.onClick.RemoveAllListeners();
+            _selectBtn.onClick.AddListener(() =>
             {
                 _selectBtn.interactable = false;
                 GameManager.instance.Player.joystick.gameObject.SetActive(true);

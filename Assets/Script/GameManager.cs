@@ -111,7 +111,7 @@ public class GameManager : SingletonMono<GameManager>
             _player.PlayerNon();
         }
 
-        if (gameCurrentState != GameState.InGame && gameCurrentState != GameState.Pause)
+        if (gameCurrentState != GameState.InGame && gameCurrentState != GameState.Pause && gameCurrentState != GameState.FightBoss)
         {
             _player.gameObject.SetActive(false);
         }
