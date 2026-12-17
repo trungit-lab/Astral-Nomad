@@ -30,9 +30,9 @@ public class SaveState
     public float playerPositionZ { set; get; }
     public float massPlayer { set; get; }
 
-    // // For Satellites
-    // public List<SatelliteData> Satellite1 { get; set; }
-    // public List<SatelliteData> Satellite2 { get; set; }
+    // Satellites linked to the player when the run was saved. Optional so save files written before this field still load.
+    [field: System.Runtime.Serialization.OptionalField]
+    public List<SatelliteData> Satellites { get; set; }
 
     // For Pos Camera
     public float CamPosX { set; get; }
@@ -138,8 +138,7 @@ public class SaveState
         IsGetlostDone = false;
         IsProfessionalDone = false;
 
-        // Satellite1 = new List<SatelliteData>();
-        // Satellite2 = new List<SatelliteData>();
+        Satellites = new List<SatelliteData>();
 
         ownedDarkMatter = 0;
 
@@ -159,6 +158,7 @@ public class SaveState
 [System.Serializable]
 public class SatelliteData
 {
+    public int Type { get; set; }
     public float PositionX { get; set; }
     public float PositionY { get; set; }
     public float PositionZ { get; set; }

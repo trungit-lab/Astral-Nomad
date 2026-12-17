@@ -1,4 +1,6 @@
 using System;
+using System.Collections;
+using System.Collections.Generic;
 using System.IO;
 using System.Runtime.Serialization.Formatters.Binary;
 using UnityEngine;
@@ -80,6 +82,7 @@ public class SaveManager : MonoBehaviour
 
     private void HandleObsoleteData()
     {
+        save.Satellites ??= new List<SatelliteData>();
         save.speedUpgradeLv = Mathf.Max(save.speedUpgradeLv, 1);
         save.controllabilityUpgradeLv = Mathf.Max(save.controllabilityUpgradeLv, 1);
         save.massGainedUpgradeLv = Mathf.Max(save.massGainedUpgradeLv, 1);
@@ -139,53 +142,75 @@ public class SaveManager : MonoBehaviour
 
     public void SaveSatellites(Character player)
     {
-        // save.Satellite1.Clear();
-        // save.Satellite2.Clear();
-        // foreach (var satellite in player.listSatellites)
-        // {
-        //     save.Satellite1.Add(new SatelliteData
-        //     {
-        //         PositionX = satellite.transform.position.x,
-        //         PositionY = satellite.transform.position.y,
-        //         PositionZ = satellite.transform.position.z,
-        //         Mass = satellite.rb.mass
-        //     });
-        // }
+        if (save == null || player == null)
+            return;
 
-        // foreach (var satellite in player.satellites2)
-        // {
-        //     save.Satellite2.Add(new SatelliteData
-        //     {
-        //         PositionX = satellite.transform.position.x,
-        //         PositionY = satellite.transform.position.y,
-        //         PositionZ = satellite.transform.position.z,
-        //         Mass = satellite.rb.mass
-        //     });
-        // }
+        save.Satellites ??= new List<SatelliteData>();
+        save.Satellites.Clear();
+        foreach (var satellite in player.listSatellites)
+        {
+            if (satellite == null || !satellite.gameObject.activeInHierarchy)
+                continue;
+
+            var p = satellite.transform.position;
+            save.Satellites.Add(new SatelliteData
+            {
+                Type = (int)satellite.characterType,
+                PositionX = p.x,
+                PositionY = p.y,
+                PositionZ = p.z,
+                Mass = satellite.rb.mass
+            });
+        }
 
         Save();
     }
 
     public void LoadSatellites(Character player)
     {
-        if (save != null)
-        {
-            // player.listSatellites.Clear();
-            //
-            // foreach (var satelliteData in save.Satellite1)
-            // {
-            //     Character satellite = PoolingCharacter.instance.GetCharacterFromPool();
-            //     satellite.tf.position = new Vector3(satelliteData.PositionX, satelliteData.PositionY, satelliteData.PositionZ);
-            //     satellite.rb.mass = satelliteData.Mass;
-            // }
+        if (save?.Satellites == null || save.Satellites.Count == 0 || player == null)
+            return;
 
-            // player.satellites2.Clear();
-            // foreach (var satelliteData in save.Satellite2)
-            // {
-            //     Character satellite = PoolingCharacter.instance.GetCharacterFromPool();
-            //     satellite.tf.position = new Vector3(satelliteData.PositionX, satelliteData.PositionY, satelliteData.PositionZ);
-            //     satellite.rb.mass = satelliteData.Mass;
-            // }
+        StartCoroutine(RestoreSatellites(player, new List<SatelliteData>(save.Satellites)));
+    }
+
+    // Satellites are re-created once the run has started, then linked through the normal orbit path.
+    private IEnumerator RestoreSatellites(Character player, List<SatelliteData> satellites)
+    {
+        DynamicOrbitLink link = null;
+        float timeout = Time.realtimeSinceStartup + 10f;
+        while (Time.realtimeSinceStartup < timeout)
+        {
+            link = player.GetComponentInChildren<DynamicOrbitLink>(true);
+            if (link != null && link.IsReady && ObjectPool.Instance != null)
+                break;
+            yield return null;
+        }
+
+        if (link == null || !link.IsReady || ObjectPool.Instance == null)
+            yield break;
+
+        foreach (var data in satellites)
+        {
+            var type = (CharacterType)data.Type;
+            Character satellite = ObjectPool.Instance.SpawnFromPool(type, player.transform.position, Quaternion.identity);
+            if (satellite == null)
+            {
+                try { ObjectPool.Instance.InitializePools(type, 4); }
+                catch (System.Exception e) { Debug.LogWarning($"Cannot restore satellite {type}: {e.Message}"); continue; }
+                satellite = ObjectPool.Instance.SpawnFromPool(type, player.transform.position, Quaternion.identity);
+            }
+            if (satellite == null)
+                continue;
+
+            satellite.Init(type);
+            satellite.rb.mass = data.Mass;
+            satellite.GetComponent<UpdateStatusCharacter>()?.OnChangeMass((int)data.Mass);
+            if (!link.RestoreSatellite(satellite))
+            {
+                satellite.gameObject.SetActive(false);
+                break;
+            }
         }
     }
 }

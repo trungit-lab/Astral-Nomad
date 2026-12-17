@@ -81,32 +81,22 @@ public class LogicMassDamage : MonoBehaviour
             c1.CountPlayerKill(c2);
     }
 
+    // Shield loss of a shielded LifePlanet depends on what hits it; other colliders use their collision damage.
     private void logicMass(ref float target, Character c)
     {
-        //switch (c.characterType)
-        //{
-        //    case CharacterType.Meteoroid:
-        //        target -= MeteoroidDamage;
-        //        break;
-        //    case CharacterType.Asteroid:
-        //        target -= AsteroidDamage;
-        //        break;
-        //    case CharacterType.Planet:
-        //        target -= PlanetDamage;
-        //        break;
-        //    case CharacterType.LifePlanet:
-        //        target -= LifePlanetDamage;
-        //        break;
-        //    case CharacterType.GasGiant:
-        //        target -= GasGiantDamage;
-        //        break;
-        //    case CharacterType.Star:
-        //        target -= StarDamage;
-        //        break;
-        //    case CharacterType.NeutronStar:
-        //        target -= NeutronDamage;
-        //        break;
-        //}
+        float loss;
+        switch (c.characterType)
+        {
+            case CharacterType.Meteoroid: loss = MeteoroidDamage; break;
+            case CharacterType.Asteroid: loss = AsteroidDamage; break;
+            case CharacterType.Planet: loss = PlanetDamage; break;
+            case CharacterType.LifePlanet: loss = LifePlanetDamage; break;
+            case CharacterType.GasGiant: loss = GasGiantDamage; break;
+            case CharacterType.Star: loss = StarDamage; break;
+            case CharacterType.NeutronStar: loss = NeutronDamage; break;
+            default: loss = c.stats != null ? c.stats.baseCollisionDamage : 0f; break;
+        }
+        target = Mathf.Max(0f, target - loss);
     }
 
     public void SetDmgResistance(float value)

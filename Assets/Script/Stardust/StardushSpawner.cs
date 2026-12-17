@@ -166,8 +166,19 @@ public class StardushSpawner : MonoBehaviour
             InitializePool();
         }
 
-        GameObject obj = stardushPool[0];
-        stardushPool.RemoveAt(0);
+        // Take the first inactive piece; if every piece is on screen, grow the pool instead of moving a visible one.
+        int index = stardushPool.FindIndex(g => g != null && !g.activeSelf);
+        GameObject obj;
+        if (index >= 0)
+        {
+            obj = stardushPool[index];
+            stardushPool.RemoveAt(index);
+        }
+        else
+        {
+            obj = Instantiate(Mass, placePool);
+            obj.SetActive(false);
+        }
         stardushPool.Add(obj);
 
         if (isAutoPosition)
