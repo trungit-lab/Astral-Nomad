@@ -6,6 +6,32 @@ public class TheWorld : MonoBehaviour
     public float radius = 1f;
     public int pointCount = 40;
 
+    public Vector2 Center => transform.position;
+
+    // World-space radius of the inner face of the ring wall: the edge collider is drawn at
+    // `radius` in local space and has a thickness of edgeRadius, both scaled by the transform.
+    public float InnerRadius
+    {
+        get
+        {
+            var scale = transform.lossyScale;
+            float s = Mathf.Max(Mathf.Abs(scale.x), Mathf.Abs(scale.y));
+            var edge = GetComponent<EdgeCollider2D>();
+            float thickness = edge ? edge.edgeRadius : 0f;
+            return Mathf.Max(0f, (radius - thickness) * s);
+        }
+    }
+
+    // Keeps a circle of `bodyRadius` (world units) fully inside the ring.
+    public Vector2 ClampInside(Vector2 position, float bodyRadius, float margin = 0.25f)
+    {
+        float limit = Mathf.Max(0f, InnerRadius - bodyRadius - margin);
+        Vector2 offset = position - Center;
+        if (offset.sqrMagnitude <= limit * limit)
+            return position;
+        return Center + Vector2.ClampMagnitude(offset, limit);
+    }
+
     private void OnValidate()
     {
         GenerateCollider();
