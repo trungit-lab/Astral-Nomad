@@ -16,8 +16,29 @@ public class ArrowFindNearest : MonoBehaviour
     public List<QuestPointer> questPointers = new List<QuestPointer>();
     private Vector3 targetPosScreenPoint, playerScreenPos, direction, pointerScreenPos;
 
+    private void Start()
+    {
+        ResolveReferences();
+    }
+
+    // The player is instantiated at runtime by GameManager.Awake, so it cannot be
+    // assigned in the scene; resolve it (and the camera, if unset) from the runtime objects.
+    private bool ResolveReferences()
+    {
+        if (mainCamera == null)
+            mainCamera = Camera.main;
+
+        if (Player == null && GameManager.instance != null && GameManager.instance.Player != null)
+            Player = GameManager.instance.Player.gameObject;
+
+        return mainCamera != null && Player != null;
+    }
+
     private void Update()
     {
+        if (questPointers.Count == 0 || !ResolveReferences())
+            return;
+
         playerScreenPos = mainCamera.WorldToScreenPoint(Player.transform.position);
 
         for (int i = questPointers.Count - 1; i >= 0; i--)
