@@ -285,7 +285,7 @@ public class Player : Character
     {
         if (!canControl) return;
 
-        Vector2 inputDirection = joystick.Direction; // Get joystick input  
+        Vector2 inputDirection = DemoAutopilot.Active ? DemoAutopilot.Direction : joystick.Direction; // Get joystick input (or the recorded-demo autopilot)
 
         // currently controllability has 6 level: 100, 105, 110, 115, 120, 125
         // that makes drive force to be:           2    4    6    8    10   12
