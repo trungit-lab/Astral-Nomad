@@ -21,110 +21,120 @@ MonoBehaviour:
       _serializedList: []
     units:
     - characterType: 0
-      preSpawnCount: 5
-      spawnRate: 2
+      preSpawnCount: 12
+      spawnRate: 3
       maxNumber: 40
     - characterType: 2
-      preSpawnCount: 0
-      spawnRate: 50
-      maxNumber: 1
+      preSpawnCount: 3
+      spawnRate: 2
+      maxNumber: 6
     - characterType: 70
-      preSpawnCount: 5
-      spawnRate: 50
-      maxNumber: 5
+      preSpawnCount: 1
+      spawnRate: 15
+      maxNumber: 1
     damageMultiplier: 1
-  - timeToTrigger: 30
+  - timeToTrigger: 12
     stageWinCondition:
       _serializedList: []
     units:
     - characterType: 0
-      preSpawnCount: 5
-      spawnRate: 2
+      preSpawnCount: 8
+      spawnRate: 3
       maxNumber: 40
     - characterType: 2
-      preSpawnCount: 1
-      spawnRate: 0.5
-      maxNumber: 20
+      preSpawnCount: 2
+      spawnRate: 1.5
+      maxNumber: 8
     - characterType: 11
-      preSpawnCount: 3
-      spawnRate: 0.5
+      preSpawnCount: 4
+      spawnRate: 1
       maxNumber: 10
     - characterType: 60
       preSpawnCount: 1
       spawnRate: 6
-      maxNumber: 3
+      maxNumber: 2
     damageMultiplier: 1
-  - timeToTrigger: 60
+  - timeToTrigger: 24
     stageWinCondition:
       _serializedList: []
     units:
     - characterType: 0
-      preSpawnCount: 5
-      spawnRate: 2
+      preSpawnCount: 8
+      spawnRate: 3
       maxNumber: 40
     - characterType: 2
-      preSpawnCount: 1
-      spawnRate: 0.5
-      maxNumber: 20
+      preSpawnCount: 2
+      spawnRate: 1.5
+      maxNumber: 8
     - characterType: 11
       preSpawnCount: 3
-      spawnRate: 0.5
+      spawnRate: 1
       maxNumber: 10
     - characterType: 60
       preSpawnCount: 1
-      spawnRate: 8
-      maxNumber: 3
+      spawnRate: 6
+      maxNumber: 2
+    - characterType: 70
+      preSpawnCount: 1
+      spawnRate: 15
+      maxNumber: 1
     damageMultiplier: 1
-  - timeToTrigger: 100
+  - timeToTrigger: 36
     stageWinCondition:
       _serializedList: []
     units:
     - characterType: 0
-      preSpawnCount: 5
-      spawnRate: 2
+      preSpawnCount: 8
+      spawnRate: 3
       maxNumber: 40
     - characterType: 2
-      preSpawnCount: 1
-      spawnRate: 0.5
-      maxNumber: 20
+      preSpawnCount: 2
+      spawnRate: 1.5
+      maxNumber: 8
     - characterType: 11
       preSpawnCount: 3
-      spawnRate: 0.5
-      maxNumber: 10
-    - characterType: 60
-      preSpawnCount: 1
-      spawnRate: 5
-      maxNumber: 3
-    damageMultiplier: 1
-  - timeToTrigger: 140
-    stageWinCondition:
-      _serializedList: []
-    units:
-    - characterType: 0
-      preSpawnCount: 5
-      spawnRate: 2
-      maxNumber: 40
-    - characterType: 11
-      preSpawnCount: 3
-      spawnRate: 0.5
+      spawnRate: 1
       maxNumber: 10
     - characterType: 9
-      preSpawnCount: 2
-      spawnRate: 0.5
-      maxNumber: 5
+      preSpawnCount: 1
+      spawnRate: 10
+      maxNumber: 1
     - characterType: 60
       preSpawnCount: 1
-      spawnRate: 8
-      maxNumber: 3
+      spawnRate: 6
+      maxNumber: 2
     damageMultiplier: 1
-  - timeToTrigger: 180
+  - timeToTrigger: 48
     stageWinCondition:
-      _serializedList:
-      - Key: 2
-        Value: 0
+      _serializedList: []
     units:
-    - characterType: 20
-      preSpawnCount: 1
+    - characterType: 0
+      preSpawnCount: 8
+      spawnRate: 3
+      maxNumber: 40
+    - characterType: 2
+      preSpawnCount: 2
+      spawnRate: 1.5
+      maxNumber: 8
+    - characterType: 11
+      preSpawnCount: 3
       spawnRate: 1
-      maxNumber: 1
+      maxNumber: 10
+    - characterType: 60
+      preSpawnCount: 1
+      spawnRate: 6
+      maxNumber: 2
+    damageMultiplier: 1
+  - timeToTrigger: 600
+    stageWinCondition:
+      _serializedList: []
+    units:
+    - characterType: 0
+      preSpawnCount: 8
+      spawnRate: 3
+      maxNumber: 40
+    - characterType: 2
+      preSpawnCount: 2
+      spawnRate: 1.5
+      maxNumber: 8
     damageMultiplier: 1
