@@ -321,6 +321,9 @@ public class StageSystem : FastSingleton<StageSystem>
 
         if (characterType == CharacterType.Boss)
         {
+            // Place the battle ring now (centered on the player) and put the boss inside it,
+            // before the cut-scene camera looks for the boss.
+            PlaceBossInsideArena(c);
             ObjectPool.Instance.DisableAllExcept(CharacterType.Boss);
             HUDSystem.Instance.GetActivePanel<InGamePanel>()?.StartBossCutScene();
             DOVirtual.DelayedCall(6f,HandleBossStage);
@@ -468,10 +471,68 @@ public class StageSystem : FastSingleton<StageSystem>
     {
         StopAllSpawnRoutines();
 
+        // Normally already placed by SpawnUnit when the boss appeared; do not move it here.
         if (currentArena == null)
-            currentArena = Instantiate(arenaPrefab, player.transform.position, Quaternion.identity);
+            EnsureArena(player.transform.position);
 
         Debug.Log("Boss stage started!");
+    }
+
+    // The battle ring of the current boss fight, or null when there is none (or it was destroyed).
+    public static TheWorld ActiveArena { get; private set; }
+
+    private TheWorld EnsureArena(Vector2 center)
+    {
+        if (currentArena == null)
+        {
+            if (arenaPrefab == null)
+                return null;
+            currentArena = Instantiate(arenaPrefab, center, Quaternion.identity);
+        }
+        else
+        {
+            // A ring left from an earlier boss would be somewhere else: re-center it.
+            currentArena.transform.position = center;
+            currentArena.SetActive(true);
+        }
+
+        ActiveArena = currentArena.GetComponent<TheWorld>();
+        return ActiveArena;
+    }
+
+    // World radius of a character's body (its collider, scaled by the transform).
+    public static float BodyRadius(Character c)
+    {
+        if (c == null || c.circleCollider2D == null)
+            return 0f;
+        var scale = c.circleCollider2D.transform.lossyScale;
+        return c.circleCollider2D.radius * Mathf.Max(Mathf.Abs(scale.x), Mathf.Abs(scale.y));
+    }
+
+    private void PlaceBossInsideArena(Character boss)
+    {
+        Vector2 center = player.tf.position;
+        var arena = EnsureArena(center);
+        if (arena == null)
+            return;
+
+        float bossRadius = BodyRadius(boss);
+        float playerRadius = BodyRadius(player);
+        float maxDistance = Mathf.Max(0f, arena.InnerRadius - bossRadius - 0.5f);
+        float minDistance = Mathf.Min(maxDistance, playerRadius + bossRadius + 1f);
+        float distance = Mathf.Clamp(spawnRadius, minDistance, maxDistance);
+
+        Vector2 position = center + Random.insideUnitCircle.normalized * distance;
+        if (position == center && distance > 0f)
+            position = center + Vector2.up * distance;
+
+        var tr = boss.transform;
+        tr.position = new Vector3(position.x, position.y, tr.position.z);
+        if (boss.rb != null)
+        {
+            boss.rb.position = position;
+            boss.rb.linearVelocity = Vector2.zero;
+        }
     }
 
 }
