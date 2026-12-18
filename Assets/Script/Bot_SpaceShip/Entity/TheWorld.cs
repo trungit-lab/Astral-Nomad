@@ -53,4 +53,40 @@ public class TheWorld : MonoBehaviour
         if (collision.CompareTag(Tags.AirSpace1) || (collision.CompareTag(Tags.Alien)))
             collision.gameObject.SetActive(false);
     }
+
+    // Ring wall damage: while the player presses against the ring wall it keeps losing HP.
+    [Header("Wall contact damage")]
+    [Tooltip("Fraction of the player's max HP lost per tick while touching the ring wall.")]
+    [SerializeField, Range(0f, 1f)] private float wallDamageFraction = 0.05f;
+    [Tooltip("Seconds between two damage ticks while the contact lasts.")]
+    [SerializeField, Min(0.05f)] private float wallDamageInterval = 0.5f;
+
+    private float _nextWallDamageTime;
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        // The first touch hurts right away (if the last tick was long enough ago);
+        // the interval also covers contacts that flicker on and off at the wall.
+        TryWallDamage(collision);
+    }
+
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        TryWallDamage(collision);
+    }
+
+    private void TryWallDamage(Collision2D collision)
+    {
+        if (wallDamageFraction <= 0f || Time.time < _nextWallDamageTime)
+            return;
+
+        var character = collision.gameObject.GetComponent<Character>();
+        if (character == null)
+            character = collision.gameObject.GetComponentInParent<Character>();
+        if (character == null || !character.isPlayer || character.isDead || !character.gameObject.activeInHierarchy)
+            return;
+
+        _nextWallDamageTime = Time.time + wallDamageInterval;
+        character.TakeDamage(character.maxHp * wallDamageFraction);
+    }
 }
