@@ -61,6 +61,36 @@ public abstract class BaseBoss : MonoBehaviour
 
     public Character Character => _character;
 
+    // Keep the boss inside the battle ring whatever moves it (chasing, dashes, knockback).
+    protected virtual void FixedUpdate()
+    {
+        if (_character == null || _character.rb == null)
+            return;
+        var arena = StageSystem.ActiveArena;
+        if (arena == null)
+            return;
+
+        Vector2 pos = _character.rb.position;
+        Vector2 clamped = arena.ClampInside(pos, StageSystem.BodyRadius(_character));
+        if (clamped == pos)
+            return;
+
+        _character.rb.position = clamped;
+        _character.transform.position = new Vector3(clamped.x, clamped.y, _character.transform.position.z);
+
+        // Drop the outward part of the motion so it does not keep pushing against the edge.
+        Vector2 outward = (pos - arena.Center).normalized;
+        _character.rb.linearVelocity = RemoveOutward(_character.rb.linearVelocity, outward);
+        _character.velocity = RemoveOutward(_character.velocity, outward);
+        _character.externalVelocity = RemoveOutward(_character.externalVelocity, outward);
+    }
+
+    private static Vector2 RemoveOutward(Vector2 v, Vector2 outward)
+    {
+        float d = Vector2.Dot(v, outward);
+        return d > 0f ? v - outward * d : v;
+    }
+
     protected virtual IEnumerator Start()
     {
         // Initialize bullet pool if prefab exists
